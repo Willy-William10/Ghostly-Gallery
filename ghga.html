@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e1e2e">
+  <title>GHGA files · Ghostly Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="ghga-page">
+  <div class="page-atmosphere" aria-hidden="true"><span></span><span></span><span></span></div>
+  <main class="ghga-shell">
+    <header class="ghga-header">
+      <a class="ghga-back" href="index.html">← Gallery</a>
+      <label class="ghga-theme">Theme<select id="ghga-theme" aria-label="Choose a Gallery theme"></select></label>
+    </header>
+    <section class="ghga-intro">
+      <p class="eyebrow">PORTABLE ASSET</p>
+      <h1>GHGA files<span>.</span></h1>
+      <p>Bundle one source file with the publishing details Ghostly Admin needs for Bulk publish.</p>
+    </section>
+    <form class="ghga-form" id="ghga-form">
+      <label class="ghga-file"><input id="ghga-source" type="file" required><span id="ghga-source-label">Choose any source file</span><small>Images, video, archives, or any other file</small></label>
+      <div class="ghga-grid">
+        <label>Name<input id="ghga-title" maxlength="120" required placeholder="Asset name"></label>
+        <label>Asset type<select id="ghga-type"><option value="wallpapers">Desktop wallpaper</option><option value="phone-wallpapers">Phone wallpaper</option><option value="cursors">Cursor pack</option><option value="icons">Icon pack</option><option value="packages">Collection package</option></select></label>
+        <label>Category<select id="ghga-category"></select></label>
+        <label>Style<select id="ghga-style"></select></label>
+        <label>State<select id="ghga-state"><option value="static">Static</option><option value="animated">Animated</option></select></label>
+        <label>Colors<input id="ghga-colors" placeholder="Black, sage, cream"></label>
+        <label class="ghga-wide">Tags<input id="ghga-tags" placeholder="Windows, Desktop"></label>
+      </div>
+      <button class="button-primary ghga-convert-button" type="submit">Convert to .ghga <span aria-hidden="true">↘</span></button>
+      <p class="form-error" id="ghga-status" role="status" aria-live="polite"></p>
+    </form>
+  </main>
+  <script type="module" src="ghga.js"></script>
+</body>
+</html>

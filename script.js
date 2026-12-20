@@ -10,6 +10,7 @@ const CATEGORIES = {
 };
 const THEME_CATEGORIES = ["Abstract", "Animals", "Anime", "Architecture", "Art", "Gaming", "Holidays", "Landscapes", "Minimal", "Music", "Nature", "Retro", "Space", "Sports", "Technology"];
 const GHGA_STYLES = ["Minimal", "Cinematic", "3D", "Illustration", "Pixel Art", "Photography", "Vector", "Anime", "Painterly", "Geometric", "Retro", "Vaporwave", "Cyberpunk", "Fantasy", "Hand Drawn"];
+const ASSET_STATES = ["static", "animated"];
 const THEME_CATEGORY_ALIASES = { dark:"Abstract", light:"Abstract", seasonal:"Holidays", cute:"Animals", cyberpunk:"Technology", vaporwave:"Retro" };
 const elements = {
   app: document.querySelector("#app-shell"), sidebar: document.querySelector("#sidebar"), sidebarToggle: document.querySelector("#sidebar-collapse-button"), topbarMenu: document.querySelector("#topbar-menu-button"), scrim: document.querySelector("#sidebar-scrim"),
@@ -20,10 +21,11 @@ const elements = {
     device: { trigger: document.querySelector("#filter-device-trigger"), menu: document.querySelector("#filter-device-menu"), label: "Any asset type" },
     theme: { trigger: document.querySelector("#filter-theme-trigger"), menu: document.querySelector("#filter-theme-menu"), label: "Any category" },
     style: { trigger: document.querySelector("#filter-style-trigger"), menu: document.querySelector("#filter-style-menu"), label: "Any style" },
+    state: { trigger: document.querySelector("#filter-state-trigger"), menu: document.querySelector("#filter-state-menu"), label: "Any state" },
     color: { trigger: document.querySelector("#filter-color-trigger"), menu: document.querySelector("#filter-color-menu"), label: "Any color" }
   },
   filterTag: document.querySelector("#filter-tag"),
-  filterDeviceWrap: document.querySelector("#filter-device-wrap"), filterThemeWrap: document.querySelector("#filter-theme-wrap"), filterStyleWrap: document.querySelector("#filter-style-wrap"), filterColorWrap: document.querySelector("#filter-color-wrap"), filterTagWrap: document.querySelector("#filter-tag-wrap"),
+  filterDeviceWrap: document.querySelector("#filter-device-wrap"), filterThemeWrap: document.querySelector("#filter-theme-wrap"), filterStyleWrap: document.querySelector("#filter-style-wrap"), filterStateWrap: document.querySelector("#filter-state-wrap"), filterColorWrap: document.querySelector("#filter-color-wrap"), filterTagWrap: document.querySelector("#filter-tag-wrap"),
   filterDot: document.querySelector("#filter-active-dot"), activeFilters: document.querySelector("#active-filters"),
   grid: document.querySelector("#gallery-grid"), favoriteCount: document.querySelector("#favorite-count"), empty: document.querySelector("#empty-state"), emptyDescription: document.querySelector("#empty-description"), emptyReset: document.querySelector("#empty-reset"),
   error: document.querySelector("#error-state"), errorMessage: document.querySelector("#error-message"), retry: document.querySelector("#retry-button"), loading: document.querySelector("#loading-state"), resultCount: document.querySelector("#result-count"),
@@ -35,7 +37,7 @@ const elements = {
 };
 const state = {
   assets: [], catalogAssets: [], visibleAssets: [], favorites: readFavorites(), view: "all", query: "", sort: "newest",
-  filters: { device: "", theme: "", style: "", color: "", tag: "" }, openFilterChoice: "", loadState: "loading", openAssetId: null,
+  filters: { device: "", theme: "", style: "", state: "", color: "", tag: "" }, openFilterChoice: "", loadState: "loading", openAssetId: null,
   searchTimer: null, analyticsSearchTimer: null, toastTimer: null, lastTrackedTagFilter: "", sidebarOpen: false, sidebarCollapsed: readSidebarCollapsed(), assetHistoryPushed: false, mediaMobile: matchMedia("(max-width: 820px)"),
   profile: readProfile(), activity: readActivity(), syncTimer: null, syncInFlight: false
 };
@@ -350,7 +352,7 @@ async function syncCatalogInBackground() {
 
 function assetFingerprint(asset) {
   if (!asset) return "";
-  return JSON.stringify([asset.id, asset.title, asset.category, asset.type, asset.device, asset.theme, asset.style, asset.file, asset.preview, asset.collection, asset.collectionId, asset.package, asset.packageId, asset.createdAt, asset.colors, asset.tags]);
+  return JSON.stringify([asset.id, asset.title, asset.category, asset.type, asset.device, asset.theme, asset.style, asset.state, asset.file, asset.preview, asset.collection, asset.collectionId, asset.package, asset.packageId, asset.createdAt, asset.colors, asset.tags]);
 }
 
 function normalizeAssets(items) {
@@ -372,13 +374,16 @@ function normalizeAssets(items) {
     assets.push({
       id, title: clean(item.title) || "Untitled", description: clean(item.description), category: category || "uncategorized",
       type: clean(item.type), device: clean(item.device || item.type), resolution: clean(item.resolution), size: clean(item.size || item.fileSize),
-      theme, aesthetic: style, style, colors: cleanArray(item.colors), tags: cleanArray(item.tags),
+      theme, aesthetic: style, style, state: normalizeState(item.state), colors: cleanArray(item.colors), tags: cleanArray(item.tags),
       collection: clean(item.collection || item.collectionName), collectionId: clean(item.collectionId), package: clean(item.package || item.packageName), packageId: clean(item.packageId), file, preview,
       createdAt: clean(item.createdAt || item.dateAdded || item.addedAt), downloadAvailable: false
     });
   });
   return { assets, invalidCount };
 }
+
+function normalizeState(value) { return String(value || "").toLocaleLowerCase() === "animated" ? "animated" : "static"; }
+function stateLabel(value) { return normalizeState(value) === "animated" ? "Animated" : "Static"; }
 
 function normalizeThemeCategory(value) {
   const theme = clean(value);
@@ -433,7 +438,7 @@ function setLoadState(next, message = "") {
 }
 
 function updateFilterOptions() {
-  const fields = [["device", elements.filterDeviceWrap], ["theme", elements.filterThemeWrap], ["style", elements.filterStyleWrap], ["color", elements.filterColorWrap]];
+  const fields = [["device", elements.filterDeviceWrap], ["theme", elements.filterThemeWrap], ["style", elements.filterStyleWrap], ["state", elements.filterStateWrap], ["color", elements.filterColorWrap]];
   let available = false;
   for (const [kind, wrapper] of fields) {
     const choice = elements.filterChoices[kind];
@@ -441,10 +446,12 @@ function updateFilterOptions() {
       ? THEME_CATEGORIES
       : kind === "style"
         ? GHGA_STYLES
+        : kind === "state"
+          ? ASSET_STATES
         : unique(state.assets.flatMap((asset) => kind === "color" ? asset.colors : [asset[kind]]).filter(Boolean)).sort((a, b) => a.localeCompare(b, undefined, { sensitivity: "base" }));
     wrapper.hidden = kind !== "theme" && !values.length;
     const anyLabel = choice.label;
-    choice.menu.replaceChildren(...[["", anyLabel], ...values.map((value) => [value, value])].map(([value, label]) => {
+    choice.menu.replaceChildren(...[["", anyLabel], ...values.map((value) => [value, kind === "state" ? stateLabel(value) : value])].map(([value, label]) => {
       const button = el("button", "filter-choice-option", label);
       button.type = "button"; button.dataset.filterKind = kind; button.dataset.filterValue = value;
       button.setAttribute("role", "option"); button.setAttribute("aria-selected", String((state.filters[kind] || "") === value));
@@ -469,12 +476,13 @@ function renderGallery() {
     if (state.view === "collections" && !isCollectionPackageAsset(asset)) return false;
     if (CATEGORIES[state.view] && asset.category !== state.view) return false;
     if (query) {
-      const searchable = [asset.title, asset.description, asset.category, asset.type, asset.device, asset.theme, asset.aesthetic, asset.style, asset.resolution, ...asset.colors, ...asset.tags].join(" ").toLocaleLowerCase();
+      const searchable = [asset.title, asset.description, asset.category, asset.type, asset.device, asset.theme, asset.aesthetic, asset.style, stateLabel(asset.state), asset.resolution, ...asset.colors, ...asset.tags].join(" ").toLocaleLowerCase();
       if (!searchable.includes(query)) return false;
     }
     if (state.filters.device && asset.device !== state.filters.device) return false;
     if (state.filters.theme && asset.theme !== state.filters.theme) return false;
     if (state.filters.style && asset.style.toLocaleLowerCase() !== state.filters.style.toLocaleLowerCase()) return false;
+    if (state.filters.state && asset.state !== normalizeState(state.filters.state)) return false;
     if (state.filters.color && !asset.colors.some((color) => color.toLocaleLowerCase() === state.filters.color.toLocaleLowerCase())) return false;
     if (state.filters.tag && !asset.tags.some((tag) => tag.toLocaleLowerCase().includes(state.filters.tag.toLocaleLowerCase()))) return false;
     return true;
@@ -569,7 +577,7 @@ function createCard(asset, index) {
   titleLine.append(favorite);
   body.append(titleLine);
   const meta = el("div", "card-meta");
-  [asset.device, asset.resolution, asset.size].filter(Boolean).slice(0, 3).forEach((value) => meta.append(el("span", "meta-pill", value)));
+  [asset.device, asset.resolution, asset.size, stateLabel(asset.state)].filter(Boolean).slice(0, 4).forEach((value) => meta.append(el("span", "meta-pill", value)));
   if (meta.childElementCount) body.append(meta);
   const footer = el("div", "card-footer");
   const tags = el("div", "card-tags");
@@ -651,7 +659,7 @@ function openAssetDetails(id, push = true) {
   info.append(close, el("p", "eyebrow", categoryLabel(asset.category).toUpperCase()));
   const title = el("h1", "", asset.title); title.id = "asset-dialog-title";
   info.append(title);
-  const metadata = [["Device / type", asset.device || asset.type], ["Resolution", asset.resolution], ["File size", asset.size], ["Theme", asset.theme]].filter(([, value]) => value);
+  const metadata = [["Device / type", asset.device || asset.type], ["Resolution", asset.resolution], ["File size", asset.size], ["State", stateLabel(asset.state)], ["Theme", asset.theme]].filter(([, value]) => value);
   if (metadata.length) {
     const list = el("dl", "detail-meta");
     metadata.forEach(([label, value]) => { const cell = el("div"); cell.append(el("dt", "", label), el("dd", "", value)); list.append(cell); });
@@ -704,7 +712,7 @@ function unique(values) { return [...new Set(values)]; }
 function el(tag, className = "", text = "") { const node = document.createElement(tag); if (className) node.className = className; if (text) node.textContent = text; return node; }
 function heartIcon() { return '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 8.8c0 5.2-8.8 10.2-8.8 10.2S3.2 14 3.2 8.8A4.7 4.7 0 0 1 12 6.2a4.7 4.7 0 0 1 8.8 2.6Z"/></svg>'; }
 
-function resetAllFilters() { state.view = "all"; state.query = ""; state.filters = { device: "", theme: "", style: "", color: "", tag: "" }; syncFilterControls(); renderGallery(); writeUrl(false); }
+function resetAllFilters() { state.view = "all"; state.query = ""; state.filters = { device: "", theme: "", style: "", state: "", color: "", tag: "" }; syncFilterControls(); renderGallery(); writeUrl(false); }
 
 function setView(view, push = true) {
   if (view === "packages") view = "collections";
@@ -749,7 +757,7 @@ function clearSearch(focus = false) {
 
 function clearFilters() {
   if (hasActiveFilter()) Analytics.trackFilter("reset", "", analyticsCategory());
-  state.filters = { device: "", theme: "", style: "", color: "", tag: "" };
+  state.filters = { device: "", theme: "", style: "", state: "", color: "", tag: "" };
   state.lastTrackedTagFilter = "";
   syncFilterControls();
   renderGallery();
@@ -1047,7 +1055,7 @@ function readUrlState() {
   const sort = params.get("sort") || "newest";
   state.sort = ["newest", "oldest", "title", "title-desc"].includes(sort) ? sort : "newest";
   const rawTheme = params.get("theme") || "";
-  state.filters = { device: params.get("device") || "", theme: rawTheme ? normalizeThemeCategory(rawTheme) : "", style: params.get("style") || "", color: params.get("color") || "", tag: params.get("tag") || "" };
+  state.filters = { device: params.get("device") || "", theme: rawTheme ? normalizeThemeCategory(rawTheme) : "", style: params.get("style") || "", state: params.get("state") || "", color: params.get("color") || "", tag: params.get("tag") || "" };
   state.openAssetId = params.get("asset");
   syncFilterControls();
   elements.sidebar.querySelectorAll(".nav-item[data-view]").forEach((button) => {
