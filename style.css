@@ -592,3 +592,14 @@ html[data-theme-scheme="light"] .card-action:hover,html[data-theme-scheme="light
 .filter-choice-option{min-height:30px;padding:0 9px;border:0;border-radius:7px;background:transparent;color:var(--muted);text-align:left;font-size:10px}
 .filter-choice-option:hover,.filter-choice-option:focus-visible{background:color-mix(in srgb,var(--accent) 13%,transparent);color:var(--text)}
 .filter-choice-option[aria-selected=true]{background:color-mix(in srgb,var(--accent) 15%,transparent);color:var(--accent-bright)}
+/* Settings controls and modal filter treatment. */
+.filter-popover[role=dialog]{position:fixed;top:50%;right:auto;left:50%;z-index:120;width:min(430px,calc(100vw - 30px));max-height:min(82vh,680px);margin:0;transform:translate(-50%,-50%);overflow:auto}
+.filter-popover[role=dialog]::backdrop{background:color-mix(in srgb,var(--bg) 68%,transparent);backdrop-filter:blur(4px)}
+.theme-select-field,.converter-input{display:grid;gap:7px;color:var(--muted);font-size:10px}
+.theme-select-field select,.converter-input input,.converter-input select{width:100%;height:39px;padding:0 11px;border:1px solid var(--line-soft);border-radius:10px;background:var(--bg);color:var(--text);font-size:11px}
+.theme-select-field select:focus,.converter-input input:focus,.converter-input select:focus{border-color:var(--accent);outline:2px solid color-mix(in srgb,var(--accent) 24%,transparent);outline-offset:1px}
+.ghga-converter{display:grid;gap:11px}
+.ghga-converter>p{margin:0;color:var(--muted);font-size:10px;line-height:1.6}
+.converter-file-button{display:inline-flex;min-height:39px;align-items:center;justify-content:center;padding:0 12px;border:1px dashed var(--line);border-radius:10px;background:color-mix(in srgb,var(--accent) 8%,transparent);color:var(--accent-bright);font-size:10px;cursor:pointer}
+.converter-file-button input{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.ghga-converter .form-error{min-height:15px;margin:0}

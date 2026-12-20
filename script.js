@@ -9,6 +9,7 @@ const CATEGORIES = {
   icons: { label: "Icons", accent: "var(--icons)" }
 };
 const THEME_CATEGORIES = ["Abstract", "Animals", "Anime", "Architecture", "Art", "Gaming", "Holidays", "Landscapes", "Minimal", "Music", "Nature", "Retro", "Space", "Sports", "Technology"];
+const GHGA_STYLES = ["Minimal", "Cinematic", "3D", "Illustration", "Pixel Art", "Photography", "Vector", "Anime", "Painterly", "Geometric", "Retro", "Vaporwave", "Cyberpunk", "Fantasy", "Hand Drawn"];
 const THEME_CATEGORY_ALIASES = { dark:"Abstract", light:"Abstract", seasonal:"Holidays", cute:"Animals", cyberpunk:"Technology", vaporwave:"Retro" };
 const elements = {
   app: document.querySelector("#app-shell"), sidebar: document.querySelector("#sidebar"), sidebarToggle: document.querySelector("#sidebar-collapse-button"), topbarMenu: document.querySelector("#topbar-menu-button"), scrim: document.querySelector("#sidebar-scrim"),
@@ -18,23 +19,25 @@ const elements = {
   filterChoices: {
     device: { trigger: document.querySelector("#filter-device-trigger"), menu: document.querySelector("#filter-device-menu"), label: "Any asset type" },
     theme: { trigger: document.querySelector("#filter-theme-trigger"), menu: document.querySelector("#filter-theme-menu"), label: "Any category" },
+    style: { trigger: document.querySelector("#filter-style-trigger"), menu: document.querySelector("#filter-style-menu"), label: "Any style" },
     color: { trigger: document.querySelector("#filter-color-trigger"), menu: document.querySelector("#filter-color-menu"), label: "Any color" }
   },
   filterTag: document.querySelector("#filter-tag"),
-  filterDeviceWrap: document.querySelector("#filter-device-wrap"), filterThemeWrap: document.querySelector("#filter-theme-wrap"), filterColorWrap: document.querySelector("#filter-color-wrap"), filterTagWrap: document.querySelector("#filter-tag-wrap"),
+  filterDeviceWrap: document.querySelector("#filter-device-wrap"), filterThemeWrap: document.querySelector("#filter-theme-wrap"), filterStyleWrap: document.querySelector("#filter-style-wrap"), filterColorWrap: document.querySelector("#filter-color-wrap"), filterTagWrap: document.querySelector("#filter-tag-wrap"),
   filterDot: document.querySelector("#filter-active-dot"), activeFilters: document.querySelector("#active-filters"),
   grid: document.querySelector("#gallery-grid"), favoriteCount: document.querySelector("#favorite-count"), empty: document.querySelector("#empty-state"), emptyDescription: document.querySelector("#empty-description"), emptyReset: document.querySelector("#empty-reset"),
   error: document.querySelector("#error-state"), errorMessage: document.querySelector("#error-message"), retry: document.querySelector("#retry-button"), loading: document.querySelector("#loading-state"), resultCount: document.querySelector("#result-count"),
   collectionTitle: document.querySelector("#collection-title"), collectionKicker: document.querySelector("#collection-kicker"), breadcrumb: document.querySelector("#breadcrumb-title"),
-  themeGrid: document.querySelector("#theme-grid"), themeSearch: document.querySelector("#theme-search"), settingsDialog: document.querySelector("#settings-dialog"), soundToggle: document.querySelector("#sound-toggle"), toast: document.querySelector("#toast"), assetDialog: document.querySelector("#asset-dialog"), assetContent: document.querySelector("#asset-dialog-content"),
+  themeGrid: document.querySelector("#theme-grid"), themeSelect: document.querySelector("#theme-select"), themeSearch: document.querySelector("#theme-search"), settingsDialog: document.querySelector("#settings-dialog"), soundToggle: document.querySelector("#sound-toggle"), toast: document.querySelector("#toast"), assetDialog: document.querySelector("#asset-dialog"), assetContent: document.querySelector("#asset-dialog-content"),
+  ghgaSource: document.querySelector("#ghga-source"), ghgaSourceLabel: document.querySelector("#ghga-source-label"), ghgaTitle: document.querySelector("#ghga-title-input"), ghgaType: document.querySelector("#ghga-type"), ghgaCategory: document.querySelector("#ghga-category"), ghgaStyle: document.querySelector("#ghga-style"), ghgaColors: document.querySelector("#ghga-colors"), ghgaTags: document.querySelector("#ghga-tags"), ghgaConvert: document.querySelector("#ghga-convert"), ghgaStatus: document.querySelector("#ghga-status"),
   onboarding: document.querySelector("#onboarding-dialog"), onboardingForm: document.querySelector("#onboarding-form"), profileName: document.querySelector("#profile-name"), profileError: document.querySelector("#profile-error"),
   dashboard: document.querySelector("#dashboard"), welcomeStrip: document.querySelector("#welcome-strip")
 };
 const state = {
   assets: [], catalogAssets: [], visibleAssets: [], favorites: readFavorites(), view: "all", query: "", sort: "newest",
-  filters: { device: "", theme: "", color: "", tag: "" }, openFilterChoice: "", loadState: "loading", openAssetId: null,
+  filters: { device: "", theme: "", style: "", color: "", tag: "" }, openFilterChoice: "", loadState: "loading", openAssetId: null,
   searchTimer: null, analyticsSearchTimer: null, toastTimer: null, lastTrackedTagFilter: "", sidebarOpen: false, sidebarCollapsed: readSidebarCollapsed(), assetHistoryPushed: false, mediaMobile: matchMedia("(max-width: 820px)"),
-  profile: readProfile(), activity: readActivity()
+  profile: readProfile(), activity: readActivity(), syncTimer: null, syncInFlight: false
 };
 
 window.GhostlyGalleryPublicMetrics = Object.freeze({ getPublishedAssetCount: Analytics.getPublishedAssetCount });
@@ -83,6 +86,7 @@ applySidebarLayout();
 Analytics.trackPageview({ view: state.view, assetId: state.openAssetId || "" });
 if (state.view === "collections") Analytics.trackCollectionViewed({ collectionId: "all-collections", collection: "Collections & packages" });
 loadAssets();
+startBackgroundCatalogSync();
 
 function bindEvents() {
   elements.sidebarToggle.addEventListener("click", () => state.mediaMobile.matches ? setSidebarOpen(false) : toggleSidebar());
@@ -91,10 +95,11 @@ function bindEvents() {
   document.querySelector("#settings-open").addEventListener("click", () => { if (state.mediaMobile.matches) setSidebarOpen(false); elements.settingsDialog.showModal(); playUiSound("open"); });
   document.querySelector("#settings-close").addEventListener("click", () => { elements.settingsDialog.close(); playUiSound("close"); });
   elements.settingsDialog.addEventListener("click", (event) => { if (event.target === elements.settingsDialog) { elements.settingsDialog.close(); playUiSound("close"); } });
-  elements.themeGrid.addEventListener("click", (event) => { const option = event.target.closest("[data-theme-option]"); if (option) applyTheme(option.dataset.themeOption, true); });
-  elements.themeSearch.addEventListener("focus", () => playUiSound("search"));
-  elements.themeSearch.addEventListener("input", () => renderThemeOptions(elements.themeSearch.value));
-  elements.themeGrid.addEventListener("keydown", (event) => {
+  elements.themeGrid?.addEventListener("click", (event) => { const option = event.target.closest("[data-theme-option]"); if (option) applyTheme(option.dataset.themeOption, true); });
+  elements.themeSelect?.addEventListener("change", () => applyTheme(elements.themeSelect.value, true));
+  elements.themeSearch?.addEventListener("focus", () => playUiSound("search"));
+  elements.themeSearch?.addEventListener("input", () => renderThemeOptions(elements.themeSearch.value));
+  elements.themeGrid?.addEventListener("keydown", (event) => {
     const options = [...elements.themeGrid.querySelectorAll("[data-theme-option]")];
     const index = options.indexOf(event.target.closest("[data-theme-option]"));
     if (index < 0) return;
@@ -129,8 +134,14 @@ function bindEvents() {
     Analytics.trackSearch(state.query, state.visibleAssets.length);
   });
   elements.searchClear.addEventListener("click", () => clearSearch(true));
-  elements.filterToggle.addEventListener("click", () => setFilterOpen(elements.filterPanel.hidden));
+  elements.filterToggle.addEventListener("click", () => setFilterOpen(!elements.filterPanel.open));
   elements.filterClose.addEventListener("click", () => setFilterOpen(false));
+  elements.filterPanel.addEventListener("click", (event) => { if (event.target === elements.filterPanel) setFilterOpen(false); });
+  elements.filterPanel.addEventListener("close", () => {
+    state.openFilterChoice = "";
+    elements.filterToggle.setAttribute("aria-expanded", "false");
+    for (const choice of Object.values(elements.filterChoices)) { choice.menu.hidden = true; choice.trigger.setAttribute("aria-expanded", "false"); }
+  });
   elements.filterReset.addEventListener("click", clearFilters);
   elements.filterFields.addEventListener("click", (event) => {
     const trigger = event.target.closest("[data-filter-trigger]");
@@ -160,6 +171,7 @@ function bindEvents() {
     syncSoundToggle();
     if (enabled) playUiSound("toggle");
   });
+  bindGhgaConverter();
   elements.onboardingForm.addEventListener("submit", saveProfileFromForm);
   document.querySelector("#edit-profile").addEventListener("click", () => openProfileEditor());
   document.querySelector("#dashboard-edit-profile").addEventListener("click", () => openProfileEditor());
@@ -187,8 +199,59 @@ function bindEvents() {
 
 }
 
+function bindGhgaConverter() {
+  if (!elements.ghgaSource || !elements.ghgaConvert) return;
+  populateGhgaChoices();
+  elements.ghgaSource.addEventListener("change", () => {
+    const file = elements.ghgaSource.files?.[0];
+    elements.ghgaSourceLabel.textContent = file ? file.name + " · " + formatBytes(file.size) : "Choose source file";
+    if (file && !elements.ghgaTitle.value) elements.ghgaTitle.value = file.name.replace(/\.[^.]+$/, "");
+    elements.ghgaStatus.textContent = "";
+  });
+  elements.ghgaConvert.addEventListener("click", async () => {
+    const file = elements.ghgaSource.files?.[0];
+    try {
+      if (!file) throw new Error("Choose a source file first.");
+      if (!elements.ghgaTitle.value.trim()) throw new Error("Enter a name.");
+      const metadata = {
+        format: "ghga", version: 1, title: elements.ghgaTitle.value.trim(),
+        assetType: elements.ghgaType.value, category: elements.ghgaCategory.value, style: elements.ghgaStyle.value,
+        colors: splitGhgaList(elements.ghgaColors.value), tags: splitGhgaList(elements.ghgaTags.value),
+        collectionName: elements.ghgaType.value === "packages" ? elements.ghgaTitle.value.trim() : "",
+        isPackage: elements.ghgaType.value === "packages", sourceFileName: file.name, createdAt: new Date().toISOString()
+      };
+      const output = await createGhgaBlob(file, metadata);
+      const link = document.createElement("a");
+      link.href = URL.createObjectURL(output); link.download = elements.ghgaTitle.value.trim() + ".ghga";
+      document.body.append(link); link.click(); link.remove(); setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+      elements.ghgaStatus.textContent = "Created the .ghga file.";
+    } catch (error) { elements.ghgaStatus.textContent = error instanceof Error ? error.message : "The .ghga file could not be created."; }
+  });
+}
+
+function populateGhgaChoices() {
+  if (!elements.ghgaCategory || !elements.ghgaStyle) return;
+  elements.ghgaCategory.replaceChildren(...THEME_CATEGORIES.map((value) => new Option(value, value)));
+  elements.ghgaStyle.replaceChildren(...GHGA_STYLES.map((value) => new Option(value, value)));
+}
+
+function splitGhgaList(value) { return value.split(/[,\n]/).map((item) => item.trim()).filter(Boolean).slice(0, 20); }
+function formatBytes(value) { return value >= 1048576 ? (value / 1048576).toFixed(1) + " MB" : Math.max(1, Math.round(value / 1024)) + " KB"; }
+async function createGhgaBlob(file, metadata) {
+  const source = new Uint8Array(await file.arrayBuffer());
+  const json = new TextEncoder().encode(JSON.stringify(metadata));
+  const name = new TextEncoder().encode(file.name);
+  const buffer = new ArrayBuffer(22 + json.length + name.length + source.length);
+  const view = new DataView(buffer);
+  const output = new Uint8Array(buffer);
+  output.set(new TextEncoder().encode("GHGA"), 0); view.setUint8(4, 1); view.setUint8(5, 0);
+  view.setUint32(6, json.length, true); view.setUint32(10, name.length, true); view.setBigUint64(14, BigInt(source.length), true);
+  output.set(json, 22); output.set(name, 22 + json.length); output.set(source, 22 + json.length + name.length);
+  return new Blob([buffer], { type: "application/x-ghostly-ghga" });
+}
+
 function handleDocumentClick(event) {
-  if (!elements.filterPanel.hidden && !event.target.closest(".filter-wrap")) setFilterOpen(false);
+  if (elements.filterPanel.open && !event.target.closest(".filter-wrap")) setFilterOpen(false);
   if (!elements.sortMenu.hidden && !event.target.closest(".sort-wrap")) setSortOpen(false);
   if (state.openFilterChoice && !event.target.closest(".filter-choice")) setFilterChoiceOpen("");
   const action = event.target.closest("[data-card-action]");
@@ -246,6 +309,48 @@ async function loadAssets() {
     document.documentElement.dataset.publishedAssetCount = "0";
     setLoadState("error", error instanceof Error ? error.message : "The collection could not be loaded.");
   }
+}
+
+function startBackgroundCatalogSync() {
+  clearInterval(state.syncTimer);
+  state.syncTimer = setInterval(syncCatalogInBackground, 30000);
+  window.addEventListener("online", syncCatalogInBackground);
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) syncCatalogInBackground(); });
+}
+
+async function syncCatalogInBackground() {
+  if (state.loadState !== "ready" || !navigator.onLine || state.syncInFlight) return;
+  state.syncInFlight = true;
+  try {
+    const response = await fetch("data/assets.json", { cache: "no-store" });
+    if (!response.ok) return;
+    const raw = await response.json();
+    if (!Array.isArray(raw)) return;
+    const normalized = normalizeAssets(raw);
+    const previous = state.catalogAssets;
+    const previousById = new Map(previous.map((asset) => [asset.id, asset]));
+    const changed = normalized.assets.length !== previous.length || normalized.assets.some((asset, index) => assetFingerprint(asset) !== assetFingerprint(previous[index]));
+    if (!changed) return;
+    const filesToVerify = [];
+    for (const asset of normalized.assets) {
+      const old = previousById.get(asset.id);
+      if (old?.file === asset.file) asset.downloadAvailable = old.downloadAvailable;
+      else filesToVerify.push(asset);
+    }
+    state.catalogAssets = normalized.assets;
+    state.assets = [...normalized.assets];
+    document.documentElement.dataset.publishedAssetCount = String(state.catalogAssets.length);
+    await verifyDownloadFiles(filesToVerify);
+    updateFilterOptions(); syncFilterControls(); renderGallery();
+    if (state.openAssetId) openAssetDetails(state.openAssetId, false);
+    showToast("Gallery updated in the background.");
+  } catch { /* Keep the current catalog until the next sync succeeds. */ }
+  finally { state.syncInFlight = false; }
+}
+
+function assetFingerprint(asset) {
+  if (!asset) return "";
+  return JSON.stringify([asset.id, asset.title, asset.category, asset.type, asset.device, asset.theme, asset.style, asset.file, asset.preview, asset.collection, asset.collectionId, asset.package, asset.packageId, asset.createdAt, asset.colors, asset.tags]);
 }
 
 function normalizeAssets(items) {
@@ -328,13 +433,15 @@ function setLoadState(next, message = "") {
 }
 
 function updateFilterOptions() {
-  const fields = [["device", elements.filterDeviceWrap], ["theme", elements.filterThemeWrap], ["color", elements.filterColorWrap]];
+  const fields = [["device", elements.filterDeviceWrap], ["theme", elements.filterThemeWrap], ["style", elements.filterStyleWrap], ["color", elements.filterColorWrap]];
   let available = false;
   for (const [kind, wrapper] of fields) {
     const choice = elements.filterChoices[kind];
     const values = kind === "theme"
       ? THEME_CATEGORIES
-      : unique(state.assets.flatMap((asset) => kind === "color" ? asset.colors : [asset[kind]]).filter(Boolean)).sort((a, b) => a.localeCompare(b, undefined, { sensitivity: "base" }));
+      : kind === "style"
+        ? GHGA_STYLES
+        : unique(state.assets.flatMap((asset) => kind === "color" ? asset.colors : [asset[kind]]).filter(Boolean)).sort((a, b) => a.localeCompare(b, undefined, { sensitivity: "base" }));
     wrapper.hidden = kind !== "theme" && !values.length;
     const anyLabel = choice.label;
     choice.menu.replaceChildren(...[["", anyLabel], ...values.map((value) => [value, value])].map(([value, label]) => {
@@ -367,6 +474,7 @@ function renderGallery() {
     }
     if (state.filters.device && asset.device !== state.filters.device) return false;
     if (state.filters.theme && asset.theme !== state.filters.theme) return false;
+    if (state.filters.style && asset.style.toLocaleLowerCase() !== state.filters.style.toLocaleLowerCase()) return false;
     if (state.filters.color && !asset.colors.some((color) => color.toLocaleLowerCase() === state.filters.color.toLocaleLowerCase())) return false;
     if (state.filters.tag && !asset.tags.some((tag) => tag.toLocaleLowerCase().includes(state.filters.tag.toLocaleLowerCase()))) return false;
     return true;
@@ -596,7 +704,7 @@ function unique(values) { return [...new Set(values)]; }
 function el(tag, className = "", text = "") { const node = document.createElement(tag); if (className) node.className = className; if (text) node.textContent = text; return node; }
 function heartIcon() { return '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 8.8c0 5.2-8.8 10.2-8.8 10.2S3.2 14 3.2 8.8A4.7 4.7 0 0 1 12 6.2a4.7 4.7 0 0 1 8.8 2.6Z"/></svg>'; }
 
-function resetAllFilters() { state.view = "all"; state.query = ""; state.filters = { device: "", theme: "", color: "", tag: "" }; syncFilterControls(); renderGallery(); writeUrl(false); }
+function resetAllFilters() { state.view = "all"; state.query = ""; state.filters = { device: "", theme: "", style: "", color: "", tag: "" }; syncFilterControls(); renderGallery(); writeUrl(false); }
 
 function setView(view, push = true) {
   if (view === "packages") view = "collections";
@@ -641,7 +749,7 @@ function clearSearch(focus = false) {
 
 function clearFilters() {
   if (hasActiveFilter()) Analytics.trackFilter("reset", "", analyticsCategory());
-  state.filters = { device: "", theme: "", color: "", tag: "" };
+  state.filters = { device: "", theme: "", style: "", color: "", tag: "" };
   state.lastTrackedTagFilter = "";
   syncFilterControls();
   renderGallery();
@@ -695,12 +803,19 @@ function syncFilterControls() {
 }
 
 function setFilterOpen(open) {
-  if (open !== elements.filterPanel.hidden) return;
-  if (!open) setFilterChoiceOpen("");
-  elements.filterPanel.hidden = !open;
-  elements.filterToggle.setAttribute("aria-expanded", String(open));
-  playUiSound(open ? "open" : "close");
-  if (open) elements.filterClose.focus();
+  const isOpen = elements.filterPanel.open;
+  if (open === isOpen) return;
+  if (!open) {
+    setFilterChoiceOpen("");
+    elements.filterPanel.close();
+    elements.filterToggle.setAttribute("aria-expanded", "false");
+    playUiSound("close");
+    return;
+  }
+  elements.filterPanel.showModal();
+  elements.filterToggle.setAttribute("aria-expanded", "true");
+  playUiSound("open");
+  elements.filterClose.focus();
 }
 
 function setFilterChoiceOpen(kind) {
@@ -764,6 +879,7 @@ function applyTheme(themeId, save = false) {
   document.documentElement.style.colorScheme = selected.colorScheme;
   for (const [token, value] of Object.entries(selected.tokens)) document.documentElement.style.setProperty(token, value);
   document.querySelector('meta[name="theme-color"]').content = selected.bg;
+  if (elements.themeSelect) elements.themeSelect.value = selected.id;
   elements.themeGrid?.querySelectorAll("[data-theme-option]").forEach((option) => {
     const active = option.dataset.themeOption === selected.id;
     option.setAttribute("aria-selected", String(active)); option.classList.toggle("is-selected", active);
@@ -778,6 +894,10 @@ function applyTheme(themeId, save = false) {
 function renderThemeOptions(query = "") {
   const normalizedQuery = query.trim().toLocaleLowerCase();
   const visibleThemes = THEMES.filter((theme) => !normalizedQuery || theme.name.toLocaleLowerCase().includes(normalizedQuery) || theme.id.includes(normalizedQuery));
+  if (elements.themeSelect) {
+    elements.themeSelect.replaceChildren(...visibleThemes.map((theme) => new Option(theme.name, theme.id)));
+    elements.themeSelect.value = document.documentElement.dataset.theme;
+  }
   elements.themeGrid.replaceChildren(...visibleThemes.map((theme) => {
     const option = el("button", "theme-option"); option.type = "button"; option.dataset.themeOption = theme.id; option.setAttribute("role", "option"); option.setAttribute("aria-selected", String(document.documentElement.dataset.theme === theme.id)); option.classList.toggle("is-selected", document.documentElement.dataset.theme === theme.id); option.setAttribute("aria-label", theme.name); option.title = theme.name;
     option.style.setProperty("--theme-swatch-bg", theme.bg); option.style.setProperty("--theme-swatch-surface", theme.surface); option.style.setProperty("--theme-swatch-accent", theme.accent);
@@ -927,7 +1047,7 @@ function readUrlState() {
   const sort = params.get("sort") || "newest";
   state.sort = ["newest", "oldest", "title", "title-desc"].includes(sort) ? sort : "newest";
   const rawTheme = params.get("theme") || "";
-  state.filters = { device: params.get("device") || "", theme: rawTheme ? normalizeThemeCategory(rawTheme) : "", color: params.get("color") || "", tag: params.get("tag") || "" };
+  state.filters = { device: params.get("device") || "", theme: rawTheme ? normalizeThemeCategory(rawTheme) : "", style: params.get("style") || "", color: params.get("color") || "", tag: params.get("tag") || "" };
   state.openAssetId = params.get("asset");
   syncFilterControls();
   elements.sidebar.querySelectorAll(".nav-item[data-view]").forEach((button) => {
