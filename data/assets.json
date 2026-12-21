@@ -94,5 +94,37 @@
       "Purple",
       "Gray"
     ]
+  },
+  {
+    "id": "ec557969-3c19-4805-ba5b-1d6dbbdfa627",
+    "title": "laundry",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Minimal",
+    "style": "Minimal",
+    "state": "static",
+    "file": "assets/wallpapers/laundry-ec557969.jpg",
+    "preview": "assets/wallpapers/laundry-ec557969.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-21T10:50:41.4183344\u002B00:00",
+    "size": "314 KB",
+    "tags": [
+      "Wallpaper",
+      "Animals",
+      "Minimal",
+      "Static",
+      "Catppuccin",
+      "Cozy Interiors"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "Purple",
+      "Gray"
+    ]
   }
 ]
