@@ -30,5 +30,37 @@
       "Gray",
       "Purple"
     ]
+  },
+  {
+    "id": "35f2528d-b287-4e85-852b-ee24a92e4e80",
+    "title": "coffee shop",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Minimal",
+    "style": "Minimal",
+    "state": "static",
+    "file": "assets/wallpapers/coffee-shop-35f2528d.png",
+    "preview": "assets/wallpapers/coffee-shop-35f2528d.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-21T10:44:47.1128725\u002B00:00",
+    "size": "957 KB",
+    "tags": [
+      "Wallpaper",
+      "Animals",
+      "Minimal",
+      "Static",
+      "Catppuccin",
+      "Cozy Interiors"
+    ],
+    "colors": [
+      "Blue",
+      "Purple",
+      "Gray",
+      "Silver"
+    ]
   }
 ]
