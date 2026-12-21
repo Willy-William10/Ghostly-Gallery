@@ -62,5 +62,37 @@
       "Gray",
       "Silver"
     ]
+  },
+  {
+    "id": "1c09d2dc-2b25-4c81-98c7-90db7e1ce3b4",
+    "title": "kitchen",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Minimal",
+    "style": "Minimal",
+    "state": "static",
+    "file": "assets/wallpapers/kitchen-1c09d2dc.png",
+    "preview": "assets/wallpapers/kitchen-1c09d2dc.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-21T10:44:57.1528248\u002B00:00",
+    "size": "1.2 MB",
+    "tags": [
+      "Wallpaper",
+      "Animals",
+      "Minimal",
+      "Static",
+      "Catppuccin",
+      "Cozy Interiors"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "Purple",
+      "Gray"
+    ]
   }
 ]
