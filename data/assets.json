@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "id": "96bc895b-75b4-4b71-89a0-5f48aa635481",
+    "title": "basement",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Minimal",
+    "style": "Minimal",
+    "state": "static",
+    "file": "assets/wallpapers/basement-96bc895b.jpg",
+    "preview": "assets/wallpapers/basement-96bc895b.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-21T10:44:39.2330540\u002B00:00",
+    "size": "378 KB",
+    "tags": [
+      "Wallpaper",
+      "Animals",
+      "Minimal",
+      "Static",
+      "Catppuccin",
+      "Cozy Interiors"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "Gray",
+      "Purple"
+    ]
+  }
+]
