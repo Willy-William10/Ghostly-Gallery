@@ -27,7 +27,7 @@ const elements = {
   filterTag: document.querySelector("#filter-tag"),
   filterDeviceWrap: document.querySelector("#filter-device-wrap"), filterThemeWrap: document.querySelector("#filter-theme-wrap"), filterStyleWrap: document.querySelector("#filter-style-wrap"), filterStateWrap: document.querySelector("#filter-state-wrap"), filterColorWrap: document.querySelector("#filter-color-wrap"), filterTagWrap: document.querySelector("#filter-tag-wrap"),
   filterDot: document.querySelector("#filter-active-dot"), activeFilters: document.querySelector("#active-filters"),
-  grid: document.querySelector("#gallery-grid"), favoriteCount: document.querySelector("#favorite-count"), empty: document.querySelector("#empty-state"), emptyDescription: document.querySelector("#empty-description"), emptyReset: document.querySelector("#empty-reset"),
+  grid: document.querySelector("#gallery-grid"), favoriteCount: document.querySelector("#favorite-count"), empty: document.querySelector("#empty-state"), emptyDescription: document.querySelector("#empty-description"), emptyReturn: document.querySelector("#empty-return"),
   error: document.querySelector("#error-state"), errorMessage: document.querySelector("#error-message"), retry: document.querySelector("#retry-button"), loading: document.querySelector("#loading-state"), resultCount: document.querySelector("#result-count"),
   collectionTitle: document.querySelector("#collection-title"), collectionKicker: document.querySelector("#collection-kicker"), breadcrumb: document.querySelector("#breadcrumb-title"),
   themeGrid: document.querySelector("#theme-grid"), themeSelect: document.querySelector("#theme-select"), themeSearch: document.querySelector("#theme-search"), settingsDialog: document.querySelector("#settings-dialog"), soundToggle: document.querySelector("#sound-toggle"), toast: document.querySelector("#toast"), assetDialog: document.querySelector("#asset-dialog"), assetContent: document.querySelector("#asset-dialog-content"),
@@ -166,7 +166,6 @@ function bindEvents() {
   });
   elements.filterTag.addEventListener("input", () => { state.filters.tag = elements.filterTag.value.trim(); renderGallery(); writeUrl(false); });
   elements.retry.addEventListener("click", loadAssets);
-  elements.emptyReset.addEventListener("click", () => { if (state.query || hasActiveFilter()) resetAllFilters(); else setView("all", true); });
   elements.soundToggle.addEventListener("click", () => {
     const enabled = !soundEffectsEnabled();
     setSoundEffectsEnabled(enabled);
@@ -495,14 +494,13 @@ function renderGallery() {
   updateCollectionHeading();
   const hasCriteria = Boolean(state.query || hasActiveFilter());
   const isSpecificView = state.view !== "all";
-  elements.emptyReset.hidden = !isSpecificView && !hasCriteria;
-  elements.emptyReset.textContent = hasCriteria ? "Browse all assets ↗" : "Browse all assets ↗";
+  elements.emptyReturn.hidden = !CATEGORIES[state.view] || hasCriteria;
   if (!state.assets.length) elements.emptyDescription.textContent = "No published assets are available yet. Gallery admins publish new assets to the catalog.";
-  else if (hasCriteria) elements.emptyDescription.textContent = "No published assets match your search or filters. Browse the full collection while the shelves grow.";
+  else if (hasCriteria) elements.emptyDescription.textContent = "No published assets match your search or filters.";
   else if (state.view === "favorites" && !state.favorites.size) elements.emptyDescription.textContent = "Keep the things you love close. Favourite an asset and it will wait here for you.";
-  else if (state.view === "recommended") elements.emptyDescription.textContent = "No published assets match your selected interests yet. Browse the full collection while the shelves grow.";
+  else if (state.view === "recommended") elements.emptyDescription.textContent = "No published assets match your selected interests yet.";
   else if (state.view === "collections") elements.emptyDescription.textContent = "No published collections or packages are available yet. Gallery admins curate and publish them here.";
-  else if (isSpecificView) elements.emptyDescription.textContent = `No published ${viewLabel(state.view).toLocaleLowerCase()} match this view yet. Browse the full collection while the shelves grow.`;
+  else if (isSpecificView) elements.emptyDescription.textContent = `No published ${viewLabel(state.view).toLocaleLowerCase()} match this view yet.`;
   else elements.emptyDescription.textContent = "The shelves are waiting for their first little oddity.";
   elements.resultCount.textContent = `${state.visibleAssets.length} ${state.visibleAssets.length === 1 ? "asset" : "assets"}${state.view !== "all" ? ` · ${viewLabel(state.view)}` : ""}`;
   elements.favoriteCount.textContent = String(state.favorites.size);
@@ -659,7 +657,7 @@ function openAssetDetails(id, push = true) {
   info.append(close, el("p", "eyebrow", categoryLabel(asset.category).toUpperCase()));
   const title = el("h1", "", asset.title); title.id = "asset-dialog-title";
   info.append(title);
-  const metadata = [["Device / type", asset.device || asset.type], ["Resolution", asset.resolution], ["File size", asset.size], ["State", stateLabel(asset.state)], ["Theme", asset.theme]].filter(([, value]) => value);
+  const metadata = [["Style", asset.style || asset.aesthetic], ["Resolution", asset.resolution], ["File size", asset.size], ["State", stateLabel(asset.state)], ["Theme", asset.theme]].filter(([, value]) => value);
   if (metadata.length) {
     const list = el("dl", "detail-meta");
     metadata.forEach(([label, value]) => { const cell = el("div"); cell.append(el("dt", "", label), el("dd", "", value)); list.append(cell); });

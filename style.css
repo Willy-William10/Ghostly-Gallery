@@ -510,6 +510,7 @@ body{background:var(--bg);color:var(--text)}
 .empty-state h3 span{font-family:system-ui,sans-serif;font-size:.72em;letter-spacing:0}
 .empty-state>p:not(.eyebrow){max-width:440px;margin:12px auto 0;padding-inline:15px;color:var(--muted);font-size:11px;line-height:1.7}
 .empty-reset{min-height:39px;margin-top:18px;padding:0 14px;border-radius:10px}
+.empty-return{margin-top:18px!important;color:var(--accent-bright)!important;font-size:10px!important;letter-spacing:.12em;text-transform:uppercase}
 .dashboard-workshop{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-top:21px;padding:20px;border:1px solid var(--line-soft);border-radius:17px;background:color-mix(in srgb,var(--surface) 88%,transparent)}
 .dashboard-workshop h2{margin:3px 0 0;font:500 20px Georgia,serif}
 .dashboard-workshop p:not(.eyebrow){margin:5px 0 0;color:var(--muted);font-size:10px}
