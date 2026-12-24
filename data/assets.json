@@ -60,5 +60,36 @@
       "Gray",
       "Orange"
     ]
+  },
+  {
+    "id": "63bbe3c4-d363-44ea-a10d-4dba2673cc01",
+    "title": "Cats Playing in the Garden",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/cats-playing-in-the-garden-63bbe3c4.png",
+    "preview": "assets/wallpapers/cats-playing-in-the-garden-63bbe3c4.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-24T20:46:18.7175374\u002B00:00",
+    "size": "6.8 MB",
+    "tags": [
+      "Wallpaper",
+      "Animals",
+      "Illustration",
+      "Static",
+      "Cats Playing in the Garden"
+    ],
+    "colors": [
+      "Olive",
+      "Yellow",
+      "Green",
+      "White"
+    ]
   }
 ]
