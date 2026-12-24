@@ -1,1 +1,33 @@
-[]
+[
+  {
+    "id": "b7e6448f-3f26-4470-9a58-df5f87aec9bf",
+    "title": "2zomkw6m7xoh1",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/2zomkw6m7xoh1-b7e6448f.jpeg",
+    "preview": "assets/wallpapers/2zomkw6m7xoh1-b7e6448f.jpeg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-24T20:45:37.8325679\u002B00:00",
+    "size": "1.4 MB",
+    "tags": [
+      "Wallpaper",
+      "Animals",
+      "Illustration",
+      "Static",
+      "2zomkw6m7xoh1"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "White",
+      "Silver"
+    ]
+  }
+]
