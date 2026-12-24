@@ -122,5 +122,36 @@
       "White",
       "Gray"
     ]
+  },
+  {
+    "id": "2006c9f2-2818-4549-8bb7-ea3e86ec6430",
+    "title": "White Cat by the Beach",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/white-cat-by-the-beach-2006c9f2.png",
+    "preview": "assets/wallpapers/white-cat-by-the-beach-2006c9f2.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-24T20:46:42.4575145\u002B00:00",
+    "size": "2.7 MB",
+    "tags": [
+      "Wallpaper",
+      "Animals",
+      "Illustration",
+      "Static",
+      "White Cat by the Beach"
+    ],
+    "colors": [
+      "Blue",
+      "White",
+      "Cyan",
+      "Silver"
+    ]
   }
 ]
