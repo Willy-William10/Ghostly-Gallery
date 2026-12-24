@@ -29,5 +29,36 @@
       "White",
       "Silver"
     ]
+  },
+  {
+    "id": "a0791a2f-aa62-4941-ae8e-bace3257efaa",
+    "title": "Cats at a Cafe",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/cats-at-a-cafe-a0791a2f.png",
+    "preview": "assets/wallpapers/cats-at-a-cafe-a0791a2f.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-24T20:45:56.1813504\u002B00:00",
+    "size": "4.7 MB",
+    "tags": [
+      "Wallpaper",
+      "Animals",
+      "Illustration",
+      "Static",
+      "Cats at a Cafe"
+    ],
+    "colors": [
+      "Yellow",
+      "Olive",
+      "Gray",
+      "Orange"
+    ]
   }
 ]
