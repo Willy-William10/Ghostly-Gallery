@@ -91,5 +91,36 @@
       "Green",
       "White"
     ]
+  },
+  {
+    "id": "86c1d7c4-1dd2-4929-86de-aa7970e67200",
+    "title": "Cats Reading Together",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/cats-reading-together-86c1d7c4.png",
+    "preview": "assets/wallpapers/cats-reading-together-86c1d7c4.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-24T20:46:32.6313530\u002B00:00",
+    "size": "4.3 MB",
+    "tags": [
+      "Wallpaper",
+      "Animals",
+      "Illustration",
+      "Static",
+      "Cats Reading Together"
+    ],
+    "colors": [
+      "Yellow",
+      "Blue",
+      "White",
+      "Gray"
+    ]
   }
 ]
