@@ -247,5 +247,37 @@
       "Blue",
       "Gray"
     ]
+  },
+  {
+    "id": "5b3694f5-27c7-4a1a-851b-d3dd94f2643d",
+    "title": "Ouroboros Symbol",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Abstract",
+    "aesthetic": "Geometric",
+    "style": "Geometric",
+    "state": "static",
+    "file": "assets/wallpapers/ouroboros-symbol-5b3694f5.png",
+    "preview": "assets/wallpapers/ouroboros-symbol-5b3694f5.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-25T22:17:31.6206407\u002B00:00",
+    "size": "102 KB",
+    "tags": [
+      "Wallpaper",
+      "Abstract",
+      "Geometric",
+      "Static",
+      "One Dark",
+      "Ouroboros Symbol"
+    ],
+    "colors": [
+      "Blue",
+      "Green",
+      "Cyan",
+      "Teal"
+    ]
   }
 ]
