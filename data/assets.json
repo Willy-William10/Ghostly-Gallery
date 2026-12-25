@@ -341,5 +341,36 @@
       "Gray",
       "Silver"
     ]
+  },
+  {
+    "id": "d801160f-cd2e-4dd0-8471-2ee05acab0bd",
+    "title": "Zelda Crest",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Gaming",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/zelda-crest-d801160f.png",
+    "preview": "assets/wallpapers/zelda-crest-d801160f.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-25T22:17:41.8134912\u002B00:00",
+    "size": "46 KB",
+    "tags": [
+      "Wallpaper",
+      "Gaming",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Zelda Crest"
+    ],
+    "colors": [
+      "Blue",
+      "Orange",
+      "Gray"
+    ]
   }
 ]
