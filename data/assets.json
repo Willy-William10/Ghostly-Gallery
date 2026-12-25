@@ -309,5 +309,37 @@
       "Blue",
       "Cyan"
     ]
+  },
+  {
+    "id": "21167b2a-87c4-4464-b0af-5adb567bfea7",
+    "title": "Zelda Breath of the Wild",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Gaming",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/zelda-breath-of-the-wild-21167b2a.jpg",
+    "preview": "assets/wallpapers/zelda-breath-of-the-wild-21167b2a.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-25T22:17:38.7804724\u002B00:00",
+    "size": "1010 KB",
+    "tags": [
+      "Wallpaper",
+      "Gaming",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Zelda Breath of the Wild"
+    ],
+    "colors": [
+      "Blue",
+      "Orange",
+      "Gray",
+      "Silver"
+    ]
   }
 ]
