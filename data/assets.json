@@ -404,5 +404,37 @@
       "Cyan",
       "Green"
     ]
+  },
+  {
+    "id": "5c3e615b-3544-4dc4-afca-7d73bfd48258",
+    "title": "Zelda Guardian Stalker",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Gaming",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/zelda-guardian-stalker-5c3e615b.png",
+    "preview": "assets/wallpapers/zelda-guardian-stalker-5c3e615b.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-25T22:17:50.3307963\u002B00:00",
+    "size": "1.5 MB",
+    "tags": [
+      "Wallpaper",
+      "Gaming",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Zelda Guardian Stalker"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Cyan",
+      "Red"
+    ]
   }
 ]
