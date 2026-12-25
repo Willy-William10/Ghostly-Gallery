@@ -1,23 +1,18 @@
 import {THEMES} from './themes.js';
 import {readAppearance,saveAppearance,previewTheme,applyAppearance} from './appearance.js';
 import {fillThemeSelect,paintThemePreview,mountCustomization} from './customize.js';
-const form=document.querySelector('#welcome-form'), speech=document.querySelector('#guide-speech');
-const sections=[...form.querySelectorAll('[data-step]')];let step=0;
+import {PREFERENCE_CHOICES,renderPreferenceChoices} from './preferences.js';
+
+const form=document.querySelector('#welcome-form');
+const sections=[...form.querySelectorAll('[data-step]')];
+const entry=document.querySelector('#entry-screen'), setup=document.querySelector('#setup-content');
+let step=0, transitioning=false;
 let previous={};try{previous=JSON.parse(localStorage.getItem('ghostly_user_profile_v1')||'{}')||{}}catch{}
 const appearance=readAppearance();
-const choices={
-  categories:['Abstract','Animals','Anime','Architecture','Art','Gaming','Holidays','Landscapes','Minimal','Music','Nature','Retro','Space','Sports','Technology'],
-  styles:['Minimal','Cinematic','3D','Illustration','Pixel Art','Photography','Vector','Anime','Painterly','Geometric','Retro','Vaporwave','Cyberpunk','Fantasy','Hand Drawn'],
-  types:[['Desktop wallpapers','desktop-wallpapers'],['Phone wallpapers','phone-wallpapers'],['Mouse cursors','mouse-cursors'],['Icon packs','icon-packs']]
-};
-for(const [id,items] of Object.entries(choices)){
-  const name=({categories:'category',styles:'style',types:'assetType'})[id];
-  const selected=({categories:previous.preferredCategories,styles:previous.preferredStyles,types:previous.preferredAssetTypes})[id]||[];
-  for(const item of items){
-    const [label,value]=Array.isArray(item)?item:[item,item];
-    const l=document.createElement('label'),i=document.createElement('input');i.type='checkbox';i.name=name;i.value=value;i.checked=selected.includes(value);
-    const span=document.createElement('span');span.textContent=label;l.append(i,span);document.querySelector('#'+id).append(l);
-  }
+for(const [id,items] of Object.entries(PREFERENCE_CHOICES)){
+  renderPreferenceChoices(document.querySelector('#'+id),items,
+    ({categories:'category',styles:'style',types:'assetType'})[id],
+    ({categories:previous.preferredCategories,styles:previous.preferredStyles,types:previous.preferredAssetTypes})[id]||[]);
 }
 fillThemeSelect(form.elements.theme);
 form.elements.username.value=previous.username||'';
@@ -32,33 +27,82 @@ form.elements.theme.addEventListener('change',()=>{
 const custom=mountCustomization(document.querySelector('#signup-custom-controls'),appearance,p=>applyAppearance(p));
 function render(){
   sections.forEach((s,i)=>s.hidden=i!==step);
-  document.querySelector('#step-count').textContent='Step '+(step+1)+' of 4';
+  document.querySelector('#step-count').textContent='Step '+(step+1)+' of '+sections.length;
   document.querySelector('#progress').value=step+1;
   document.querySelector('#back').hidden=step===0;
-  document.querySelector('#continue').textContent=step===3?'Enter Gallery →':'Continue →';
-  const n=form.elements.username.value.trim();
-  speech.textContent=[n?'Hello, '+n+'!':'Hello! I’m your Gallery guide.',n+', let’s find what you enjoy.', 'Which files would you like to see?', 'Make this space feel like yours.'][step];
+  document.querySelector('#continue').textContent=step===sections.length-1?'Enter Gallery →':'Continue →';
+  if(step===4)renderReview();
 }
-form.elements.username.addEventListener('input',render);
-document.querySelector('#back').onclick=()=>{step=Math.max(0,step-1);render()};
+function renderReview(){
+  const data=new FormData(form),review=document.querySelector('#setup-review');
+  const theme=THEMES.find(t=>t.id===data.get('theme'));
+  const appearance=custom.value();
+  const labels=new Map(PREFERENCE_CHOICES.types.map(([label,value])=>[value,label]));
+  const rows=[
+    ['Display name',data.get('username')],
+    ['Categories',data.getAll('category').join(', ')||'None selected'],
+    ['Styles',data.getAll('style').join(', ')||'None selected'],
+    ['Asset types',data.getAll('assetType').map(v=>labels.get(v)||v).join(', ')||'None selected'],
+    ['Theme',theme?.name||'Ghostlight'],
+    ['Bar size',appearance.barSize]
+  ];
+  review.replaceChildren();
+  for(const [label,value] of rows){
+    const term=document.createElement('dt'),detail=document.createElement('dd');
+    term.textContent=label;detail.textContent=value;review.append(term,detail);
+  }
+}
+const delay=ms=>new Promise(resolve=>setTimeout(resolve,ms));
+async function goToStep(next){
+  if(transitioning||next<0||next>=sections.length)return;
+  transitioning=true;
+  const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const panel=document.querySelector('.welcome-panel');
+  if(!reduced){panel.classList.add('step-leaving');await delay(160)}
+  step=next;render();
+  window.scrollTo({top:0,behavior:'instant'});
+  panel.classList.remove('step-leaving');
+  if(!reduced){panel.classList.add('step-entering');await delay(240);panel.classList.remove('step-entering')}
+  const heading=sections[step].querySelector('h1');
+  heading.tabIndex=-1;heading.focus({preventScroll:true});
+  transitioning=false;
+}
+function startSetup(){
+  entry.hidden=true;setup.hidden=false;render();
+  form.elements.username.focus({preventScroll:true});
+}
+document.querySelector('#start-signup').addEventListener('click',startSetup);
+document.querySelector('#start-login').addEventListener('click',()=>{
+  const notice=document.querySelector('#entry-notice');
+  notice.textContent='Cross-device login is unavailable in this build. You can set up a local Gallery profile.';
+  notice.hidden=false;
+});
+if(new URLSearchParams(location.search).has('edit'))startSetup();
+form.noValidate=true;
+document.querySelector('#back').addEventListener('click',()=>goToStep(step-1));
 form.addEventListener('submit',e=>{
-  e.preventDefault();const name=form.elements.username.value.trim(),err=document.querySelector('#welcome-error');
-  if(name.length<2){step=0;render();err.textContent='Enter at least two characters.';return}err.textContent='';
-  if(step<3){step++;render();return}
+  e.preventDefault();if(transitioning)return;
+  const name=form.elements.username.value.trim(),err=document.querySelector('#welcome-error');
+  if(name.length<2){
+    if(step!==0)goToStep(0);
+    else form.elements.username.focus();
+    err.textContent='Enter at least two characters.';return;
+  }
+  err.textContent='';
+  if(step<sections.length-1){goToStep(step+1);return}
   const data=new FormData(form),theme=previewTheme(data.get('theme'));
-  const profile={...previous,id:previous.id||crypto.randomUUID(),username:name,preferredCategories:data.getAll('category'),preferredStyles:data.getAll('style'),preferredAssetTypes:data.getAll('assetType'),interests:previous.interests||[],vibe:previous.vibe||'calm',stats:previous.stats||{totalDownloads:0,totalFavorites:0,categoryVisits:{},styleInteractions:{},registeredTimestamp:Date.now()},themePreference:theme,hasCompletedOnboarding:true};
+  const profile={...previous,id:previous.id||crypto.randomUUID(),username:name,
+    preferredCategories:data.getAll('category'),preferredStyles:data.getAll('style'),
+    preferredAssetTypes:data.getAll('assetType'),interests:previous.interests||[],
+    vibe:previous.vibe||'calm',stats:previous.stats||{totalDownloads:0,totalFavorites:0,categoryVisits:{},styleInteractions:{},registeredTimestamp:Date.now()},
+    themePreference:theme,hasCompletedOnboarding:true};
   localStorage.setItem('ghostly_user_profile_v1',JSON.stringify(profile));
   localStorage.setItem('ghostly.theme.registry.v1',theme);
   saveAppearance(custom.value());
-  const loading=document.querySelector('#gallery-loading');
-  loading.hidden=false;
+  if(!previous.hasCompletedOnboarding&&!new URLSearchParams(location.search).has('edit')){
+    sessionStorage.setItem('ghostly.tutorial.pending','0');
+  }
+  document.querySelector('#gallery-loading').hidden=false;
   document.querySelector('.welcome-layout').inert=true;
   setTimeout(()=>location.replace('index.html'),5000);
 });
-document.addEventListener('pointermove',e=>{
-  const r=document.querySelector('.guide-ghost').getBoundingClientRect();
-  const x=Math.max(-4,Math.min(4,(e.clientX-r.left-r.width/2)/65));
-  const y=Math.max(-3,Math.min(3,(e.clientY-r.top-r.height/2)/65));
-  document.querySelector('.ghost-eyes').style.transform='translate('+x+'px,'+y+'px)';
-});
-render();

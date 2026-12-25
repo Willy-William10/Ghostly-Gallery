@@ -1,11 +1,11 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Welcome · Ghostly Gallery</title><link rel="stylesheet" href="modern.css"><link rel="stylesheet" href="gallery-updates.css"><link rel="stylesheet" href="customization.css"></head>
+<title>Welcome · Ghostly Gallery</title><link rel="stylesheet" href="modern.css"><link rel="stylesheet" href="gallery-updates.css"><link rel="stylesheet" href="customization.css"><link rel="stylesheet" href="ui-revisions.css"></head>
 <body class="welcome-body">
 <main class="welcome-layout">
-  <div class="welcome-brand">✦ Ghostly Gallery</div>
   <div class="welcome-stage">
     <aside class="ghost-stage" aria-label="Ghostly guide">
+      <div class="welcome-brand">✦ Ghostly Gallery</div>
       <div class="ghost-orbit" aria-hidden="true"></div>
       <svg class="guide-ghost" viewBox="0 0 200 220" aria-hidden="true">
         <defs><linearGradient id="ghost-fill" x2=".8" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#b9c8ff"/></linearGradient></defs>
@@ -13,10 +13,20 @@
         <g class="ghost-eyes" fill="#263357"><ellipse cx="78" cy="92" rx="9" ry="15"/><ellipse cx="121" cy="92" rx="9" ry="15"/></g>
         <path class="ghost-mouth" d="M89 125q11 13 22 0" fill="none" stroke="#263357" stroke-width="5" stroke-linecap="round"/>
       </svg>
-      <p class="guide-speech" id="guide-speech" aria-live="polite">Hello! I’m your Gallery guide.</p>
+      <p class="guide-speech" id="guide-speech">A little guide to your Gallery.</p>
     </aside>
     <section class="welcome-panel">
-      <div class="step-progress"><span id="step-count">Step 1 of 4</span><progress id="progress" max="4" value="1"></progress></div>
+      <section id="entry-screen" class="entry-screen">
+        <p class="welcome-kicker">GHOSTLY GALLERY</p><h1>Welcome to the Gallery.</h1>
+        <p>Set up your Gallery space to choose your interests and appearance.</p>
+        <div class="entry-actions">
+          <button type="button" id="start-signup">Sign Up</button>
+          <button type="button" id="start-login">Login</button>
+        </div>
+        <p id="entry-notice" class="entry-notice" role="status" hidden></p>
+      </section>
+      <div id="setup-content" hidden>
+      <div class="step-progress"><span id="step-count">Step 1 of 5</span><progress id="progress" max="5" value="1"></progress></div>
       <form id="welcome-form">
         <section data-step="0"><p class="welcome-kicker">YOUR GALLERY</p><h1>What should we call you?</h1><p>Choose a display name for this browser.</p>
           <label>Display name<input name="username" maxlength="32" autocomplete="nickname" required placeholder="Your name"></label></section>
@@ -28,9 +38,13 @@
           <label class="custom-field">Theme<select name="theme" id="signup-theme"></select></label>
           <div class="theme-preview" id="signup-theme-preview"><span class="preview-swatch" aria-hidden="true"></span><span data-theme-name></span></div>
           <div class="customizer" id="signup-custom-controls"></div></section>
+        <section data-step="4" hidden><p class="welcome-kicker">YOUR SPACE</p><h1>Review your Gallery.</h1>
+          <p>Check your choices before entering your local Gallery.</p>
+          <dl class="setup-review" id="setup-review"></dl></section>
         <p id="welcome-error" role="alert"></p>
         <div class="welcome-actions"><button type="button" id="back">Back</button><button type="submit" id="continue">Continue →</button></div>
       </form>
+      </div>
     </section>
   </div>
 </main>

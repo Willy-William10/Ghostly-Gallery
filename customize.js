@@ -63,7 +63,8 @@ export function mountCustomization(target,initial,onChange=()=>{}){
   const barBody=make('div','custom-body');
   const fields=make('div','custom-fields');
   fields.append(selectField('Bar size',[['compact','Compact'],['normal','Normal'],['large','Large']],'barSize'),
-    selectField('Labels',[['auto','Automatic'],['icons','Icons only'],['both','Icons and labels']],'barLabels'));
+    selectField('Labels',[['auto','Automatic'],['icons','Icons only'],['both','Icons and labels']],'barLabels'),
+    selectField('Icon colours',[['auto','Automatic'],['mono','Monochrome'],['color','Category colours']],'barIconStyle'));
   barBody.append(fields,make('p','custom-hint','Choose which items appear. Home and Settings stay available.'));
   const checks=make('div','custom-checks');
   for(const [id,label,fixed] of BAR_ITEMS){

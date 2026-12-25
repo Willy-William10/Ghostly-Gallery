@@ -1,6 +1,8 @@
 import {readAppearance,saveAppearance,syncHomeLayout} from './appearance.js';
 import {fillThemeSelect,paintThemePreview,mountCustomization} from './customize.js';
 import {initGalleryBar,closeGalleryBar,focusGallerySearch,refreshGalleryBar} from './bar.js';
+import {openPreferences} from './preferences.js';
+import {startPendingTutorial} from './tutorial.js';
 import { playUiSound, setSoundEffectsEnabled, soundEffectsEnabled } from "./sounds.js";
 import { THEMES, THEME_BY_ID, THEME_ALIASES } from "./themes.js";
 import { Analytics } from "./analytics.js?v=gg2-analytics-2";
@@ -93,6 +95,7 @@ Analytics.trackPageview({ view: state.view, assetId: state.openAssetId || "" });
 if (state.view === "collections") Analytics.trackCollectionViewed({ collectionId: "all-collections", collection: "Collections & packages" });
 loadAssets();
 startBackgroundCatalogSync();
+if(state.profile)startPendingTutorial();
 
 function bindEvents() {
   document.querySelector("#settings-open").addEventListener("click", () => { closeGalleryBar(); elements.settingsDialog.showModal(); playUiSound("open"); });
@@ -923,7 +926,15 @@ function showProfile() {
   updateDashboard();
 }
 
-function openProfileEditor() { location.href = "welcome.html?edit=1"; }
+function openProfileEditor() {
+  if(!state.profile)return;
+  openPreferences(state.profile,changes=>{
+    Object.assign(state.profile,changes);
+    try{localStorage.setItem("ghostly_user_profile_v1",JSON.stringify(state.profile));}
+    catch{showToast("Preferences are available for this visit only.");}
+    showProfile();renderGallery();showToast("Preferences saved.");
+  });
+}
 
 function updateDashboard() {
   if (!state.profile) return;

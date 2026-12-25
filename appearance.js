@@ -11,19 +11,28 @@ export const FONT_OPTIONS = [
   ['trebuchet','Trebuchet MS','"Trebuchet MS", sans-serif'],
   ['candara','Candara','Candara, "Segoe UI", sans-serif'],
   ['bahnschrift','Bahnschrift','Bahnschrift, "Segoe UI", sans-serif'],
+  ['segoe-light','Segoe UI Light','"Segoe UI Light", "Segoe UI", sans-serif'],
+  ['franklin','Franklin Gothic Medium','"Franklin Gothic Medium", Arial, sans-serif'],
+  ['century-gothic','Century Gothic','"Century Gothic", Arial, sans-serif'],
+  ['gill-sans','Gill Sans','"Gill Sans", "Trebuchet MS", sans-serif'],
   ['serif','Georgia','Georgia, serif'],
   ['cambria','Cambria','Cambria, Georgia, serif'],
   ['palatino','Palatino','"Palatino Linotype", Palatino, serif'],
   ['times','Times New Roman','"Times New Roman", serif'],
   ['constantia','Constantia','Constantia, Georgia, serif'],
+  ['garamond','Garamond','Garamond, Georgia, serif'],
+  ['baskerville','Baskerville','Baskerville, Georgia, serif'],
+  ['book-antiqua','Book Antiqua','"Book Antiqua", Palatino, serif'],
   ['mono','Monospace','ui-monospace, monospace'],
-  ['consolas','Consolas','Consolas, "Courier New", monospace']
+  ['consolas','Consolas','Consolas, "Courier New", monospace'],
+  ['cascadia','Cascadia Code','"Cascadia Code", Consolas, monospace'],
+  ['courier','Courier New','"Courier New", monospace']
 ];
 export const BAR_ITEMS = [
   ['home','Home',true],['recommended','For you'],['wallpapers','Desktop'],
   ['phone-wallpapers','Phone'],['cursors','Cursors'],['icons','Icons'],
   ['collections','Collections & packages'],['favorites','Favourites'],
-  ['settings','Settings',true],['repository','Repository'],['search','Search'],['filter','Filter']
+  ['settings','Settings',true],['repository','Repo'],['search','Search'],['filter','Filter']
 ];
 export const HOME_ITEMS = [
   ['stats','Activity summary'],['links','Quick links'],['activity','Category activity'],
@@ -32,13 +41,14 @@ export const HOME_ITEMS = [
 const allBar = BAR_ITEMS.map(([id])=>id);
 const allHome = HOME_ITEMS.map(([id])=>id);
 export const NAV_ORDER=['home','recommended','wallpapers','phone-wallpapers','cursors','icons','collections','favorites','settings'];
-export const defaults = {font:'system',barSize:'normal',barLabels:'auto',
+export const defaults = {font:'system',barSize:'normal',barLabels:'auto',barIconStyle:'auto',
   barItems:allBar,barOrder:NAV_ORDER,homeItems:allHome,homeOrder:allHome};
 export function normalizeAppearance(value={}) {
   const p = {...defaults,...value};
   if (!FONT_OPTIONS.some(([id])=>id===p.font)) p.font='system';
   if (!['compact','normal','large'].includes(p.barSize)) p.barSize='normal';
   if (!['auto','icons','both'].includes(p.barLabels)) p.barLabels='auto';
+  if (!['auto','mono','color'].includes(p.barIconStyle)) p.barIconStyle='auto';
   const list=(v,allowed)=>Array.isArray(v)?[...new Set(v.filter(x=>allowed.includes(x)))]:[...allowed];
   p.barItems=list(p.barItems,allBar);
   for(const [id,,fixed] of BAR_ITEMS) if(fixed&&!p.barItems.includes(id)) p.barItems.push(id);
@@ -48,7 +58,7 @@ export function normalizeAppearance(value={}) {
   p.homeItems=list(p.homeItems,allHome);
   p.homeOrder=list(p.homeOrder,allHome);
   for(const id of allHome) if(!p.homeOrder.includes(id)) p.homeOrder.push(id);
-  return {font:p.font,barSize:p.barSize,barLabels:p.barLabels,barItems:p.barItems,barOrder:p.barOrder,
+  return {font:p.font,barSize:p.barSize,barLabels:p.barLabels,barIconStyle:p.barIconStyle,barItems:p.barItems,barOrder:p.barOrder,
     homeItems:p.homeItems,homeOrder:p.homeOrder};
 }
 export function readAppearance(){
@@ -61,6 +71,7 @@ export function applyAppearance(p=readAppearance()){
   root.dataset.nav='unified';
   root.dataset.barSize=p.barSize;
   root.dataset.barLabels=p.barLabels;
+  root.dataset.barIconStyle=p.barIconStyle;
   const font=FONT_OPTIONS.find(([id])=>id===p.font)[2];
   root.style.setProperty('--reader-font',font);
   root.style.setProperty('--heading-font',p.font==='system'?'Georgia, serif':font);
