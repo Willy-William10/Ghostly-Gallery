@@ -103,6 +103,12 @@
         <a class="button-primary" href="ghga.html">Open GHGA converter</a>
       </section>
       <section class="settings-block settings-sound"><div><h3>Button sounds</h3><p>Sound effects play only in this browser.</p></div><button class="sound-toggle" id="sound-toggle" type="button" aria-label="Mute button sounds" aria-pressed="true"><span class="sound-icon" aria-hidden="true"></span></button></section>
+      <section class="settings-block backup-controls" data-gallery-backup>
+        <h3>Backup and restore</h3><p>Transfer your local profile, appearance, favourites and activity using a backup file.</p>
+        <div class="backup-actions"><button class="button-secondary" type="button" data-backup-export>Download backup</button><button class="button-secondary" type="button" data-backup-import>Restore backup</button></div>
+        <input type="file" accept=".json,application/json" data-backup-file hidden>
+        <p role="status" data-backup-status></p>
+      </section>
       <button class="dashboard-reset" id="reset-profile" type="button">Reset browser profile and activity</button>
       <p class="settings-footnote">Your profile, theme, and favourites stay in this browser.</p>
     </div>

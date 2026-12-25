@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Welcome · Ghostly Gallery</title><link rel="stylesheet" href="modern.css"><link rel="stylesheet" href="gallery-updates.css"><link rel="stylesheet" href="customization.css"><link rel="stylesheet" href="ui-revisions.css"></head>
+<title>Welcome · Ghostly Gallery</title><link rel="stylesheet" href="modern.css"><link rel="stylesheet" href="gallery-updates.css"><link rel="stylesheet" href="customization.css"><link rel="stylesheet" href="ui-revisions.css"><link rel="icon" type="image/png" sizes="96x96" href="assets/brand/ghostly-favicon.png"><link rel="apple-touch-icon" href="assets/brand/ghostly-favicon.png"></head>
 <body class="welcome-body">
 <main class="welcome-layout">
   <div class="welcome-stage">
@@ -16,14 +16,14 @@
       <p class="guide-speech" id="guide-speech">A little guide to your Gallery.</p>
     </aside>
     <section class="welcome-panel">
-      <section id="entry-screen" class="entry-screen">
+      <section id="entry-screen" class="entry-screen" data-gallery-backup>
         <p class="welcome-kicker">GHOSTLY GALLERY</p><h1>Welcome to the Gallery.</h1>
         <p>Set up your Gallery space to choose your interests and appearance.</p>
         <div class="entry-actions">
           <button type="button" id="start-signup">Sign Up</button>
-          <button type="button" id="start-login">Login</button>
+          <button type="button" id="start-login" data-backup-import>Import your JSON backup</button>
         </div>
-        <p id="entry-notice" class="entry-notice" role="status" hidden></p>
+        <input type="file" accept=".json,application/json" data-backup-file hidden><p class="entry-notice" role="status" data-backup-status></p>
       </section>
       <div id="setup-content" hidden>
       <div class="step-progress"><span id="step-count">Step 1 of 5</span><progress id="progress" max="5" value="1"></progress></div>

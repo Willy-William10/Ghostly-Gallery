@@ -118,9 +118,10 @@ html:has(#settings-dialog[open]) .gallery-bar #settings-open .nav-icon{stroke:va
   padding:clamp(20px,3vw,38px);background:var(--surface);border-color:var(--line);
   color:var(--text);transition:opacity .16s ease,transform .16s ease;
 }
-.welcome-panel.step-leaving{opacity:0;transform:translateY(5px)}
-.welcome-panel.step-entering{animation:step-enter .24s ease both}
-@keyframes step-enter{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}
+#welcome-form .step-leaving{animation:step-leave .15s ease both;pointer-events:none}
+#welcome-form .step-entering{animation:step-enter .24s ease both}
+@keyframes step-leave{from{opacity:1}to{opacity:0}}
+@keyframes step-enter{from{opacity:0}to{opacity:1}}
 .welcome-kicker,.step-progress{color:var(--muted)}
 .welcome-panel input:not([type="checkbox"]),.welcome-panel select{
   background:var(--bg);color:var(--text);border-color:var(--line);
@@ -196,6 +197,37 @@ html:has(#settings-dialog[open]) .gallery-bar #settings-open .nav-icon{stroke:va
 .tour-leaving .tour-card,.tour-leaving .tour-line,.tour-leaving .tour-pointer,
 .tour-leaving .tour-spotlight{opacity:0;transition:opacity .4s}
 @media(prefers-reduced-motion:reduce){
-  .tour-ghost-hand,.welcome-panel.step-entering{animation:none!important}
+  .tour-ghost-hand,#welcome-form .step-entering,#welcome-form .step-leaving{animation:none!important}
   .welcome-panel{transition:none}
 }
+
+
+/* The fixed guide can look toward the pointer without moving with page scroll. */
+.ghost-stage .guide-ghost{
+  translate:var(--look-x,0px) var(--look-y,0px);
+  transition:translate .22s ease-out;
+  animation:guide-float 3.8s ease-in-out infinite;
+}
+.ghost-stage .ghost-eyes{transition:transform .18s ease-out}
+@keyframes guide-float{
+  0%,100%{transform:translateY(0) rotate(-1deg)}
+  50%{transform:translateY(-6px) rotate(1deg)}
+}
+.welcome-layout{animation:welcome-appear .35s ease both}
+.entry-screen.entry-leaving{animation:step-leave .15s ease both;pointer-events:none}
+#setup-content.setup-entering{animation:step-enter .24s ease both}
+.entry-screen.entry-pulse{animation:entry-pulse .3s ease both}
+@keyframes entry-pulse{0%,100%{opacity:1}45%{opacity:.72}}
+@keyframes welcome-appear{from{opacity:0}to{opacity:1}}
+.entry-notice:empty{display:none}
+.backup-controls{display:grid;gap:10px}
+.backup-controls h3,.backup-controls p{margin:0}
+.backup-controls p{color:var(--muted);line-height:1.5}
+.backup-controls [data-backup-status]:empty{display:none}
+.backup-actions{display:flex;flex-wrap:wrap;gap:8px}
+@media(prefers-reduced-motion:reduce){
+  .welcome-layout,.ghost-stage .guide-ghost,.entry-screen.entry-leaving,
+  #setup-content.setup-entering,.entry-screen.entry-pulse{animation:none!important;transition:none!important}
+}
+
+.welcome-panel h1:focus{outline:none}

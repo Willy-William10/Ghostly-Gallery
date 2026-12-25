@@ -1,3 +1,4 @@
+import {bindBackupControls} from './backup.js';
 import {THEMES} from './themes.js';
 import {readAppearance,saveAppearance,previewTheme,applyAppearance} from './appearance.js';
 import {fillThemeSelect,paintThemePreview,mountCustomization} from './customize.js';
@@ -57,26 +58,28 @@ async function goToStep(next){
   if(transitioning||next<0||next>=sections.length)return;
   transitioning=true;
   const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const panel=document.querySelector('.welcome-panel');
-  if(!reduced){panel.classList.add('step-leaving');await delay(160)}
+  const current=sections[step],incoming=sections[next];
+  if(!reduced){current.classList.add('step-leaving');await delay(150)}
+  current.classList.remove('step-leaving');
   step=next;render();
   window.scrollTo({top:0,behavior:'instant'});
-  panel.classList.remove('step-leaving');
-  if(!reduced){panel.classList.add('step-entering');await delay(240);panel.classList.remove('step-entering')}
+  if(!reduced){incoming.classList.add('step-entering');await delay(240);incoming.classList.remove('step-entering')}
   const heading=sections[step].querySelector('h1');
   heading.tabIndex=-1;heading.focus({preventScroll:true});
   transitioning=false;
 }
-function startSetup(){
+async function startSetup(){
+  if(transitioning)return;
+  transitioning=true;
+  const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!reduced){entry.classList.add('entry-leaving');await delay(150)}
   entry.hidden=true;setup.hidden=false;render();
+  if(!reduced){setup.classList.add('setup-entering');await delay(240);setup.classList.remove('setup-entering')}
   form.elements.username.focus({preventScroll:true});
+  transitioning=false;
 }
 document.querySelector('#start-signup').addEventListener('click',startSetup);
-document.querySelector('#start-login').addEventListener('click',()=>{
-  const notice=document.querySelector('#entry-notice');
-  notice.textContent='Cross-device login is unavailable in this build. You can set up a local Gallery profile.';
-  notice.hidden=false;
-});
+bindBackupControls();
 if(new URLSearchParams(location.search).has('edit'))startSetup();
 form.noValidate=true;
 document.querySelector('#back').addEventListener('click',()=>goToStep(step-1));
@@ -106,3 +109,24 @@ form.addEventListener('submit',e=>{
   document.querySelector('.welcome-layout').inert=true;
   setTimeout(()=>location.replace('index.html'),5000);
 });
+
+const stage=document.querySelector('.ghost-stage');
+const ghost=stage.querySelector('.guide-ghost'),eyes=ghost.querySelector('.ghost-eyes');
+const motion=matchMedia('(prefers-reduced-motion: reduce)');
+document.addEventListener('pointermove',event=>{
+  if(motion.matches||event.pointerType==='touch')return;
+  const r=ghost.getBoundingClientRect();
+  const dx=event.clientX-(r.left+r.width/2),dy=event.clientY-(r.top+r.height/2);
+  const x=Math.max(-1,Math.min(1,dx/Math.max(innerWidth*.4,1)));
+  const y=Math.max(-1,Math.min(1,dy/Math.max(innerHeight*.4,1)));
+  ghost.style.setProperty('--look-x',(x*9)+'px');
+  ghost.style.setProperty('--look-y',(y*7)+'px');
+  eyes.style.transform='translate('+(x*4)+'px,'+(y*3)+'px)';
+},{passive:true});
+document.querySelector('#start-login').addEventListener('click',()=>{
+  if(motion.matches)return;
+  entry.classList.remove('entry-pulse');
+  void entry.offsetWidth;
+  entry.classList.add('entry-pulse');
+},{capture:true});
+entry.addEventListener('animationend',()=>entry.classList.remove('entry-pulse'));

@@ -1,3 +1,4 @@
+import {bindBackupControls} from './backup.js';
 import {readAppearance,saveAppearance,syncHomeLayout} from './appearance.js';
 import {fillThemeSelect,paintThemePreview,mountCustomization} from './customize.js';
 import {initGalleryBar,closeGalleryBar,focusGallerySearch,refreshGalleryBar} from './bar.js';
@@ -75,6 +76,7 @@ function saveFavorites() {
   catch { showToast("Favourites are saved for this visit."); }
 }
 
+bindBackupControls();
 mountCustomization(document.querySelector("#settings-custom-controls"),readAppearance(),saveAppearance);
 document.addEventListener("ghostly:appearance",event=>syncHomeLayout(state.view==="home",event.detail));
 applyTheme(readTheme());
