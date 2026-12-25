@@ -185,5 +185,37 @@
       "Gray",
       "Yellow"
     ]
+  },
+  {
+    "id": "14eff33d-f587-4b1b-8167-a18be72a0f2c",
+    "title": "Hylian Shield",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/hylian-shield-14eff33d.png",
+    "preview": "assets/wallpapers/hylian-shield-14eff33d.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-25T22:17:23.6600949\u002B00:00",
+    "size": "42 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Hylian Shield"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Purple",
+      "Pink"
+    ]
   }
 ]
