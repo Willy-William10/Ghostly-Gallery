@@ -153,5 +153,37 @@
       "Cyan",
       "Silver"
     ]
+  },
+  {
+    "id": "ec9b2015-07d4-46f4-881d-44af4d57270a",
+    "title": "Hylian Crest",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/hylian-crest-ec9b2015.png",
+    "preview": "assets/wallpapers/hylian-crest-ec9b2015.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-25T22:17:19.9364004\u002B00:00",
+    "size": "85 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Hylian Crest"
+    ],
+    "colors": [
+      "Blue",
+      "Orange",
+      "Gray",
+      "Yellow"
+    ]
   }
 ]
