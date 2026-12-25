@@ -217,5 +217,35 @@
       "Purple",
       "Pink"
     ]
+  },
+  {
+    "id": "867da1c5-fec0-43d7-91a2-ac27cec3a17a",
+    "title": "Master Sword",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/master-sword-867da1c5.png",
+    "preview": "assets/wallpapers/master-sword-867da1c5.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-25T22:17:28.2997357\u002B00:00",
+    "size": "54 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Master Sword"
+    ],
+    "colors": [
+      "Blue",
+      "Gray"
+    ]
   }
 ]
