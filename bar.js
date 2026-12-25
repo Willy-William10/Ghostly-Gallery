@@ -15,7 +15,7 @@ export function closeGalleryBar(restoreFocus=false){
 }
 export function focusGallerySearch(){
   if(!bar||searchBox.hidden)return false;
-  if(matchMedia('(max-width: 720px)').matches){
+  if(readAppearance().barLabels==='auto'||matchMedia('(max-width: 720px)').matches){
     bar.classList.add('is-search-open');
     searchToggle.setAttribute('aria-expanded','true');
     searchToggle.setAttribute('aria-label','Close search');
@@ -36,11 +36,8 @@ function layoutBar(){
   bar.classList.toggle('use-icons',prefs.barLabels!=='both');
   for(const item of items)item.classList.remove('show-label');
   if(prefs.barLabels==='auto'){
-    const visible=[...nav.children].filter(x=>!x.hidden);
-    const priority=[...visible.filter(x=>x.classList.contains('is-active')),...visible.filter(x=>!x.classList.contains('is-active'))];
-    for(const item of priority){
-      item.classList.add('show-label');
-      if(nav.scrollWidth>nav.clientWidth+1)item.classList.remove('show-label');
+    for(const item of nav.children){
+      item.classList.toggle('show-label',item.classList.contains('is-active'));
     }
   }
 }

@@ -231,3 +231,58 @@ html:has(#settings-dialog[open]) .gallery-bar #settings-open .nav-icon{stroke:va
 }
 
 .welcome-panel h1:focus{outline:none}
+
+
+/* Keep the welcome guide anchored while its gaze follows the pointer. */
+.ghost-stage .guide-ghost{
+  animation:guide-float 2.8s ease-in-out infinite;
+  transition:translate .28s ease-out;
+}
+@keyframes guide-float{
+  0%,100%{transform:translateY(0) rotate(-2deg)}
+  50%{transform:translateY(-12px) rotate(2deg)}
+}
+
+/* The tour's pointing mitten stays attached to the ghost. */
+.tour-point-left,.tour-point-right,.tour-idle-left,.tour-idle-right{display:none}
+.tour-ghost:not(.points-left) .tour-point-right,
+.tour-ghost:not(.points-left) .tour-idle-left,
+.tour-ghost.points-left .tour-point-left,
+.tour-ghost.points-left .tour-idle-right{display:block}
+.tour-mouth-talk{display:none}
+.is-talking .tour-mouth-smile{display:none}
+.is-talking .tour-mouth-talk{
+  display:block;transform-origin:90px 109px;
+  animation:mouth-talk .23s ease-in-out infinite alternate;
+}
+@keyframes mouth-talk{from{transform:scaleY(.45)}to{transform:scaleY(1.25)}}
+.tour-pointer{
+  width:16px;height:16px;border:2px solid var(--accent);border-radius:50%;
+  background:color-mix(in srgb,var(--accent) 25%,transparent);
+}
+.tour-card{
+  bottom:auto;right:auto;transform:none;width:min(285px,calc(100vw - 16px));
+  padding:12px 15px;border-radius:15px;
+}
+.tour-card h2{font-size:20px;margin:3px 0 5px}
+.tour-card .tour-transcript{
+  color:var(--muted);font-size:14px;line-height:1.45;
+  min-height:1.45em;overflow-wrap:anywhere;
+}
+.tour-next{margin-top:8px;font-size:12px}
+@media(prefers-reduced-motion:reduce){
+  .ghost-stage .guide-ghost,.is-talking .tour-mouth-talk{animation:none!important}
+}
+
+
+/* Automatic labels show the current tab's name. */
+html[data-bar-labels="auto"] .gallery-bar .bar-nav .nav-label{display:none}
+html[data-bar-labels="auto"] .gallery-bar .bar-nav .is-active .nav-label{display:block}
+html[data-bar-labels="auto"]:has(#settings-dialog[open]) .gallery-bar .bar-nav .is-active .nav-label{display:none}
+html[data-bar-labels="auto"]:has(#settings-dialog[open]) .gallery-bar #settings-open .nav-label{display:block}
+html[data-bar-labels="auto"] .gallery-bar .repo-link{font-size:0!important;gap:0!important}
+html[data-bar-labels="auto"] .gallery-bar .tool-button>span:not(.filter-active-dot){display:none}
+html[data-bar-labels="auto"] .gallery-bar .bar-search-toggle{display:flex}
+html[data-bar-labels="auto"] .gallery-bar .bar-search .top-search{display:none}
+html[data-bar-labels="auto"] .gallery-bar.is-search-open .bar-search .top-search{display:flex}
+html[data-bar-labels="auto"] .gallery-bar .top-search>svg{display:none}

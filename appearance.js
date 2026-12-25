@@ -36,7 +36,7 @@ export const BAR_ITEMS = [
 ];
 export const HOME_ITEMS = [
   ['stats','Activity summary'],['links','Quick links'],['activity','Category activity'],
-  ['saved','Recently saved'],['interests','Your interests'],['gallery','Gallery collection']
+  ['saved','Recently saved'],['interests','Your interests']
 ];
 const allBar = BAR_ITEMS.map(([id])=>id);
 const allHome = HOME_ITEMS.map(([id])=>id);
@@ -94,10 +94,9 @@ export function syncHomeLayout(isHome,p=readAppearance()){
   const sections=document.querySelector('#home-sections');
   const collection=document.querySelector('#collection');
   if(!dashboard||!sections||!collection)return;
-  if(isHome) sections.append(collection);
-  else dashboard.after(collection);
+  dashboard.after(collection);
+  collection.hidden=isHome;
   const nodes=[...sections.querySelectorAll('[data-home-section]')];
-  if(!isHome) collection.hidden=false;
   for(const id of p.homeOrder){
     const node=nodes.find(n=>n.dataset.homeSection===id);
     if(!node)continue;

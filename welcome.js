@@ -115,13 +115,13 @@ const ghost=stage.querySelector('.guide-ghost'),eyes=ghost.querySelector('.ghost
 const motion=matchMedia('(prefers-reduced-motion: reduce)');
 document.addEventListener('pointermove',event=>{
   if(motion.matches||event.pointerType==='touch')return;
-  const r=ghost.getBoundingClientRect();
+  const r=stage.querySelector('.ghost-orbit').getBoundingClientRect();
   const dx=event.clientX-(r.left+r.width/2),dy=event.clientY-(r.top+r.height/2);
-  const x=Math.max(-1,Math.min(1,dx/Math.max(innerWidth*.4,1)));
-  const y=Math.max(-1,Math.min(1,dy/Math.max(innerHeight*.4,1)));
-  ghost.style.setProperty('--look-x',(x*9)+'px');
-  ghost.style.setProperty('--look-y',(y*7)+'px');
-  eyes.style.transform='translate('+(x*4)+'px,'+(y*3)+'px)';
+  const x=Math.max(-1,Math.min(1,dx/Math.max(innerWidth*.35,1)));
+  const y=Math.max(-1,Math.min(1,dy/Math.max(innerHeight*.35,1)));
+  ghost.style.setProperty('--look-x',(x*22)+'px');
+  ghost.style.setProperty('--look-y',(y*14)+'px');
+  eyes.style.transform='translate('+(x*6)+'px,'+(y*4)+'px)';
 },{passive:true});
 document.querySelector('#start-login').addEventListener('click',()=>{
   if(motion.matches)return;

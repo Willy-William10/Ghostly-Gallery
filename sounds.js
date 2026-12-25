@@ -50,3 +50,35 @@ export function playUiSound(kind = "tap") {
     }
   } catch { /* Unsupported or blocked audio never interrupts a gallery action. */ }
 }
+
+
+// Short, original text blips for the Gallery guide.
+export function primeGuideAudio() {
+  if (!soundEffectsEnabled()) return;
+  const AudioContextType = window.AudioContext || window.webkitAudioContext;
+  if (!AudioContextType) return;
+  try {
+    audioContext ||= new AudioContextType();
+    if (audioContext.state === "suspended") audioContext.resume().catch(() => {});
+  } catch {}
+}
+
+export function playGuideBlip(character, position) {
+  if (!soundEffectsEnabled() || !audioContext || audioContext.state !== "running") return;
+  try {
+    const start = audioContext.currentTime + .004;
+    const pitch = 560 + ((character.charCodeAt(0) + position * 3) % 7) * 34;
+    const tone = audioContext.createOscillator();
+    const envelope = audioContext.createGain();
+    tone.type = "triangle";
+    tone.frequency.setValueAtTime(pitch, start);
+    tone.frequency.exponentialRampToValueAtTime(pitch * .88, start + .028);
+    envelope.gain.setValueAtTime(.0001, start);
+    envelope.gain.exponentialRampToValueAtTime(.009, start + .004);
+    envelope.gain.exponentialRampToValueAtTime(.0001, start + .032);
+    tone.connect(envelope).connect(audioContext.destination);
+    tone.onended = () => { tone.disconnect(); envelope.disconnect(); };
+    tone.start(start);
+    tone.stop(start + .035);
+  } catch {}
+}

@@ -539,7 +539,7 @@ function dateValue(value) { const date = Date.parse(value); return Number.isFini
 function viewLabel(view) { return view === "all" ? "All assets" : view === "favorites" ? "Favourites" : view === "recommended" ? "For you" : view === "home" ? "Home" : view === "collections" || view === "packages" ? "Collections & packages" : CATEGORIES[view]?.label || "Collection"; }
 function updateCollectionHeading() {
   const active = viewLabel(state.view);
-  elements.collectionTitle.textContent = state.view === "home" ? "Explore the gallery." : state.view === "all" ? "A strange little library." : `${active}.`;
+  elements.collectionTitle.textContent = state.view === "all" ? "A strange little library." : `${active}.`;
   elements.collectionKicker.textContent = ["home", "all"].includes(state.view) ? "THE COLLECTION" : state.view === "favorites" ? "KEPT CLOSE" : "THE COLLECTION / " + active.toLocaleUpperCase();
   elements.breadcrumb.textContent = state.view === "all" ? "The Gallery" : active;
   elements.sidebar.querySelectorAll(".nav-item[data-view]").forEach((button) => {
