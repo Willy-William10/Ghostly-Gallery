@@ -32,7 +32,7 @@ export const BAR_ITEMS = [
   ['home','Home',true],['recommended','For you'],['wallpapers','Desktop'],
   ['phone-wallpapers','Phone'],['cursors','Cursors'],['icons','Icons'],
   ['collections','Collections & packages'],['favorites','Favourites'],
-  ['settings','Settings',true],['repository','Repo'],['search','Search'],['filter','Filter']
+  ['settings','Settings',true],['repository','Repo'],['search','Search']
 ];
 export const HOME_ITEMS = [
   ['stats','Activity summary'],['links','Quick links'],['activity','Category activity'],

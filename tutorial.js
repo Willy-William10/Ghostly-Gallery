@@ -5,7 +5,7 @@ const steps=[
   [['#bar-nav'],'Navigation','This bar takes you around the Gallery. Scroll sideways to see more links when space is tight.'],
   [['[data-view="recommended"]','#bar-nav'],'For you','Explore recommendations shaped by the interests you chose during setup.'],
   [['#search-input','#bar-search-toggle','#bar-nav'],'Search','Search for assets by name or keyword. Press the slash key to jump to search.'],
-  [['#filter-toggle','#bar-nav'],'Filters','Narrow the collection by details such as asset type, style, and category.'],
+  [['#filter-toggle','#bar-nav'],'Filters','When browsing a collection, use Filter beside Sort to narrow results by category, style, and other details.'],
   [['[data-view="wallpapers"]','#bar-nav'],'Desktop and phone','Browse desktop wallpapers and phone wallpapers in their own sections.'],
   [['[data-view="cursors"]','#bar-nav'],'Cursors and icons','Explore cursor packs and icon packs from the navigation bar.'],
   [['[data-view="collections"]','#bar-nav'],'Collections','Find curated collections and packages together in one place.'],

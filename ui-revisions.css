@@ -286,3 +286,16 @@ html[data-bar-labels="auto"] .gallery-bar .bar-search-toggle{display:flex}
 html[data-bar-labels="auto"] .gallery-bar .bar-search .top-search{display:none}
 html[data-bar-labels="auto"] .gallery-bar.is-search-open .bar-search .top-search{display:flex}
 html[data-bar-labels="auto"] .gallery-bar .top-search>svg{display:none}
+
+
+/* Collection controls keep Filter on the left and Sort on the right. */
+.collection-controls{display:flex;align-items:center;gap:10px}
+.collection-controls .filter-wrap{position:relative;flex:0 0 auto;display:flex}
+.collection-controls .filter-trigger{position:relative;gap:6px}
+.collection-controls .filter-trigger svg{width:15px;height:15px}
+.collection-controls .filter-active-dot{
+  position:absolute;top:2px;right:2px;width:6px;height:6px;
+  border-radius:50%;background:var(--accent);
+}
+.collection-controls .active-filters{flex:1;min-width:0}
+.collection-controls .sort-wrap{margin-left:auto;flex:0 0 auto}
