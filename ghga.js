@@ -17,7 +17,7 @@ const status = $("#ghga-status");
 function splitList(value) { return value.split(/[\n,]/).map((item) => item.trim()).filter(Boolean).slice(0, 20); }
 function bytesLabel(value) { return value >= 1048576 ? `${(value / 1048576).toFixed(1)} MB` : `${Math.max(1, Math.round(value / 1024))} KB`; }
 function applyTheme(id, save = false) {
-  const theme = THEME_BY_ID.get(THEME_ALIASES[id] || id) || THEME_BY_ID.get("catppuccin-mocha");
+  const theme = THEME_BY_ID.get(THEME_ALIASES[id] || id) || THEME_BY_ID.get("ghostlight");
   document.documentElement.dataset.theme = theme.id;
   document.documentElement.dataset.themeScheme = theme.colorScheme;
   document.documentElement.style.colorScheme = theme.colorScheme;
@@ -30,7 +30,7 @@ function populate() {
   $("#ghga-theme").replaceChildren(...THEMES.map((theme) => new Option(theme.name, theme.id)));
   category.replaceChildren(...CATEGORIES.map((value) => new Option(value, value)));
   style.replaceChildren(...STYLES.map((value) => new Option(value, value)));
-  applyTheme(localStorage.getItem("ghostly.theme.registry.v1") || "catppuccin-mocha");
+  applyTheme(localStorage.getItem("ghostly.theme.registry.v1") || "ghostlight");
   $("#ghga-theme").addEventListener("change", () => applyTheme($("#ghga-theme").value, true));
 }
 async function createGhga(file, metadata) {

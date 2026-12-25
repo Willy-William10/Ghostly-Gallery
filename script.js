@@ -80,7 +80,7 @@ if (state.profile) {
   const params = new URL(location.href).searchParams;
   if (params.has("view") || params.has("category")) setView(state.view, false);
   else { setView("recommended", false); writeUrl(false); }
-} else { elements.onboarding.showModal(); }
+} else if (!sessionStorage.getItem("ghostly.guest")) { location.replace("welcome.html"); }
 renderThemeOptions();
 renderSortOptions();
 if (["dashboard", "collections"].includes(state.view) || CATEGORIES[state.view]) setView(state.view, false);
@@ -496,9 +496,9 @@ function renderGallery() {
   const isSpecificView = state.view !== "all";
   elements.emptyReturn.hidden = !CATEGORIES[state.view] || hasCriteria;
   if (!state.assets.length) elements.emptyDescription.textContent = "No published assets are available yet. Gallery admins publish new assets to the catalog.";
-  else if (hasCriteria) elements.emptyDescription.textContent = "No published assets match your search or filters.";
+  else if (hasCriteria) elements.emptyDescription.textContent = "No published assets match your search or filters. Browse the full collection while the shelves grow.";
   else if (state.view === "favorites" && !state.favorites.size) elements.emptyDescription.textContent = "Keep the things you love close. Favourite an asset and it will wait here for you.";
-  else if (state.view === "recommended") elements.emptyDescription.textContent = "No published assets match your selected interests yet.";
+  else if (state.view === "recommended") elements.emptyDescription.textContent = "No published assets match your selected interests yet. Browse the full collection while the shelves grow.";
   else if (state.view === "collections") elements.emptyDescription.textContent = "No published collections or packages are available yet. Gallery admins curate and publish them here.";
   else if (isSpecificView) elements.emptyDescription.textContent = `No published ${viewLabel(state.view).toLocaleLowerCase()} match this view yet.`;
   else elements.emptyDescription.textContent = "The shelves are waiting for their first little oddity.";
@@ -531,6 +531,8 @@ function recommendationScore(asset) {
   const corpus = [asset.title, asset.description, asset.theme, asset.aesthetic, asset.style, asset.type, ...asset.tags].join(" ").toLowerCase();
   const terms = { minimalism: ["minimal", "simple", "clean"], cyberpunk: ["cyber", "neon", "tech"], "fantasy-rpg": ["fantasy", "magic", "rpg", "arcane"], "nordic-nature": ["nature", "nordic", "forest", "rain", "snow"], "pixel-art": ["pixel", "8-bit"], "studio-abstract": ["abstract", "studio"], monochrome: ["mono", "black", "white", "ink"], "isometric-3d": ["isometric", "3d"] };
   for (const interest of state.profile.interests || []) if ((terms[interest] || []).some((term) => corpus.includes(term))) score += 2;
+  for (const category of state.profile.preferredCategories || []) if (String(asset.theme).toLowerCase() === category.toLowerCase()) score += 4;
+  for (const style of state.profile.preferredStyles || []) if (String(asset.style).toLowerCase() === style.toLowerCase()) score += 4;
   return score;
 }
 
@@ -621,9 +623,17 @@ function createDownload(asset, extraClass = "") {
 }
 
 function createPreview(asset) {
-  if (!asset.preview) return previewFallback();
+  const previewPath = asset.preview || (asset.file && /\.(?:png|jpe?g|webp|avif|svg|gif|mp4)(?:[?#].*)?$/i.test(asset.file) ? asset.file : "");
+  if (!previewPath) return previewFallback();
+  if (/\.mp4(?:[?#].*)?$/i.test(previewPath)) {
+    const video = el("video", "asset-preview-video");
+    video.src = previewPath; video.muted = true; video.loop = true; video.autoplay = true; video.playsInline = true; video.preload = "metadata";
+    video.setAttribute("aria-label", `Animated preview of ${asset.title}`);
+    video.addEventListener("error", () => video.replaceWith(previewFallback()), { once: true });
+    return video;
+  }
   const image = el("img");
-  image.src = asset.preview;
+  image.src = previewPath;
   image.alt = `Preview of ${asset.title}`;
   image.loading = "lazy";
   image.decoding = "async";
@@ -879,7 +889,7 @@ function readTheme() {
   return "ghostlight";
 }
 function applyTheme(themeId, save = false) {
-  const selected = THEME_BY_ID.get(THEME_ALIASES[themeId] || themeId) || THEME_BY_ID.get("catppuccin-mocha");
+  const selected = THEME_BY_ID.get(THEME_ALIASES[themeId] || themeId) || THEME_BY_ID.get("ghostlight");
   document.documentElement.dataset.theme = selected.id;
   document.documentElement.dataset.themeScheme = selected.colorScheme;
   document.documentElement.style.colorScheme = selected.colorScheme;
@@ -954,21 +964,7 @@ function showProfile() {
   updateDashboard();
 }
 
-function openProfileEditor() {
-  if (state.profile) {
-    elements.profileName.value = state.profile.username;
-    document.querySelectorAll('[name="interest"]').forEach((input) => { input.checked = state.profile.interests.includes(input.value); });
-    document.querySelectorAll('[name="assetType"]').forEach((input) => { input.checked = state.profile.preferredAssetTypes.includes(input.value); });
-    elements.onboardingForm.elements.vibe.value = state.profile.vibe;
-    document.querySelector("#onboarding-title").textContent = "Your Ghostly preferences";
-    elements.onboardingForm.querySelector(".onboarding-submit").innerHTML = 'Save preferences <span aria-hidden="true">↗</span>';
-  } else {
-    elements.onboardingForm.reset();
-    document.querySelector("#onboarding-title").textContent = "Welcome to Ghostly Gallery";
-    elements.onboardingForm.querySelector(".onboarding-submit").innerHTML = 'Enter Your Workspace <span aria-hidden="true">↗</span>';
-  }
-  elements.onboarding.showModal();
-}
+function openProfileEditor() { location.href = "welcome.html?edit=1"; }
 
 function updateDashboard() {
   if (!state.profile) return;
@@ -997,7 +993,7 @@ function updateDashboard() {
   if (!saved.length) {
     const empty = el("div", "dashboard-saved-empty");
     empty.append(el("span", "dashboard-saved-empty-icon", "♡"), el("strong", "", "Your saved gallery starts here"), el("p", "", "Tap the heart on anything you love, and it will be waiting here."));
-    const browse = el("button", "button-secondary", "Explore assets ↗"); browse.type = "button"; browse.addEventListener("click", () => setView("all", true)); empty.append(browse);
+    const browse = el("button", "button-secondary", "Browse assets ↗"); browse.type = "button"; browse.addEventListener("click", () => setView("all", true)); empty.append(browse);
     savedGrid.replaceChildren(empty);
   } else {
     savedGrid.replaceChildren(...saved.map((asset) => {
@@ -1016,7 +1012,7 @@ function resetLocalProfile() {
   document.querySelectorAll('[name="interest"], [name="assetType"]').forEach((input) => { input.checked = false; });
   document.querySelector("#onboarding-title").textContent = "Welcome to Ghostly Gallery";
   elements.onboardingForm.querySelector(".onboarding-submit").innerHTML = 'Enter Your Workspace <span aria-hidden="true">↗</span>';
-  setView("all", false); elements.onboarding.showModal(); showToast("Local profile and activity cleared.");
+  location.href = "welcome.html";
 }
 
 

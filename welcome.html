@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Welcome · Ghostly Gallery</title><link rel="stylesheet" href="modern.css"></head>
+<body class="welcome-body">
+<main class="welcome-layout">
+  <a class="welcome-brand" href="index.html">✦ Ghostly Gallery</a>
+  <div class="welcome-stage">
+    <aside class="ghost-stage" aria-label="Ghostly guide">
+      <div class="ghost-orbit" aria-hidden="true"></div>
+      <svg class="guide-ghost" viewBox="0 0 200 220" aria-hidden="true">
+        <defs><linearGradient id="ghost-fill" x2=".8" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#b9c8ff"/></linearGradient></defs>
+        <path d="M32 181V91C32 43 61 18 100 18s68 25 68 73v90q-13 24-27 3-13 24-27 3-14 23-28 0-15 20-27-2-16 19-27-4Z" fill="url(#ghost-fill)"/>
+        <g class="ghost-eyes" fill="#263357"><ellipse cx="78" cy="92" rx="9" ry="15"/><ellipse cx="121" cy="92" rx="9" ry="15"/></g>
+        <path class="ghost-mouth" d="M89 125q11 13 22 0" fill="none" stroke="#263357" stroke-width="5" stroke-linecap="round"/>
+      </svg>
+      <p class="guide-speech" id="guide-speech" aria-live="polite">Hello! I’m your Gallery guide.</p>
+    </aside>
+    <section class="welcome-panel">
+      <div class="step-progress"><span id="step-count">Step 1 of 4</span><progress id="progress" max="4" value="1"></progress></div>
+      <form id="welcome-form">
+        <section data-step="0"><p class="welcome-kicker">YOUR GALLERY</p><h1>What should we call you?</h1><p>Choose a display name for this browser.</p>
+          <label>Display name<input name="username" maxlength="32" autocomplete="nickname" required placeholder="Your name"></label></section>
+        <section data-step="1" hidden><p class="welcome-kicker">YOUR RECOMMENDATIONS</p><h1>What do you enjoy?</h1><p>Choose any categories and styles you like.</p>
+          <fieldset><legend>What do you enjoy?</legend><div class="welcome-choices" id="categories"></div></fieldset>
+          <fieldset><legend>What’s your style?</legend><div class="welcome-choices" id="styles"></div></fieldset></section>
+        <section data-step="2" hidden><p class="welcome-kicker">YOUR LIBRARY</p><h1>What would you like to find?</h1><div class="welcome-choices" id="types"></div></section>
+        <section data-step="3" hidden><p class="welcome-kicker">YOUR SPACE</p><h1>How should your Gallery look?</h1>
+          <div class="welcome-fields"><label>Theme<select name="theme"></select></label>
+          <label>Font<select name="font"><option value="system">System</option><option value="serif">Serif</option><option value="mono">Monospace</option><option value="humanist">Humanist</option></select></label>
+          <label>Navigation position<select name="navigation"><option value="side">Left sidebar</option><option value="top">Top bar</option><option value="bottom">Bottom bar</option></select></label>
+          <label>Spacing<select name="density"><option value="comfortable">Comfortable</option><option value="compact">Compact</option></select></label></div></section>
+        <p id="welcome-error" role="alert"></p>
+        <div class="welcome-actions"><button type="button" id="back">Back</button><button type="submit" id="continue">Continue →</button></div>
+      </form>
+      <a id="guest-link" href="index.html">Browse as a guest</a>
+    </section>
+  </div>
+</main>
+<script type="module" src="welcome.js"></script>
+</body></html>
