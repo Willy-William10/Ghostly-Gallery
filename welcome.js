@@ -1,5 +1,6 @@
 import {THEMES} from './themes.js';
-import {readAppearance,saveAppearance,previewTheme} from './appearance.js';
+import {readAppearance,saveAppearance,previewTheme,applyAppearance} from './appearance.js';
+import {fillThemeSelect,paintThemePreview,mountCustomization} from './customize.js';
 const form=document.querySelector('#welcome-form'), speech=document.querySelector('#guide-speech');
 const sections=[...form.querySelectorAll('[data-step]')];let step=0;
 let previous={};try{previous=JSON.parse(localStorage.getItem('ghostly_user_profile_v1')||'{}')||{}}catch{}
@@ -18,12 +19,17 @@ for(const [id,items] of Object.entries(choices)){
     const span=document.createElement('span');span.textContent=label;l.append(i,span);document.querySelector('#'+id).append(l);
   }
 }
-for(const t of THEMES)form.elements.theme.add(new Option(t.name,t.id));
+fillThemeSelect(form.elements.theme);
 form.elements.username.value=previous.username||'';
-for(const k of ['font','navigation','density'])form.elements[k].value=appearance[k];
-form.elements.theme.value=THEMES.some(t=>t.id===previous.themePreference)?previous.themePreference:'ghostlight';
-previewTheme(form.elements.theme.value);
-form.elements.theme.addEventListener('change',()=>previewTheme(form.elements.theme.value));
+const savedTheme=localStorage.getItem('ghostly.theme.registry.v1');
+form.elements.theme.value=THEMES.some(t=>t.id===previous.themePreference)?previous.themePreference:
+  THEMES.some(t=>t.id===savedTheme)?savedTheme:'ghostlight';
+const themePreview=document.querySelector('#signup-theme-preview');
+paintThemePreview(themePreview,previewTheme(form.elements.theme.value));
+form.elements.theme.addEventListener('change',()=>{
+  paintThemePreview(themePreview,previewTheme(form.elements.theme.value));
+});
+const custom=mountCustomization(document.querySelector('#signup-custom-controls'),appearance,p=>applyAppearance(p));
 function render(){
   sections.forEach((s,i)=>s.hidden=i!==step);
   document.querySelector('#step-count').textContent='Step '+(step+1)+' of 4';
@@ -43,7 +49,7 @@ form.addEventListener('submit',e=>{
   const profile={...previous,id:previous.id||crypto.randomUUID(),username:name,preferredCategories:data.getAll('category'),preferredStyles:data.getAll('style'),preferredAssetTypes:data.getAll('assetType'),interests:previous.interests||[],vibe:previous.vibe||'calm',stats:previous.stats||{totalDownloads:0,totalFavorites:0,categoryVisits:{},styleInteractions:{},registeredTimestamp:Date.now()},themePreference:theme,hasCompletedOnboarding:true};
   localStorage.setItem('ghostly_user_profile_v1',JSON.stringify(profile));
   localStorage.setItem('ghostly.theme.registry.v1',theme);
-  saveAppearance(Object.fromEntries(['font','navigation','density'].map(k=>[k,data.get(k)])));
+  saveAppearance(custom.value());
   const loading=document.querySelector('#gallery-loading');
   loading.hidden=false;
   document.querySelector('.welcome-layout').inert=true;

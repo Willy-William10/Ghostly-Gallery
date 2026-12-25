@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Welcome · Ghostly Gallery</title><link rel="stylesheet" href="modern.css"><link rel="stylesheet" href="gallery-updates.css"></head>
+<title>Welcome · Ghostly Gallery</title><link rel="stylesheet" href="modern.css"><link rel="stylesheet" href="gallery-updates.css"><link rel="stylesheet" href="customization.css"></head>
 <body class="welcome-body">
 <main class="welcome-layout">
   <div class="welcome-brand">✦ Ghostly Gallery</div>
@@ -25,10 +25,9 @@
           <fieldset><legend>What’s your style?</legend><div class="welcome-choices" id="styles"></div></fieldset></section>
         <section data-step="2" hidden><p class="welcome-kicker">YOUR LIBRARY</p><h1>What would you like to find?</h1><div class="welcome-choices" id="types"></div></section>
         <section data-step="3" hidden><p class="welcome-kicker">YOUR SPACE</p><h1>How should your Gallery look?</h1>
-          <div class="welcome-fields"><label>Theme<select name="theme"></select></label>
-          <label>Font<select name="font"><option value="system">System</option><option value="serif">Serif</option><option value="mono">Monospace</option><option value="humanist">Humanist</option></select></label>
-          <label>Navigation position<select name="navigation"><option value="side">Left sidebar</option><option value="top">Top bar</option><option value="bottom">Bottom bar</option></select></label>
-          <label>Spacing<select name="density"><option value="comfortable">Comfortable</option><option value="compact">Compact</option></select></label></div></section>
+          <label class="custom-field">Theme<select name="theme" id="signup-theme"></select></label>
+          <div class="theme-preview" id="signup-theme-preview"><span class="preview-swatch" aria-hidden="true"></span><span data-theme-name></span></div>
+          <div class="customizer" id="signup-custom-controls"></div></section>
         <p id="welcome-error" role="alert"></p>
         <div class="welcome-actions"><button type="button" id="back">Back</button><button type="submit" id="continue">Continue →</button></div>
       </form>

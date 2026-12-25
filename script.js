@@ -1,3 +1,6 @@
+import {readAppearance,saveAppearance,syncHomeLayout} from './appearance.js';
+import {fillThemeSelect,paintThemePreview,mountCustomization} from './customize.js';
+import {initGalleryBar,closeGalleryBar,focusGallerySearch,refreshGalleryBar} from './bar.js';
 import { playUiSound, setSoundEffectsEnabled, soundEffectsEnabled } from "./sounds.js";
 import { THEMES, THEME_BY_ID, THEME_ALIASES } from "./themes.js";
 import { Analytics } from "./analytics.js?v=gg2-analytics-2";
@@ -13,7 +16,7 @@ const GHGA_STYLES = ["Minimal", "Cinematic", "3D", "Illustration", "Pixel Art", 
 const ASSET_STATES = ["static", "animated"];
 const THEME_CATEGORY_ALIASES = { dark:"Abstract", light:"Abstract", seasonal:"Holidays", cute:"Animals", cyberpunk:"Technology", vaporwave:"Retro" };
 const elements = {
-  app: document.querySelector("#app-shell"), sidebar: document.querySelector("#sidebar"), sidebarToggle: document.querySelector("#sidebar-collapse-button"), topbarMenu: document.querySelector("#topbar-menu-button"), scrim: document.querySelector("#sidebar-scrim"),
+  app: document.querySelector("#app-shell"), sidebar: document.querySelector("#sidebar"),
   search: document.querySelector("#search-input"), searchClear: document.querySelector("#search-clear"), sortTrigger: document.querySelector("#sort-trigger"), sortMenu: document.querySelector("#sort-menu"), sortCurrent: document.querySelector("#sort-current"),
   filterToggle: document.querySelector("#filter-toggle"), filterPanel: document.querySelector("#filter-panel"), filterClose: document.querySelector("#filter-close"),
   filterEmpty: document.querySelector("#filter-empty"), filterFields: document.querySelector("#filter-fields"), filterReset: document.querySelector("#filter-reset"),
@@ -30,7 +33,7 @@ const elements = {
   grid: document.querySelector("#gallery-grid"), favoriteCount: document.querySelector("#favorite-count"), empty: document.querySelector("#empty-state"), emptyDescription: document.querySelector("#empty-description"), emptyReturn: document.querySelector("#empty-return"),
   error: document.querySelector("#error-state"), errorMessage: document.querySelector("#error-message"), retry: document.querySelector("#retry-button"), loading: document.querySelector("#loading-state"), resultCount: document.querySelector("#result-count"),
   collectionTitle: document.querySelector("#collection-title"), collectionKicker: document.querySelector("#collection-kicker"), breadcrumb: document.querySelector("#breadcrumb-title"),
-  themeGrid: document.querySelector("#theme-grid"), themeSelect: document.querySelector("#theme-select"), themeSearch: document.querySelector("#theme-search"), settingsDialog: document.querySelector("#settings-dialog"), soundToggle: document.querySelector("#sound-toggle"), toast: document.querySelector("#toast"), assetDialog: document.querySelector("#asset-dialog"), assetContent: document.querySelector("#asset-dialog-content"),
+  themeSelect: document.querySelector("#theme-select"), settingsDialog: document.querySelector("#settings-dialog"), soundToggle: document.querySelector("#sound-toggle"), toast: document.querySelector("#toast"), assetDialog: document.querySelector("#asset-dialog"), assetContent: document.querySelector("#asset-dialog-content"),
   ghgaSource: document.querySelector("#ghga-source"), ghgaSourceLabel: document.querySelector("#ghga-source-label"), ghgaTitle: document.querySelector("#ghga-title-input"), ghgaType: document.querySelector("#ghga-type"), ghgaCategory: document.querySelector("#ghga-category"), ghgaStyle: document.querySelector("#ghga-style"), ghgaColors: document.querySelector("#ghga-colors"), ghgaTags: document.querySelector("#ghga-tags"), ghgaConvert: document.querySelector("#ghga-convert"), ghgaStatus: document.querySelector("#ghga-status"),
   onboarding: document.querySelector("#onboarding-dialog"), onboardingForm: document.querySelector("#onboarding-form"), profileName: document.querySelector("#profile-name"), profileError: document.querySelector("#profile-error"),
   dashboard: document.querySelector("#dashboard"), welcomeStrip: document.querySelector("#welcome-strip")
@@ -38,7 +41,7 @@ const elements = {
 const state = {
   assets: [], catalogAssets: [], visibleAssets: [], favorites: readFavorites(), view: "home", query: "", sort: "newest",
   filters: { device: "", theme: "", style: "", state: "", color: "", tag: "" }, openFilterChoice: "", loadState: "loading", openAssetId: null,
-  searchTimer: null, analyticsSearchTimer: null, toastTimer: null, lastTrackedTagFilter: "", sidebarOpen: false, sidebarCollapsed: readSidebarCollapsed(), assetHistoryPushed: false, mediaMobile: matchMedia("(max-width: 820px)"),
+  searchTimer: null, analyticsSearchTimer: null, toastTimer: null, lastTrackedTagFilter: "", assetHistoryPushed: false,
   profile: readProfile(), activity: readActivity(), syncTimer: null, syncInFlight: false
 };
 
@@ -70,11 +73,13 @@ function saveFavorites() {
   catch { showToast("Favourites are saved for this visit."); }
 }
 
+mountCustomization(document.querySelector("#settings-custom-controls"),readAppearance(),saveAppearance);
+document.addEventListener("ghostly:appearance",event=>syncHomeLayout(state.view==="home",event.detail));
 applyTheme(readTheme());
 bindEvents();
+initGalleryBar();
 readUrlState();
 state.lastTrackedTagFilter = state.filters.tag;
-setSidebarOpen(false);
 if (state.profile) {
   showProfile();
   const params = new URL(location.href).searchParams;
@@ -84,32 +89,16 @@ if (state.profile) {
 renderThemeOptions();
 renderSortOptions();
 
-applySidebarLayout();
 Analytics.trackPageview({ view: state.view, assetId: state.openAssetId || "" });
 if (state.view === "collections") Analytics.trackCollectionViewed({ collectionId: "all-collections", collection: "Collections & packages" });
 loadAssets();
 startBackgroundCatalogSync();
 
 function bindEvents() {
-  elements.sidebarToggle.addEventListener("click", () => state.mediaMobile.matches ? setSidebarOpen(false) : toggleSidebar());
-  elements.topbarMenu.addEventListener("click", () => setSidebarOpen(!state.sidebarOpen));
-  elements.scrim.addEventListener("click", () => setSidebarOpen(false));
-  document.querySelector("#settings-open").addEventListener("click", () => { if (state.mediaMobile.matches) setSidebarOpen(false); elements.settingsDialog.showModal(); playUiSound("open"); });
+  document.querySelector("#settings-open").addEventListener("click", () => { closeGalleryBar(); elements.settingsDialog.showModal(); playUiSound("open"); });
   document.querySelector("#settings-close").addEventListener("click", () => { elements.settingsDialog.close(); playUiSound("close"); });
   elements.settingsDialog.addEventListener("click", (event) => { if (event.target === elements.settingsDialog) { elements.settingsDialog.close(); playUiSound("close"); } });
-  elements.themeGrid?.addEventListener("click", (event) => { const option = event.target.closest("[data-theme-option]"); if (option) applyTheme(option.dataset.themeOption, true); });
-  elements.themeSelect?.addEventListener("change", () => applyTheme(elements.themeSelect.value, true));
-  elements.themeSearch?.addEventListener("focus", () => playUiSound("search"));
-  elements.themeSearch?.addEventListener("input", () => renderThemeOptions(elements.themeSearch.value));
-  elements.themeGrid?.addEventListener("keydown", (event) => {
-    const options = [...elements.themeGrid.querySelectorAll("[data-theme-option]")];
-    const index = options.indexOf(event.target.closest("[data-theme-option]"));
-    if (index < 0) return;
-    const columns = Math.max(1, getComputedStyle(elements.themeGrid).gridTemplateColumns.split(" ").length);
-    const moves = { ArrowRight:1, ArrowLeft:-1, ArrowDown:columns, ArrowUp:-columns, Home:-index, End:options.length - 1 - index };
-    if (!(event.key in moves)) return;
-    event.preventDefault(); const next = Math.max(0, Math.min(options.length - 1, index + moves[event.key])); options[next].focus();
-  });
+  elements.themeSelect.addEventListener("change", () => applyTheme(elements.themeSelect.value, true));
   elements.sortTrigger.addEventListener("click", () => setSortOpen(elements.sortMenu.hidden));
   elements.sortMenu.addEventListener("click", (event) => { const option = event.target.closest("[data-sort-option]"); if (!option) return; state.sort = option.dataset.sortOption; playUiSound("sort"); renderSortOptions(); renderGallery(); writeUrl(false); setSortOpen(false); elements.sortTrigger.focus(); });
   document.querySelectorAll('[data-action="dashboard-favorites"]').forEach((button) => button.addEventListener("click", () => setView("favorites", true)));
@@ -181,7 +170,6 @@ function bindEvents() {
   document.addEventListener("click", handleDocumentClick);
   document.addEventListener("keydown", handleKeydown);
   window.addEventListener("popstate", syncFromUrl);
-  state.mediaMobile.addEventListener("change", () => { state.sidebarOpen = false; elements.app.classList.remove("is-sidebar-open"); elements.scrim.hidden = true; applySidebarLayout(); });
   elements.assetDialog.addEventListener("click", (event) => { if (event.target === elements.assetDialog) elements.assetDialog.close(); });
   elements.assetDialog.addEventListener("close", () => {
     playUiSound("close");
@@ -264,21 +252,20 @@ function handleDocumentClick(event) {
 }
 
 function handleKeydown(event) {
-  if (event.key === "/" && !isTypingTarget(event.target) && !elements.assetDialog.open && !elements.app.classList.contains("is-dashboard-view")) { event.preventDefault(); elements.search.focus(); }
+  if (event.key === "/" && !isTypingTarget(event.target) && !elements.assetDialog.open && !elements.settingsDialog.open && focusGallerySearch()) event.preventDefault();
   if (state.openFilterChoice && ["ArrowDown", "ArrowUp", "Home", "End"].includes(event.key)) {
     const options = [...elements.filterChoices[state.openFilterChoice].menu.querySelectorAll("[data-filter-value]")];
     const index = options.indexOf(document.activeElement);
     const next = event.key === "Home" ? 0 : event.key === "End" ? options.length - 1 : (index + (event.key === "ArrowDown" ? 1 : -1) + options.length) % options.length;
     event.preventDefault(); options[next]?.focus(); return;
   }
-  if (event.key === "Escape") { if (elements.onboarding.open) { event.preventDefault(); return; } setFilterOpen(false); if (!elements.sortMenu.hidden) { setSortOpen(false); elements.sortTrigger.focus(); } setSidebarOpen(false); if (elements.assetDialog.open) elements.assetDialog.close(); }
+  if (event.key === "Escape") { if (elements.onboarding.open) { event.preventDefault(); return; } setFilterOpen(false); if (!elements.sortMenu.hidden) { setSortOpen(false); elements.sortTrigger.focus(); } closeGalleryBar(); if (elements.assetDialog.open) elements.assetDialog.close(); }
   if (!elements.sortMenu.hidden && ["ArrowDown", "ArrowUp", "Home", "End"].includes(event.key)) {
     const options = [...elements.sortMenu.querySelectorAll("[data-sort-option]")];
     const index = options.indexOf(document.activeElement);
     const next = event.key === "Home" ? 0 : event.key === "End" ? options.length - 1 : (index + (event.key === "ArrowDown" ? 1 : -1) + options.length) % options.length;
     event.preventDefault(); options[next]?.focus();
   }
-  if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === "b") { event.preventDefault(); setSidebarOpen(!state.sidebarOpen); }
 }
 
 function isTypingTarget(target) {
@@ -740,8 +727,9 @@ function setView(view, push = true) {
     button.setAttribute("aria-current", active ? "page" : "false");
   });
   syncViewPanels();
+  refreshGalleryBar();
   if (["home", "all", "favorites", "recommended", "collections", ...Object.keys(CATEGORIES)].includes(view)) renderGallery();
-  if (state.mediaMobile.matches) setSidebarOpen(false);
+  if (push && !state.query) closeGalleryBar();
   if (changed) {
     playUiSound("navigation");
     const panel = view === "home" ? elements.dashboard : document.querySelector("#collection");
@@ -800,7 +788,7 @@ function syncViewPanels() {
   const isHome = state.view === "home";
   elements.app.classList.toggle("is-home-view", isHome);
   elements.welcomeStrip.hidden = true;
-  document.querySelector("#collection").hidden = false;
+  syncHomeLayout(isHome);
   elements.dashboard.hidden = !isHome;
   elements.breadcrumb.textContent = isHome ? "Home" : state.view === "all" ? "The Gallery" : viewLabel(state.view);
 }
@@ -850,32 +838,6 @@ function setFilterChoiceOpen(kind) {
   if (kind) (elements.filterChoices[kind].menu.querySelector('[aria-selected="true"]') || elements.filterChoices[kind].menu.firstElementChild)?.focus();
 }
 
-function readSidebarCollapsed() { try { return localStorage.getItem("ghostly.sidebar.compact.v1") === "true"; } catch { return false; } }
-function applySidebarLayout() {
-  elements.app.classList.toggle("is-sidebar-collapsed", state.sidebarCollapsed && !state.mediaMobile.matches);
-  elements.sidebar.setAttribute("aria-hidden", String(state.mediaMobile.matches && !state.sidebarOpen));
-  const sidebarLabel = state.mediaMobile.matches ? "Close navigation" : (state.sidebarCollapsed ? "Expand sidebar" : "Collapse sidebar");
-  const mobileLabel = state.sidebarOpen ? "Close navigation" : "Open navigation";
-  elements.sidebarToggle.setAttribute("aria-label", sidebarLabel); elements.sidebarToggle.setAttribute("aria-expanded", String(state.mediaMobile.matches ? state.sidebarOpen : !state.sidebarCollapsed)); elements.sidebarToggle.title = sidebarLabel;
-  elements.topbarMenu.setAttribute("aria-label", mobileLabel); elements.topbarMenu.setAttribute("aria-expanded", String(state.sidebarOpen)); elements.topbarMenu.title = mobileLabel;
-}
-function toggleSidebar() {
-  if (state.mediaMobile.matches) setSidebarOpen(!state.sidebarOpen);
-  else {
-    state.sidebarCollapsed = !state.sidebarCollapsed;
-    try { localStorage.setItem("ghostly.sidebar.compact.v1", String(state.sidebarCollapsed)); } catch {}
-    applySidebarLayout();
-  }
-}
-function setSidebarOpen(open) {
-  state.sidebarOpen = Boolean(open);
-  elements.app.classList.toggle("is-sidebar-open", state.sidebarOpen);
-  elements.scrim.hidden = !state.sidebarOpen;
-  document.body.classList.toggle("sidebar-open", state.mediaMobile.matches && state.sidebarOpen);
-  applySidebarLayout();
-  if (state.sidebarOpen) elements.sidebar.querySelector(".nav-item[data-view]")?.focus({ preventScroll: true });
-}
-
 function syncSoundToggle() {
   const enabled = soundEffectsEnabled();
   const label = enabled ? "Mute button sounds" : "Enable button sounds";
@@ -902,10 +864,7 @@ function applyTheme(themeId, save = false) {
   for (const [token, value] of Object.entries(selected.tokens)) document.documentElement.style.setProperty(token, value);
   document.querySelector('meta[name="theme-color"]').content = selected.bg;
   if (elements.themeSelect) elements.themeSelect.value = selected.id;
-  elements.themeGrid?.querySelectorAll("[data-theme-option]").forEach((option) => {
-    const active = option.dataset.themeOption === selected.id;
-    option.setAttribute("aria-selected", String(active)); option.classList.toggle("is-selected", active);
-  });
+  paintThemePreview(document.querySelector("#settings-theme-preview"),selected.id);
   if (save) {
     try { localStorage.setItem("ghostly.theme.registry.v1", selected.id); localStorage.removeItem("ghostly.theme.v1"); } catch { showToast("Theme changed for this visit."); }
     if (state.profile) { state.profile.themePreference = selected.id; try { localStorage.setItem("ghostly_user_profile_v1", JSON.stringify(state.profile)); } catch {} }
@@ -913,19 +872,10 @@ function applyTheme(themeId, save = false) {
   }
 }
 
-function renderThemeOptions(query = "") {
-  const normalizedQuery = query.trim().toLocaleLowerCase();
-  const visibleThemes = THEMES.filter((theme) => !normalizedQuery || theme.name.toLocaleLowerCase().includes(normalizedQuery) || theme.id.includes(normalizedQuery));
-  if (elements.themeSelect) {
-    elements.themeSelect.replaceChildren(...visibleThemes.map((theme) => new Option(theme.name, theme.id)));
-    elements.themeSelect.value = document.documentElement.dataset.theme;
-  }
-  elements.themeGrid.replaceChildren(...visibleThemes.map((theme) => {
-    const option = el("button", "theme-option"); option.type = "button"; option.dataset.themeOption = theme.id; option.setAttribute("role", "option"); option.setAttribute("aria-selected", String(document.documentElement.dataset.theme === theme.id)); option.classList.toggle("is-selected", document.documentElement.dataset.theme === theme.id); option.setAttribute("aria-label", theme.name); option.title = theme.name;
-    option.style.setProperty("--theme-swatch-bg", theme.bg); option.style.setProperty("--theme-swatch-surface", theme.surface); option.style.setProperty("--theme-swatch-accent", theme.accent);
-    option.innerHTML = '<span class="theme-swatch" aria-hidden="true"><i></i><b></b></span><span class="theme-option-copy"><span class="theme-name"></span><small class="theme-kind"></small></span><span class="theme-check" aria-hidden="true">✓</span>';
-    option.querySelector(".theme-name").textContent = theme.name; option.querySelector(".theme-kind").textContent = theme.colorScheme === "light" ? "Light" : "Dark"; return option;
-  }));
+function renderThemeOptions() {
+  fillThemeSelect(elements.themeSelect);
+  elements.themeSelect.value=document.documentElement.dataset.theme;
+  paintThemePreview(document.querySelector("#settings-theme-preview"),elements.themeSelect.value);
 }
 function sortLabel(sort) { return ({ newest:"Newest", oldest:"Oldest", title:"Name A–Z", "title-desc":"Name Z–A" })[sort] || "Newest"; }
 function renderSortOptions() {
@@ -1072,6 +1022,7 @@ function readUrlState() {
 function syncFromUrl() {
   const previousView = state.view;
   readUrlState();
+  refreshGalleryBar();
   state.lastTrackedTagFilter = state.filters.tag;
   Analytics.trackPageview({ view: state.view, assetId: state.openAssetId || "" });
   if (previousView !== state.view && state.view === "collections") Analytics.trackCollectionViewed({ collectionId: "all-collections", collection: "Collections & packages" });

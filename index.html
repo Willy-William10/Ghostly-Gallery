@@ -19,50 +19,25 @@
   <script type="module" src="appearance.js"></script>
   <script type="module" src="script.js?v=1.5"></script>
 <link rel="stylesheet" href="modern.css">
-<link rel="stylesheet" href="gallery-updates.css">
+<link rel="stylesheet" href="gallery-updates.css"><link rel="stylesheet" href="customization.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to gallery</a>
   <div class="page-atmosphere" aria-hidden="true"><span></span><span></span><span></span></div>
-  <button class="sidebar-scrim" id="sidebar-scrim" type="button" aria-label="Close navigation" hidden></button>
-
   <div class="app-shell" id="app-shell">
-    <aside class="sidebar" id="sidebar" aria-label="Main navigation" aria-hidden="false">
-      <div class="sidebar-brand"><a href="index.html" aria-label="Ghostly Gallery home"><span>Ghostly Gallery</span></a><button class="sidebar-collapse" id="sidebar-collapse-button" type="button" aria-label="Collapse sidebar" aria-expanded="true" aria-controls="sidebar"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M9 4v16M5.8 8h.4M5.8 11h.4"/></svg></button></div>
-      <p class="sidebar-section-label">LIBRARY</p>
-      <nav class="sidebar-nav" aria-label="Gallery">
-        <button class="nav-item" type="button" data-view="home" data-label="Home" aria-label="Home"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/><path d="M9 21v-8h6v8"/></svg><span class="nav-label">Home</span></button>
-        <button class="nav-item" type="button" data-view="recommended" data-label="For you" aria-label="For you"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 1.5 6.5L20 10l-6.5 1.5L12 18l-1.5-6.5L4 10l6.5-1.5L12 2Z"/><path d="m19 15 .7 2.3L22 18l-2.3.7L19 21l-.7-2.3L16 18l2.3-.7L19 15Z"/></svg><span class="nav-label">For you</span></button>
-<button class="nav-item" type="button" data-view="wallpapers" data-label="Desktop" aria-label="Desktop wallpapers" style="--nav-accent:var(--wall)"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4" width="17" height="12" rx="2"/><path d="M8 20h8M12 16v4M7.5 12l3-3 2.2 2.2 1.5-1.5 2.3 2.3"/></svg><span class="nav-label">Desktop</span></button>
-        <button class="nav-item" type="button" data-view="phone-wallpapers" data-label="Phone" aria-label="Phone wallpapers" style="--nav-accent:var(--phone)"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.4"/><path d="M10 5h4M11 18.5h2"/></svg><span class="nav-label">Phone</span></button>
-        <button class="nav-item" type="button" data-view="cursors" data-label="Cursors" aria-label="Cursor packs" style="--nav-accent:var(--cursor)"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 3 13.5 10.5-6 .8-3.4 5.2L5 3Z"/><path d="m13 15 3.2 5"/></svg><span class="nav-label">Cursors</span></button>
-        <button class="nav-item" type="button" data-view="icons" data-label="Icons" aria-label="Icon packs" style="--nav-accent:var(--icons)"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/></svg><span class="nav-label">Icons</span></button>
-        <button class="nav-item" type="button" data-view="collections" data-label="Collections & packages" aria-label="Collections and packages" style="--nav-accent:var(--accent)"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 7 9-4 9 4v10l-9 4-9-4V7Z"/><path d="m3 7 9 4 9-4M12 11v10M7.5 5 16.5 9"/></svg><span class="nav-label">Collections &amp; packages</span></button>
-        <button class="nav-item" type="button" data-view="favorites" data-label="Favourites" aria-label="Favourites" style="--nav-accent:var(--favs)"><svg class="nav-icon nav-icon-heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 8.8c0 5.2-8.8 10.2-8.8 10.2S3.2 14 3.2 8.8A4.7 4.7 0 0 1 12 6.2a4.7 4.7 0 0 1 8.8 2.6Z"/></svg><span class="nav-label">Favourites</span><span class="nav-count" id="favorite-count" hidden>0</span></button>
-      </nav>
-      <div class="sidebar-spacer"></div>
-      <div class="sidebar-divider"></div>
-      <button class="nav-item sidebar-settings-trigger" id="settings-open" type="button" aria-haspopup="dialog" aria-controls="settings-dialog" aria-label="Open settings"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="m19.4 15 .1.1 1.4 1.1-1.4 2.4-1.7-.7a8 8 0 0 1-1.5.9l-.3 1.8h-2.8l-.3-1.8a8 8 0 0 1-1.5-.9l-1.7.7-1.4-2.4 1.4-1.1a7 7 0 0 1 0-1.8l-1.4-1.1 1.4-2.4 1.7.7a8 8 0 0 1 1.5-.9l.3-1.8h2.8l.3 1.8a8 8 0 0 1 1.5.9l1.7-.7 1.4 2.4-1.4 1.1a7 7 0 0 1 0 1.8Z"/></svg><span class="nav-label">Settings</span></button>
-      <p class="sidebar-local-note"><span class="local-pulse" aria-hidden="true"></span><span>Saved in this browser</span></p>
-    </aside>
-    <div class="main-column">
-      <header class="topbar">
-        <div class="topbar-leading">
-          <button class="topbar-menu-button mobile-menu-button" id="topbar-menu-button" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="sidebar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-          <img class="topbar-ghost-icon" src="assets/brand/ghostly-favicon.png" alt="" aria-hidden="true">
-          <div class="topbar-page-title" id="breadcrumb-title">The Gallery</div>
-        </div>
-        <div class="topbar-tools"><a class="repo-link" href="https://github.com/Willy-William10/Ghostly-Gallery" target="_blank" rel="noopener noreferrer">Repository <svg class="repository-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M6 7.5v9M18 8.5c0 5-12 3-12 8"/></svg></a>
-          <label class="top-search">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.3 4.3"/></svg>
-            <span class="sr-only">Search assets</span><input id="search-input" type="search" placeholder="Search assets, moods, colours..." autocomplete="off">
-            <kbd>/</kbd><button class="search-clear" id="search-clear" type="button" aria-label="Clear search" hidden>×</button>
-          </label>
-          <div class="filter-wrap">
-            <button class="tool-button" id="filter-toggle" type="button" aria-expanded="false" aria-controls="filter-panel">
+  <header class="gallery-bar" id="sidebar">
+  <a class="bar-brand" href="index.html" aria-label="Ghostly Gallery home"><img src="assets/brand/ghostly-favicon.png" alt=""><span>Ghostly Gallery</span></a>
+  <nav class="bar-nav" id="bar-nav" aria-label="Gallery navigation"><button class="nav-item" type="button" data-bar-item="home" title="Home" data-view="home" data-label="Home" aria-label="Home"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/><path d="M9 21v-8h6v8"/></svg><span class="nav-label">Home</span></button><button class="nav-item" type="button" data-bar-item="recommended" title="For you" data-view="recommended" data-label="For you" aria-label="For you"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 1.5 6.5L20 10l-6.5 1.5L12 18l-1.5-6.5L4 10l6.5-1.5L12 2Z"/><path d="m19 15 .7 2.3L22 18l-2.3.7L19 21l-.7-2.3L16 18l2.3-.7L19 15Z"/></svg><span class="nav-label">For you</span></button><button class="nav-item" type="button" data-bar-item="wallpapers" title="Desktop" data-view="wallpapers" data-label="Desktop" aria-label="Desktop wallpapers" style="--nav-accent:var(--wall)"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4" width="17" height="12" rx="2"/><path d="M8 20h8M12 16v4M7.5 12l3-3 2.2 2.2 1.5-1.5 2.3 2.3"/></svg><span class="nav-label">Desktop</span></button><button class="nav-item" type="button" data-bar-item="phone-wallpapers" title="Phone" data-view="phone-wallpapers" data-label="Phone" aria-label="Phone wallpapers" style="--nav-accent:var(--phone)"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.4"/><path d="M10 5h4M11 18.5h2"/></svg><span class="nav-label">Phone</span></button><button class="nav-item" type="button" data-bar-item="cursors" title="Cursors" data-view="cursors" data-label="Cursors" aria-label="Cursor packs" style="--nav-accent:var(--cursor)"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 3 13.5 10.5-6 .8-3.4 5.2L5 3Z"/><path d="m13 15 3.2 5"/></svg><span class="nav-label">Cursors</span></button><button class="nav-item" type="button" data-bar-item="icons" title="Icons" data-view="icons" data-label="Icons" aria-label="Icon packs" style="--nav-accent:var(--icons)"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/></svg><span class="nav-label">Icons</span></button><button class="nav-item" type="button" data-bar-item="collections" title="Collections" data-view="collections" data-label="Collections & packages" aria-label="Collections and packages" style="--nav-accent:var(--accent)"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 7 9-4 9 4v10l-9 4-9-4V7Z"/><path d="m3 7 9 4 9-4M12 11v10M7.5 5 16.5 9"/></svg><span class="nav-label">Collections &amp; packages</span></button><button class="nav-item" type="button" data-bar-item="favorites" title="Favourites" data-view="favorites" data-label="Favourites" aria-label="Favourites" style="--nav-accent:var(--favs)"><svg class="nav-icon nav-icon-heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 8.8c0 5.2-8.8 10.2-8.8 10.2S3.2 14 3.2 8.8A4.7 4.7 0 0 1 12 6.2a4.7 4.7 0 0 1 8.8 2.6Z"/></svg><span class="nav-label">Favourites</span><span class="nav-count" id="favorite-count" hidden>0</span></button><button class="nav-item sidebar-settings-trigger" id="settings-open" type="button" data-bar-item="settings" title="Settings" aria-haspopup="dialog" aria-controls="settings-dialog" aria-label="Open settings"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="m19.4 15 .1.1 1.4 1.1-1.4 2.4-1.7-.7a8 8 0 0 1-1.5.9l-.3 1.8h-2.8l-.3-1.8a8 8 0 0 1-1.5-.9l-1.7.7-1.4-2.4 1.4-1.1a7 7 0 0 1 0-1.8l-1.4-1.1 1.4-2.4 1.7.7a8 8 0 0 1 1.5-.9l.3-1.8h2.8l.3 1.8a8 8 0 0 1 1.5.9l1.7-.7 1.4 2.4-1.4 1.1a7 7 0 0 1 0 1.8Z"/></svg><span class="nav-label">Settings</span></button></nav>
+  <button class="bar-more" id="bar-more" type="button" aria-label="More navigation" aria-controls="bar-overflow" aria-expanded="false" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="19" cy="12" r="1.5"/></svg></button>
+  <div class="bar-tools">
+    <a class="repo-link" data-bar-item="repository" title="Repository" href="https://github.com/Willy-William10/Ghostly-Gallery" target="_blank" rel="noopener noreferrer">Repository <svg class="repository-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M6 7.5v9M18 8.5c0 5-12 3-12 8"/></svg></a>
+    <div class="bar-search" id="bar-search" data-bar-item="search">
+      <button class="bar-search-toggle" id="bar-search-toggle" type="button" aria-label="Open search" aria-controls="search-input" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg></button>
+      <div class="top-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><label class="sr-only" for="search-input">Search assets</label><input id="search-input" type="search" placeholder="Search assets..." autocomplete="off"><kbd>/</kbd><button class="search-clear" id="search-clear" type="button" aria-label="Clear search" hidden>×</button></div>
+    </div>
+    <div class="filter-wrap" data-bar-item="filter"><button class="tool-button" id="filter-toggle" type="button" aria-label="Filter assets" aria-expanded="false" aria-controls="filter-panel">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M7 12h10m-7 6h4"/><circle cx="8" cy="6" r="1.5"/><circle cx="15" cy="12" r="1.5"/><circle cx="11" cy="18" r="1.5"/></svg><span>Filter</span><span class="filter-active-dot" id="filter-active-dot" hidden></span>
-            </button>
-            <dialog class="filter-popover" id="filter-panel" role="dialog" aria-modal="true" aria-labelledby="filter-title">
+            </button><dialog class="filter-popover" id="filter-panel" role="dialog" aria-modal="true" aria-labelledby="filter-title">
               <div class="popover-heading"><div><span class="eyebrow">REFINE YOUR HAUNT</span><strong id="filter-title">Filters</strong></div><button class="popover-close" id="filter-close" type="button" aria-label="Close filters">×</button></div>
               <p class="filter-empty" id="filter-empty">Filters appear as matching asset details are published.</p>
               <div class="filter-fields" id="filter-fields" hidden>
@@ -74,24 +49,19 @@
                 <label class="filter-field" id="filter-tag-wrap" hidden>Tag<input id="filter-tag" type="search" placeholder="Search a tag"></label>
               </div>
               <button class="filter-reset" id="filter-reset" type="button">Clear filters</button>
-            </dialog>
-          </div>
-        </div>
-      </header>
-
+            </dialog></div>
+  </div>
+  <div class="bar-overflow" id="bar-overflow" role="navigation" aria-label="More navigation" hidden></div>
+  <span class="sr-only" id="breadcrumb-title">Home</span>
+</header>
+<div class="main-column">
       <main id="main">
         <section class="welcome-strip" id="welcome-strip" hidden><div><p class="eyebrow">YOUR GHOSTLY WORKSPACE</p><h2 id="welcome-name"></h2><p id="welcome-note">A little corner for your next favourite.</p></div><button class="button-secondary" id="edit-profile" type="button">Edit preferences</button></section>
         <section class="dashboard-section" id="dashboard" hidden aria-labelledby="dashboard-title">
           <div class="dashboard-heading"><div><p class="eyebrow">YOUR GALLERY HOME</p><h1 id="dashboard-title">Your home<span>.</span></h1><p>Your favourites, activity and collections in one place.</p></div><button class="button-secondary" id="dashboard-edit-profile" type="button">Edit preferences</button></div>
-          <div class="stats-grid"><article class="stat-card"><span>Downloads</span><strong id="stat-downloads">0</strong><small>Started from this browser</small></article><article class="stat-card"><span>Favourites</span><strong id="stat-favorites">0</strong><small>Saved in your library</small></article><article class="stat-card"><span>Published assets</span><strong id="stat-published">0</strong><small>In the public Gallery</small></article><article class="stat-card"><span>Collections & packages</span><strong id="stat-collections">0</strong><small>Published in the Gallery</small></article><article class="stat-card"><span>Most explored</span><strong id="stat-category">—</strong><small>Based on local visits</small></article></div>
-          <div class="dashboard-panels">
-            <section class="dashboard-panel dashboard-shortcuts" aria-labelledby="shortcut-title"><div><p class="eyebrow">JUMP BACK IN</p><h2 id="shortcut-title">Quick links</h2></div><button class="dashboard-link" type="button" data-action="dashboard-favorites"><span class="dashboard-link-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 8.8c0 5.2-8.8 10.2-8.8 10.2S3.2 14 3.2 8.8A4.7 4.7 0 0 1 12 6.2a4.7 4.7 0 0 1 8.8 2.6Z"/></svg></span><span><strong>Your favourites</strong><small id="shortcut-favorites">Saved just for you</small></span></button><button class="dashboard-link" type="button" data-action="dashboard-collections"><span class="dashboard-link-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="2"/><path d="m3 10 5-6h9l4 6"/></svg></span><span><strong>Collections & packages</strong><small>Browse curated sets</small></span></button></section>
-            <section class="dashboard-panel dashboard-activity" aria-labelledby="activity-title"><div><p class="eyebrow">YOUR BROWSING</p><h2 id="activity-title">Category activity</h2></div><div class="dashboard-bars" id="dashboard-bars"></div><p class="dashboard-empty-note" id="dashboard-bars-empty" hidden>Choose a category to start building your activity summary.</p></section>
-          </div>
-          <div class="dashboard-bottom"><div><p class="eyebrow">YOUR INTERESTS</p><div class="profile-tags" id="profile-tags"></div></div><button class="dashboard-reset" id="reset-profile" type="button">Reset browser profile and activity</button></div>
-          <section class="dashboard-panel dashboard-saved" aria-labelledby="saved-title"><div class="dashboard-panel-heading"><div><p class="eyebrow">KEPT CLOSE</p><h2 id="saved-title">Recently saved</h2></div><button class="text-link" type="button" data-action="dashboard-favorites">See all favourites</button></div><div class="dashboard-saved-grid" id="dashboard-saved-grid"></div></section>
+          <div class="home-sections" id="home-sections"><div class="stats-grid" data-home-section="stats"><article class="stat-card"><span>Downloads</span><strong id="stat-downloads">0</strong><small>Started from this browser</small></article><article class="stat-card"><span>Favourites</span><strong id="stat-favorites">0</strong><small>Saved in your library</small></article><article class="stat-card"><span>Published assets</span><strong id="stat-published">0</strong><small>In the public Gallery</small></article><article class="stat-card"><span>Collections & packages</span><strong id="stat-collections">0</strong><small>Published in the Gallery</small></article><article class="stat-card"><span>Most explored</span><strong id="stat-category">—</strong><small>Based on local visits</small></article></div><section class="dashboard-panel dashboard-shortcuts" data-home-section="links" aria-labelledby="shortcut-title"><div><p class="eyebrow">JUMP BACK IN</p><h2 id="shortcut-title">Quick links</h2></div><button class="dashboard-link" type="button" data-action="dashboard-favorites"><span class="dashboard-link-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 8.8c0 5.2-8.8 10.2-8.8 10.2S3.2 14 3.2 8.8A4.7 4.7 0 0 1 12 6.2a4.7 4.7 0 0 1 8.8 2.6Z"/></svg></span><span><strong>Your favourites</strong><small id="shortcut-favorites">Saved just for you</small></span></button><button class="dashboard-link" type="button" data-action="dashboard-collections"><span class="dashboard-link-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="14" rx="2"/><path d="m3 10 5-6h9l4 6"/></svg></span><span><strong>Collections & packages</strong><small>Browse curated sets</small></span></button></section><section class="dashboard-panel dashboard-activity" data-home-section="activity" aria-labelledby="activity-title"><div><p class="eyebrow">YOUR BROWSING</p><h2 id="activity-title">Category activity</h2></div><div class="dashboard-bars" id="dashboard-bars"></div><p class="dashboard-empty-note" id="dashboard-bars-empty" hidden>Choose a category to start building your activity summary.</p></section><section class="dashboard-panel dashboard-saved" data-home-section="saved" aria-labelledby="saved-title"><div class="dashboard-panel-heading"><div><p class="eyebrow">KEPT CLOSE</p><h2 id="saved-title">Recently saved</h2></div><button class="text-link" type="button" data-action="dashboard-favorites">See all favourites</button></div><div class="dashboard-saved-grid" id="dashboard-saved-grid"></div></section><section class="dashboard-bottom" data-home-section="interests"><div><p class="eyebrow">YOUR INTERESTS</p><div class="profile-tags" id="profile-tags"></div></div></section></div>
         </section>
-<section class="collection-section" id="collection" aria-labelledby="collection-title">
+<section class="collection-section" id="collection" data-home-section="gallery" aria-labelledby="collection-title">
           <div class="collection-heading">
             <div><p class="eyebrow" id="collection-kicker">THE COLLECTION</p><h2 id="collection-title">A strange little library<span>.</span></h2></div>
             <div class="collection-status"><span class="collection-live-dot"></span><span id="result-count" aria-live="polite" aria-atomic="true">Gathering the collection...</span></div>
@@ -123,16 +93,17 @@
       <section class="settings-block appearance-block" aria-labelledby="theme-title">
         <div class="settings-block-heading"><div><p class="eyebrow">MAKE IT YOURS</p><h3 id="theme-title">Appearance</h3></div><span>20 themes</span></div>
         <p class="settings-description">Choose a colour palette to preview it across your Gallery.</p>
-        <label class="theme-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span class="sr-only">Search themes</span><input id="theme-search" type="search" placeholder="Search themes"></label>
-        <select id="theme-select" aria-label="Choose a Gallery theme" hidden></select>
-        <div class="theme-grid" id="theme-grid" role="listbox" aria-label="Gallery themes"></div>
+        <label class="custom-field">Theme<select id="theme-select"></select></label>
+        <div class="theme-preview" id="settings-theme-preview"><span class="preview-swatch" aria-hidden="true"></span><span data-theme-name></span></div>
       </section>
+      <section class="settings-block customizer" id="settings-customization" aria-labelledby="customization-title"><h3 id="customization-title">Gallery customization</h3><div id="settings-custom-controls"></div></section>
       <section class="settings-block settings-ghga-link" aria-labelledby="ghga-link-title">
         <div class="settings-block-heading"><div><p class="eyebrow">PORTABLE ASSET</p><h3 id="ghga-link-title">GHGA files</h3></div></div>
         <p class="settings-description">Package a source file with its publishing details.</p>
         <a class="button-primary" href="ghga.html">Open GHGA converter</a>
       </section>
       <section class="settings-block settings-sound"><div><h3>Button sounds</h3><p>Sound effects play only in this browser.</p></div><button class="sound-toggle" id="sound-toggle" type="button" aria-label="Mute button sounds" aria-pressed="true"><span class="sound-icon" aria-hidden="true"></span></button></section>
+      <button class="dashboard-reset" id="reset-profile" type="button">Reset browser profile and activity</button>
       <p class="settings-footnote">Your profile, theme, and favourites stay in this browser.</p>
     </div>
   </dialog>
