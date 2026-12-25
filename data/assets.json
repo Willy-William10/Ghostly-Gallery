@@ -279,5 +279,35 @@
       "Cyan",
       "Teal"
     ]
+  },
+  {
+    "id": "b36ca2a6-edfb-4e74-8889-a1ef086b69e0",
+    "title": "Sheikah Eye",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/sheikah-eye-b36ca2a6.png",
+    "preview": "assets/wallpapers/sheikah-eye-b36ca2a6.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-25T22:17:35.0103489\u002B00:00",
+    "size": "138 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Sheikah Eye"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan"
+    ]
   }
 ]
