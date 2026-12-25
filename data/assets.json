@@ -500,5 +500,37 @@
       "Orange",
       "Gray"
     ]
+  },
+  {
+    "id": "bddb9746-b91f-4d6d-8972-32670387d754",
+    "title": "Zelda Stamina Wheel",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Gaming",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/zelda-stamina-wheel-bddb9746.png",
+    "preview": "assets/wallpapers/zelda-stamina-wheel-bddb9746.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-25T22:18:00.6402683\u002B00:00",
+    "size": "181 KB",
+    "tags": [
+      "Wallpaper",
+      "Gaming",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Zelda Stamina Wheel"
+    ],
+    "colors": [
+      "Blue",
+      "Green",
+      "Gray",
+      "Teal"
+    ]
   }
 ]
