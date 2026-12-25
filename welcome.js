@@ -44,9 +44,11 @@ form.addEventListener('submit',e=>{
   localStorage.setItem('ghostly_user_profile_v1',JSON.stringify(profile));
   localStorage.setItem('ghostly.theme.registry.v1',theme);
   saveAppearance(Object.fromEntries(['font','navigation','density'].map(k=>[k,data.get(k)])));
-  sessionStorage.removeItem('ghostly.guest');location.href='index.html?view=recommended';
+  const loading=document.querySelector('#gallery-loading');
+  loading.hidden=false;
+  document.querySelector('.welcome-layout').inert=true;
+  setTimeout(()=>location.replace('index.html'),5000);
 });
-document.querySelector('#guest-link').onclick=()=>sessionStorage.setItem('ghostly.guest','1');
 document.addEventListener('pointermove',e=>{
   const r=document.querySelector('.guide-ghost').getBoundingClientRect();
   const x=Math.max(-4,Math.min(4,(e.clientX-r.left-r.width/2)/65));

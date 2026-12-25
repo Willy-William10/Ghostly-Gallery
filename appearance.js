@@ -32,5 +32,5 @@ if(settings){
     select.value=p[name];select.addEventListener('change',()=>{p[name]=select.value;saveAppearance(p)});
     l.append(select);box.append(l);
   }
-  settings.append(box);
+  settings.insertBefore(box,settings.querySelector(".settings-footnote"));
 }

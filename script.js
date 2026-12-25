@@ -36,7 +36,7 @@ const elements = {
   dashboard: document.querySelector("#dashboard"), welcomeStrip: document.querySelector("#welcome-strip")
 };
 const state = {
-  assets: [], catalogAssets: [], visibleAssets: [], favorites: readFavorites(), view: "all", query: "", sort: "newest",
+  assets: [], catalogAssets: [], visibleAssets: [], favorites: readFavorites(), view: "home", query: "", sort: "newest",
   filters: { device: "", theme: "", style: "", state: "", color: "", tag: "" }, openFilterChoice: "", loadState: "loading", openAssetId: null,
   searchTimer: null, analyticsSearchTimer: null, toastTimer: null, lastTrackedTagFilter: "", sidebarOpen: false, sidebarCollapsed: readSidebarCollapsed(), assetHistoryPushed: false, mediaMobile: matchMedia("(max-width: 820px)"),
   profile: readProfile(), activity: readActivity(), syncTimer: null, syncInFlight: false
@@ -78,12 +78,12 @@ setSidebarOpen(false);
 if (state.profile) {
   showProfile();
   const params = new URL(location.href).searchParams;
-  if (params.has("view") || params.has("category")) setView(state.view, false);
-  else { setView("recommended", false); writeUrl(false); }
-} else if (!sessionStorage.getItem("ghostly.guest")) { location.replace("welcome.html"); }
+  setView(state.view, false);
+  if (params.get("view") === "dashboard") writeUrl(false);
+} else { location.replace("welcome.html"); }
 renderThemeOptions();
 renderSortOptions();
-if (["dashboard", "collections"].includes(state.view) || CATEGORIES[state.view]) setView(state.view, false);
+
 applySidebarLayout();
 Analytics.trackPageview({ view: state.view, assetId: state.openAssetId || "" });
 if (state.view === "collections") Analytics.trackCollectionViewed({ collectionId: "all-collections", collection: "Collections & packages" });
@@ -112,7 +112,6 @@ function bindEvents() {
   });
   elements.sortTrigger.addEventListener("click", () => setSortOpen(elements.sortMenu.hidden));
   elements.sortMenu.addEventListener("click", (event) => { const option = event.target.closest("[data-sort-option]"); if (!option) return; state.sort = option.dataset.sortOption; playUiSound("sort"); renderSortOptions(); renderGallery(); writeUrl(false); setSortOpen(false); elements.sortTrigger.focus(); });
-  document.querySelectorAll('[data-action="dashboard-browse"]').forEach((button) => button.addEventListener("click", () => setView("all", true)));
   document.querySelectorAll('[data-action="dashboard-favorites"]').forEach((button) => button.addEventListener("click", () => setView("favorites", true)));
   document.querySelectorAll('[data-action="dashboard-collections"]').forEach((button) => button.addEventListener("click", () => setView("collections", true)));
   elements.sidebar.querySelectorAll(".nav-item[data-view]").forEach((button) => button.addEventListener("click", () => setView(button.dataset.view, true)));
@@ -122,6 +121,7 @@ function bindEvents() {
   elements.search.addEventListener("focus", () => playUiSound("search"));
   elements.search.addEventListener("input", () => {
     state.query = elements.search.value.trim();
+    if (state.query && state.view === "home") setView("all", true);
     elements.searchClear.hidden = !state.query;
     renderGallery();
     clearTimeout(state.searchTimer);
@@ -544,11 +544,11 @@ function sortAssets(assets, sort) {
   return result.sort((a, b) => dateValue(b.createdAt) - dateValue(a.createdAt));
 }
 function dateValue(value) { const date = Date.parse(value); return Number.isFinite(date) ? date : 0; }
-function viewLabel(view) { return view === "all" ? "All assets" : view === "favorites" ? "Favourites" : view === "recommended" ? "For you" : view === "dashboard" ? "Activity" : view === "collections" || view === "packages" ? "Collections & packages" : CATEGORIES[view]?.label || "Collection"; }
+function viewLabel(view) { return view === "all" ? "All assets" : view === "favorites" ? "Favourites" : view === "recommended" ? "For you" : view === "home" ? "Home" : view === "collections" || view === "packages" ? "Collections & packages" : CATEGORIES[view]?.label || "Collection"; }
 function updateCollectionHeading() {
   const active = viewLabel(state.view);
-  elements.collectionTitle.textContent = state.view === "all" ? "A strange little library." : `${active}.`;
-  elements.collectionKicker.textContent = state.view === "all" ? "THE COLLECTION" : state.view === "favorites" ? "KEPT CLOSE" : "THE COLLECTION / " + active.toLocaleUpperCase();
+  elements.collectionTitle.textContent = state.view === "home" ? "Explore the gallery." : state.view === "all" ? "A strange little library." : `${active}.`;
+  elements.collectionKicker.textContent = ["home", "all"].includes(state.view) ? "THE COLLECTION" : state.view === "favorites" ? "KEPT CLOSE" : "THE COLLECTION / " + active.toLocaleUpperCase();
   elements.breadcrumb.textContent = state.view === "all" ? "The Gallery" : active;
   elements.sidebar.querySelectorAll(".nav-item[data-view]").forEach((button) => {
     const selected = button.dataset.view === state.view;
@@ -724,7 +724,13 @@ function resetAllFilters() { state.view = "all"; state.query = ""; state.filters
 
 function setView(view, push = true) {
   if (view === "packages") view = "collections";
-  if (!( ["all", "favorites", "recommended", "dashboard", "collections"].includes(view) || CATEGORIES[view])) return;
+  if (view === "dashboard") view = "home";
+  if (view === "home" && push) {
+    state.query = "";
+    state.filters = { device: "", theme: "", style: "", state: "", color: "", tag: "" };
+    syncFilterControls();
+  }
+  if (!( ["home", "all", "favorites", "recommended", "collections"].includes(view) || CATEGORIES[view])) return;
   const changed = state.view !== view;
   state.view = view;
   if (changed && state.profile && CATEGORIES[view]) { state.activity.visits[view] = (Number(state.activity.visits[view]) || 0) + 1; saveActivity(); }
@@ -734,16 +740,17 @@ function setView(view, push = true) {
     button.setAttribute("aria-current", active ? "page" : "false");
   });
   syncViewPanels();
-  if (["all", "favorites", "recommended", "collections", ...Object.keys(CATEGORIES)].includes(view)) renderGallery();
+  if (["home", "all", "favorites", "recommended", "collections", ...Object.keys(CATEGORIES)].includes(view)) renderGallery();
   if (state.mediaMobile.matches) setSidebarOpen(false);
   if (changed) {
     playUiSound("navigation");
-    const panel = view === "dashboard" ? elements.dashboard : document.querySelector("#collection");
+    const panel = view === "home" ? elements.dashboard : document.querySelector("#collection");
     panel.classList.remove("view-enter"); void panel.offsetWidth; panel.classList.add("view-enter");
     setTimeout(() => panel.classList.remove("view-enter"), 500);
   }
-  if (view === "dashboard") requestAnimationFrame(() => document.querySelector("#dashboard").scrollIntoView({ behavior: "smooth", block: "start" }));
-  else if (view !== "recommended") requestAnimationFrame(() => document.querySelector("#collection").scrollIntoView({ behavior: "smooth", block: "start" }));
+  if (view === "home") {
+    if (push) window.scrollTo({ top: 0, behavior: "smooth" });
+  } else if (push) requestAnimationFrame(() => document.querySelector("#collection").scrollIntoView({ behavior: "smooth", block: "start" }));
   if (push) writeUrl(true);
   if (changed && push) {
     Analytics.trackPageview({ view, assetId: "" });
@@ -790,13 +797,12 @@ function renderFilterTokens() {
 }
 
 function syncViewPanels() {
-  const separateView = state.view === "dashboard";
-  elements.app.classList.toggle("is-dashboard-view", separateView);
-  document.querySelector("#home").hidden = state.view !== "all";
-  elements.welcomeStrip.hidden = !state.profile || separateView;
-  document.querySelector("#collection").hidden = separateView;
-  elements.dashboard.hidden = state.view !== "dashboard";
-  elements.breadcrumb.textContent = separateView ? viewLabel(state.view) : state.view === "all" ? "The Gallery" : viewLabel(state.view);
+  const isHome = state.view === "home";
+  elements.app.classList.toggle("is-home-view", isHome);
+  elements.welcomeStrip.hidden = true;
+  document.querySelector("#collection").hidden = false;
+  elements.dashboard.hidden = !isHome;
+  elements.breadcrumb.textContent = isHome ? "Home" : state.view === "all" ? "The Gallery" : viewLabel(state.view);
 }
 
 function syncFilterControls() {
@@ -950,13 +956,16 @@ function saveProfileFromForm(event) {
   setTimeout(() => {
     elements.onboarding.classList.remove("is-closing");
     elements.onboarding.close();
-    setView("recommended", true);
-    showToast(`Welcome to your workspace, ${name}.`);
+    setView("home", true);
+    showToast(`Welcome to your home, ${name}.`);
   }, 300);
 }
 
 function showProfile() {
   if (!state.profile) return;
+  const homeTitle = document.querySelector("#dashboard-title");
+  homeTitle.replaceChildren(document.createTextNode(`Hello, ${state.profile.username}`));
+  const period = document.createElement("span"); period.textContent = "."; homeTitle.append(period);
   document.querySelector("#welcome-name").textContent = `Hello, ${state.profile.username}.`;
   const vibe = ({ calm: "Calm & Cozy", cyber: "High-Tech Cyber", arcane: "Arcane RPG", editorial: "Editorial Modern" })[state.profile.vibe] || "your own style";
   document.querySelector("#welcome-note").textContent = `${vibe} · Your preferences stay in this browser.`;
@@ -976,7 +985,8 @@ function updateDashboard() {
   document.querySelector("#stat-category").textContent = top ? viewLabel(top[0]) : "—";
   document.querySelector("#shortcut-favorites").textContent = state.favorites.size ? `${state.favorites.size} saved ${state.favorites.size === 1 ? "asset" : "assets"}` : "Your saved assets live here";
   const tags = document.querySelector("#profile-tags");
-  tags.replaceChildren(...(state.profile.interests || []).map((value) => el("span", "meta-pill", value.replace(/-/g, " "))));
+  const interests = [...new Set([...(state.profile.preferredCategories || []), ...(state.profile.preferredStyles || []), ...(state.profile.interests || [])])];
+  tags.replaceChildren(...(interests.length ? interests.map((value) => el("span", "meta-pill", value.replace(/-/g, " "))) : [el("span", "dashboard-empty-note", "Add interests in Edit preferences.")]));
   const visitEntries = Object.entries(state.activity.visits).filter(([key, value]) => CATEGORIES[key] && Number(value) > 0).sort((a, b) => b[1] - a[1]).slice(0, 4);
   const bars = document.querySelector("#dashboard-bars");
   const noBars = document.querySelector("#dashboard-bars-empty");
@@ -993,7 +1003,6 @@ function updateDashboard() {
   if (!saved.length) {
     const empty = el("div", "dashboard-saved-empty");
     empty.append(el("span", "dashboard-saved-empty-icon", "♡"), el("strong", "", "Your saved gallery starts here"), el("p", "", "Tap the heart on anything you love, and it will be waiting here."));
-    const browse = el("button", "button-secondary", "Browse assets ↗"); browse.type = "button"; browse.addEventListener("click", () => setView("all", true)); empty.append(browse);
     savedGrid.replaceChildren(empty);
   } else {
     savedGrid.replaceChildren(...saved.map((asset) => {
@@ -1032,7 +1041,8 @@ function showToast(message) {
 
 function writeUrl(push, assetId = null) {
   const url = new URL(location.href);
-  if (state.view === "all") url.searchParams.delete("view"); else url.searchParams.set("view", state.view);
+  if (state.view === "home") url.searchParams.delete("view"); else url.searchParams.set("view", state.view);
+  url.searchParams.delete("category");
   if (state.query) url.searchParams.set("q", state.query); else url.searchParams.delete("q");
   if (state.sort !== "newest") url.searchParams.set("sort", state.sort); else url.searchParams.delete("sort");
   for (const [key, value] of Object.entries(state.filters)) { if (value) url.searchParams.set(key, value); else url.searchParams.delete(key); }
@@ -1043,8 +1053,8 @@ function writeUrl(push, assetId = null) {
 
 function readUrlState() {
   const params = new URL(location.href).searchParams;
-  const rawView = params.get("view") || params.get("category") || "all";
-  state.view = ["converters", "background-remover"].includes(rawView) ? "all" : rawView === "packages" ? "collections" : (["all", "favorites", "recommended", "dashboard", "collections"].includes(rawView) || CATEGORIES[rawView] ? rawView : "all");
+  const rawView = params.get("view") || params.get("category") || "home";
+  state.view = ["dashboard", "converters", "background-remover"].includes(rawView) ? "home" : rawView === "packages" ? "collections" : (["home", "all", "favorites", "recommended", "collections"].includes(rawView) || CATEGORIES[rawView] ? rawView : "home");
   state.query = params.get("q") || "";
   const sort = params.get("sort") || "newest";
   state.sort = ["newest", "oldest", "title", "title-desc"].includes(sort) ? sort : "newest";
