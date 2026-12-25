@@ -436,5 +436,37 @@
       "Cyan",
       "Red"
     ]
+  },
+  {
+    "id": "4d610a4e-5179-434d-8f4e-435cf112d8de",
+    "title": "Zelda on Horseback",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Gaming",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/zelda-on-horseback-4d610a4e.jpg",
+    "preview": "assets/wallpapers/zelda-on-horseback-4d610a4e.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-25T22:17:54.0677006\u002B00:00",
+    "size": "706 KB",
+    "tags": [
+      "Wallpaper",
+      "Gaming",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Zelda on Horseback"
+    ],
+    "colors": [
+      "Blue",
+      "Green",
+      "Gray",
+      "Olive"
+    ]
   }
 ]
