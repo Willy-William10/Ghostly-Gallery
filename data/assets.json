@@ -4407,5 +4407,37 @@
       "Pink",
       "Purple"
     ]
+  },
+  {
+    "id": "5e4001c2-58fb-4067-9cac-c35bb6219879",
+    "title": "KDE Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/kde-logo-5e4001c2.png",
+    "preview": "assets/wallpapers/kde-logo-5e4001c2.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:57:59.1941083\u002B00:00",
+    "size": "77 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "One Dark",
+      "KDE Logo"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Pink",
+      "Purple"
+    ]
   }
 ]
