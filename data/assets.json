@@ -11018,5 +11018,37 @@
       "Blue",
       "Gray"
     ]
+  },
+  {
+    "id": "373c324f-588f-4c2d-8b48-104f27e75e4d",
+    "title": "Ubuntu aurora",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/ubuntu-aurora-373c324f.png",
+    "preview": "assets/wallpapers/ubuntu-aurora-373c324f.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:29:59.7573178\u002B00:00",
+    "size": "68 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "Nord",
+      "Ubuntu aurora"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Pink",
+      "Orange"
+    ]
   }
 ]
