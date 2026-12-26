@@ -11203,5 +11203,37 @@
       "Red",
       "Purple"
     ]
+  },
+  {
+    "id": "7fecfbe0-781c-4d4d-b60b-fd4636969740",
+    "title": "Aura Color Wallpaper 02",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Abstract",
+    "aesthetic": "Geometric",
+    "style": "Geometric",
+    "state": "static",
+    "file": "assets/wallpapers/aura-color-wallpaper-02-7fecfbe0.png",
+    "preview": "assets/wallpapers/aura-color-wallpaper-02-7fecfbe0.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:30:30.2384069\u002B00:00",
+    "size": "24 KB",
+    "tags": [
+      "Wallpaper",
+      "Abstract",
+      "Geometric",
+      "Static",
+      "Nord",
+      "Aura Color Wallpaper 02"
+    ],
+    "colors": [
+      "Pink",
+      "Red",
+      "Orange",
+      "Yellow"
+    ]
   }
 ]
