@@ -5415,5 +5415,35 @@
       "Red",
       "Pink"
     ]
+  },
+  {
+    "id": "5e0c91b1-d454-4279-bb0e-dd98896e9dad",
+    "title": "Audio bunny",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/audio-bunny-5e0c91b1.png",
+    "preview": "assets/wallpapers/audio-bunny-5e0c91b1.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:13:32.0556489\u002B00:00",
+    "size": "1.7 MB",
+    "tags": [
+      "Wallpaper",
+      "Animals",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Audio bunny"
+    ],
+    "colors": [
+      "Blue",
+      "Purple"
+    ]
   }
 ]
