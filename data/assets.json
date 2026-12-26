@@ -10396,5 +10396,35 @@
       "Red",
       "Purple"
     ]
+  },
+  {
+    "id": "c0976cd2-efdf-4c70-8a60-8103dcc9e2ef",
+    "title": "Hirsute Hippo Blue Wallpaper 01",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/hirsute-hippo-blue-wallpaper-01-c0976cd2.png",
+    "preview": "assets/wallpapers/hirsute-hippo-blue-wallpaper-01-c0976cd2.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:28:24.0818488\u002B00:00",
+    "size": "143 KB",
+    "tags": [
+      "Wallpaper",
+      "Animals",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Hirsute Hippo Blue Wallpaper 01"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan"
+    ]
   }
 ]
