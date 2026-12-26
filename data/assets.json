@@ -2664,5 +2664,37 @@
       "Orange",
       "Yellow"
     ]
+  },
+  {
+    "id": "4ef23c9b-b7b6-42d9-9b23-dc1c2aafae2b",
+    "title": "Iron Man Portrait 3",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/iron-man-portrait-3-4ef23c9b.png",
+    "preview": "assets/wallpapers/iron-man-portrait-3-4ef23c9b.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:54:02.7870228\u002B00:00",
+    "size": "41 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Iron Man Portrait 3"
+    ],
+    "colors": [
+      "Blue",
+      "Orange",
+      "Gray",
+      "Yellow"
+    ]
   }
 ]
