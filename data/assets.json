@@ -6885,5 +6885,36 @@
       "Orange",
       "Gray"
     ]
+  },
+  {
+    "id": "c4b9394e-3b08-4de3-b4f9-691624961961",
+    "title": "Lo-Fi Alex at a Cafe 04",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/lo-fi-alex-at-a-cafe-04-c4b9394e.png",
+    "preview": "assets/wallpapers/lo-fi-alex-at-a-cafe-04-c4b9394e.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:16:56.3564297\u002B00:00",
+    "size": "223 KB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Nord",
+      "Lo-Fi Alex at a Cafe 04"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Gray",
+      "Pink"
+    ]
   }
 ]
