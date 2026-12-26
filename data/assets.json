@@ -15471,5 +15471,37 @@
       "Red",
       "Orange"
     ]
+  },
+  {
+    "id": "093c9853-14c9-4787-b792-7d16313843e4",
+    "title": "Japanese Vending Machine",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/japanese-vending-machine-093c9853.png",
+    "preview": "assets/wallpapers/japanese-vending-machine-093c9853.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:45:15.4134089\u002B00:00",
+    "size": "9 MB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Japanese Vending Machine"
+    ],
+    "colors": [
+      "Gray",
+      "Blue",
+      "Red",
+      "Pink"
+    ]
   }
 ]
