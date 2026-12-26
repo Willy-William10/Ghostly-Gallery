@@ -4280,5 +4280,36 @@
       "Pink",
       "Purple"
     ]
+  },
+  {
+    "id": "f159705a-9e71-46ad-b6f9-05f9598ca738",
+    "title": "DWM Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/dwm-logo-f159705a.png",
+    "preview": "assets/wallpapers/dwm-logo-f159705a.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:57:44.1619488\u002B00:00",
+    "size": "40 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "One Dark",
+      "DWM Logo"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "Purple"
+    ]
   }
 ]
