@@ -14903,5 +14903,37 @@
       "Red",
       "White"
     ]
+  },
+  {
+    "id": "e74fe402-3f59-45ed-964a-95924a5ca372",
+    "title": "Blue Vintage Van",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/blue-vintage-van-e74fe402.png",
+    "preview": "assets/wallpapers/blue-vintage-van-e74fe402.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:41:58.0265190\u002B00:00",
+    "size": "10.7 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Blue Vintage Van"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Silver",
+      "Cyan"
+    ]
   }
 ]
