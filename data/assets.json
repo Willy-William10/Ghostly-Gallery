@@ -8131,5 +8131,37 @@
       "Pink",
       "Gray"
     ]
+  },
+  {
+    "id": "01837c83-b553-411d-ab79-997e1770873f",
+    "title": "Man above the City 02",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/man-above-the-city-02-01837c83.png",
+    "preview": "assets/wallpapers/man-above-the-city-02-01837c83.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:20:06.8530052\u002B00:00",
+    "size": "4.6 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Man above the City 02"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Pink",
+      "Cyan"
+    ]
   }
 ]
