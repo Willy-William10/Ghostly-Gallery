@@ -1933,5 +1933,37 @@
       "Gray",
       "Green"
     ]
+  },
+  {
+    "id": "d7c401d8-143a-4939-92c8-3d861ab6846c",
+    "title": "Ocean Waves",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/ocean-waves-d7c401d8.jpg",
+    "preview": "assets/wallpapers/ocean-waves-d7c401d8.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:52:13.7305139\u002B00:00",
+    "size": "656 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Ocean Waves"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Cyan",
+      "Black"
+    ]
   }
 ]
