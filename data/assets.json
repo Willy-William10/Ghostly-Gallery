@@ -7040,5 +7040,36 @@
       "Orange",
       "Red"
     ]
+  },
+  {
+    "id": "772fca37-358c-4963-9e80-47df32f2eef3",
+    "title": "Lo-Fi Boy and Dinosaur 03",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/lo-fi-boy-and-dinosaur-03-772fca37.png",
+    "preview": "assets/wallpapers/lo-fi-boy-and-dinosaur-03-772fca37.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:17:16.3730793\u002B00:00",
+    "size": "233 KB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Nord",
+      "Lo-Fi Boy and Dinosaur 03"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Gray",
+      "Pink"
+    ]
   }
 ]
