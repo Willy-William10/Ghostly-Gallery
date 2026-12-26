@@ -2696,5 +2696,35 @@
       "Gray",
       "Yellow"
     ]
+  },
+  {
+    "id": "1c687fd0-70cc-4d1e-83a7-8ec76777ab2e",
+    "title": "Iron Man Stencil",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/iron-man-stencil-1c687fd0.png",
+    "preview": "assets/wallpapers/iron-man-stencil-1c687fd0.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:54:06.8034313\u002B00:00",
+    "size": "82 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Iron Man Stencil"
+    ],
+    "colors": [
+      "Blue",
+      "Black"
+    ]
   }
 ]
