@@ -3075,5 +3075,37 @@
       "Cyan",
       "Silver"
     ]
+  },
+  {
+    "id": "ba6e56e7-a19f-41c0-aabb-cb4a07cdb40d",
+    "title": "Space Shuttle Discovery",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/space-shuttle-discovery-ba6e56e7.png",
+    "preview": "assets/wallpapers/space-shuttle-discovery-ba6e56e7.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:54:51.1802348\u002B00:00",
+    "size": "591 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Space Shuttle Discovery"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Silver",
+      "Gray"
+    ]
   }
 ]
