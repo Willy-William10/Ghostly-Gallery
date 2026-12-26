@@ -13582,5 +13582,37 @@
       "Pink",
       "Gray"
     ]
+  },
+  {
+    "id": "d352e68c-679b-4ec5-b041-521c897d687d",
+    "title": "Chrome OS Reds 1",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Minimal",
+    "style": "Minimal",
+    "state": "static",
+    "file": "assets/wallpapers/chrome-os-reds-1-d352e68c.png",
+    "preview": "assets/wallpapers/chrome-os-reds-1-d352e68c.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:37:27.2414040\u002B00:00",
+    "size": "90 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Minimal",
+      "Static",
+      "Nord",
+      "Chrome OS Reds 1"
+    ],
+    "colors": [
+      "Red",
+      "Pink",
+      "Blue",
+      "Yellow"
+    ]
   }
 ]
