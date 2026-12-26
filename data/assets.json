@@ -8227,5 +8227,37 @@
       "White",
       "Orange"
     ]
+  },
+  {
+    "id": "3aca790c-e71e-4e86-99c4-dca6413898d6",
+    "title": "Artist Studio 01",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/artist-studio-01-3aca790c.png",
+    "preview": "assets/wallpapers/artist-studio-01-3aca790c.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:20:24.6554969\u002B00:00",
+    "size": "430 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Artist Studio 01"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Red",
+      "Pink"
+    ]
   }
 ]
