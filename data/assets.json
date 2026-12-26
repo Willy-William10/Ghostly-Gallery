@@ -6602,5 +6602,37 @@
       "Red",
       "Pink"
     ]
+  },
+  {
+    "id": "020b1f5d-58d4-41cf-9400-10db754e7c23",
+    "title": "Chomusuke Cat",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/chomusuke-cat-020b1f5d.png",
+    "preview": "assets/wallpapers/chomusuke-cat-020b1f5d.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:16:17.6061326\u002B00:00",
+    "size": "85 KB",
+    "tags": [
+      "Wallpaper",
+      "Animals",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Chomusuke Cat"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Orange",
+      "Yellow"
+    ]
   }
 ]
