@@ -14840,5 +14840,36 @@
       "Pink",
       "Orange"
     ]
+  },
+  {
+    "id": "60293f9d-8230-42ba-a8d0-630de3a940a8",
+    "title": "Anime Warrior Portrait",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-warrior-portrait-60293f9d.png",
+    "preview": "assets/wallpapers/anime-warrior-portrait-60293f9d.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:41:10.7420334\u002B00:00",
+    "size": "1.3 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Nord",
+      "Anime Warrior Portrait"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Orange",
+      "Red"
+    ]
   }
 ]
