@@ -6073,5 +6073,37 @@
       "Cyan",
       "Gray"
     ]
+  },
+  {
+    "id": "b5d54cc9-e591-456a-b5d3-c96b9c0c7610",
+    "title": "Lakeside Deer 10",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/lakeside-deer-10-b5d54cc9.png",
+    "preview": "assets/wallpapers/lakeside-deer-10-b5d54cc9.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:14:59.3596766\u002B00:00",
+    "size": "63 KB",
+    "tags": [
+      "Wallpaper",
+      "Animals",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Lakeside Deer 10"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Pink",
+      "Orange"
+    ]
   }
 ]
