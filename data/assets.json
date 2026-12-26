@@ -8885,5 +8885,37 @@
       "Gray",
       "Silver"
     ]
+  },
+  {
+    "id": "d7179b08-bad9-45df-b4a9-9e0e76441e4e",
+    "title": "Layered Hills 02",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/layered-hills-02-d7179b08.png",
+    "preview": "assets/wallpapers/layered-hills-02-d7179b08.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:23:14.9815714\u002B00:00",
+    "size": "100 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Layered Hills 02"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "Teal",
+      "White"
+    ]
   }
 ]
