@@ -10743,5 +10743,35 @@
       "Cyan",
       "Gray"
     ]
+  },
+  {
+    "id": "65ad90b8-5e53-4b9e-94b0-69decb0bb082",
+    "title": "Nixos",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/nixos-65ad90b8.png",
+    "preview": "assets/wallpapers/nixos-65ad90b8.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:29:21.6731459\u002B00:00",
+    "size": "41 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "Nord",
+      "Nixos"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan"
+    ]
   }
 ]
