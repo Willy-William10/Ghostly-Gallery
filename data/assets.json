@@ -1276,5 +1276,37 @@
       "Blue",
       "Cyan"
     ]
+  },
+  {
+    "id": "8ab424be-48d0-45f6-94f7-5593efee9663",
+    "title": "Audio Waveform",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Music",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/audio-waveform-8ab424be.png",
+    "preview": "assets/wallpapers/audio-waveform-8ab424be.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:50:09.5515890\u002B00:00",
+    "size": "67 KB",
+    "tags": [
+      "Wallpaper",
+      "Music",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Audio Waveform"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Pink",
+      "Cyan"
+    ]
   }
 ]
