@@ -12517,5 +12517,37 @@
       "Purple",
       "Red"
     ]
+  },
+  {
+    "id": "d07977d6-1eb1-4c71-b72b-058b855ad958",
+    "title": "Pastel Sunrise Landscape",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/pastel-sunrise-landscape-d07977d6.png",
+    "preview": "assets/wallpapers/pastel-sunrise-landscape-d07977d6.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:34:14.9417918\u002B00:00",
+    "size": "65 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Pastel Sunrise Landscape"
+    ],
+    "colors": [
+      "Yellow",
+      "Red",
+      "Orange",
+      "White"
+    ]
   }
 ]
