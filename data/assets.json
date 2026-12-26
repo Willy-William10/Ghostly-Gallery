@@ -15818,5 +15818,37 @@
       "Blue",
       "Silver"
     ]
+  },
+  {
+    "id": "f66f0eb6-b7d4-4cef-b13d-45a75f253218",
+    "title": "Mountain Lake",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/mountain-lake-f66f0eb6.png",
+    "preview": "assets/wallpapers/mountain-lake-f66f0eb6.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:47:07.1347178\u002B00:00",
+    "size": "4.9 MB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Mountain Lake"
+    ],
+    "colors": [
+      "Blue",
+      "Orange",
+      "Cyan",
+      "Gray"
+    ]
   }
 ]
