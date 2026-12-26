@@ -5445,5 +5445,37 @@
       "Blue",
       "Purple"
     ]
+  },
+  {
+    "id": "81971c03-ef85-42a8-aeb3-78d475eb7609",
+    "title": "Focal Fossa Wallpaper 01",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/focal-fossa-wallpaper-01-81971c03.png",
+    "preview": "assets/wallpapers/focal-fossa-wallpaper-01-81971c03.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:13:37.3830777\u002B00:00",
+    "size": "383 KB",
+    "tags": [
+      "Wallpaper",
+      "Animals",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Focal Fossa Wallpaper 01"
+    ],
+    "colors": [
+      "Pink",
+      "White",
+      "Cyan",
+      "Green"
+    ]
   }
 ]
