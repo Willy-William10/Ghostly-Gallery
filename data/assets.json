@@ -9234,5 +9234,37 @@
       "Orange",
       "Red"
     ]
+  },
+  {
+    "id": "411aa9d6-3e8a-49b0-a387-7e46f72f9e84",
+    "title": "Legendary Fantasy Scene",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Fantasy",
+    "style": "Fantasy",
+    "state": "static",
+    "file": "assets/wallpapers/legendary-fantasy-scene-411aa9d6.png",
+    "preview": "assets/wallpapers/legendary-fantasy-scene-411aa9d6.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:24:44.9689140\u002B00:00",
+    "size": "702 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Fantasy",
+      "Static",
+      "Nord",
+      "Legendary Fantasy Scene"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Pink",
+      "Purple"
+    ]
   }
 ]
