@@ -4439,5 +4439,37 @@
       "Pink",
       "Purple"
     ]
+  },
+  {
+    "id": "ebffdaca-51e3-425c-bb28-4d38f0208621",
+    "title": "MATE Desktop Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/mate-desktop-logo-ebffdaca.png",
+    "preview": "assets/wallpapers/mate-desktop-logo-ebffdaca.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:58:02.6916874\u002B00:00",
+    "size": "100 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "One Dark",
+      "MATE Desktop Logo"
+    ],
+    "colors": [
+      "Blue",
+      "Green",
+      "Teal",
+      "Cyan"
+    ]
   }
 ]
