@@ -14935,5 +14935,37 @@
       "Silver",
       "Cyan"
     ]
+  },
+  {
+    "id": "95ceb9a6-faa4-46ef-87aa-8e49324c5b6a",
+    "title": "Boats from Above",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/boats-from-above-95ceb9a6.png",
+    "preview": "assets/wallpapers/boats-from-above-95ceb9a6.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:42:07.0976065\u002B00:00",
+    "size": "2.5 MB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Boats from Above"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "White",
+      "Silver"
+    ]
   }
 ]
