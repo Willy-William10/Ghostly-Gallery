@@ -7445,5 +7445,36 @@
       "Orange",
       "Red"
     ]
+  },
+  {
+    "id": "6eb996be-4138-4bfa-8d34-60d405978d18",
+    "title": "Steven Universe Scene 02",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/steven-universe-scene-02-6eb996be.png",
+    "preview": "assets/wallpapers/steven-universe-scene-02-6eb996be.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:18:14.6779372\u002B00:00",
+    "size": "91 KB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Nord",
+      "Steven Universe Scene 02"
+    ],
+    "colors": [
+      "Pink",
+      "White",
+      "Blue",
+      "Silver"
+    ]
   }
 ]
