@@ -7319,5 +7319,36 @@
       "Pink",
       "Purple"
     ]
+  },
+  {
+    "id": "601f8bca-c0fe-49f7-a03c-40839dcd5e60",
+    "title": "Nord naruto 2",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/nord-naruto-2-601f8bca.png",
+    "preview": "assets/wallpapers/nord-naruto-2-601f8bca.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:17:56.8597294\u002B00:00",
+    "size": "25 KB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Nord",
+      "Nord naruto 2"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "Purple",
+      "Red"
+    ]
   }
 ]
