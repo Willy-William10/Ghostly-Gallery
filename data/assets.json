@@ -1619,5 +1619,36 @@
       "Silver",
       "White"
     ]
+  },
+  {
+    "id": "40742526-7015-496e-9f45-dbaccdefb463",
+    "title": "Terminal Shell Icon",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/terminal-shell-icon-40742526.png",
+    "preview": "assets/wallpapers/terminal-shell-icon-40742526.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:50:56.9999914\u002B00:00",
+    "size": "52 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "One Dark",
+      "Terminal Shell Icon"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Orange"
+    ]
   }
 ]
