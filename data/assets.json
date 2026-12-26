@@ -2093,5 +2093,37 @@
       "Silver",
       "White"
     ]
+  },
+  {
+    "id": "a3aa2a0a-fcb8-46a7-b578-d8e519143771",
+    "title": "Blender Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/blender-logo-a3aa2a0a.png",
+    "preview": "assets/wallpapers/blender-logo-a3aa2a0a.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:52:40.2622598\u002B00:00",
+    "size": "70 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "One Dark",
+      "Blender Logo"
+    ],
+    "colors": [
+      "Blue",
+      "Orange",
+      "Gray",
+      "Yellow"
+    ]
   }
 ]
