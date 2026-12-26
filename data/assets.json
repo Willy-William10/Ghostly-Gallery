@@ -1810,5 +1810,36 @@
       "Gray",
       "Orange"
     ]
+  },
+  {
+    "id": "5d75eec3-20c2-4720-85bf-6d03215109b2",
+    "title": "Dark Leaf",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Nature",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/dark-leaf-5d75eec3.jpg",
+    "preview": "assets/wallpapers/dark-leaf-5d75eec3.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:51:35.0606301\u002B00:00",
+    "size": "146 KB",
+    "tags": [
+      "Wallpaper",
+      "Nature",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Dark Leaf"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Cyan"
+    ]
   }
 ]
