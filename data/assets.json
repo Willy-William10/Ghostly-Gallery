@@ -2821,5 +2821,37 @@
       "Gray",
       "Orange"
     ]
+  },
+  {
+    "id": "47033a05-3f47-4f0e-8896-efd91f425a31",
+    "title": "Pac-Man Arcade",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Gaming",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/pac-man-arcade-47033a05.png",
+    "preview": "assets/wallpapers/pac-man-arcade-47033a05.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:54:21.4561143\u002B00:00",
+    "size": "64 KB",
+    "tags": [
+      "Wallpaper",
+      "Gaming",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Pac-Man Arcade"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "Gray",
+      "Pink"
+    ]
   }
 ]
