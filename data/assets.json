@@ -1714,5 +1714,37 @@
       "Cyan",
       "Pink"
     ]
+  },
+  {
+    "id": "a6015d72-80a5-41c7-b521-5ac40b320075",
+    "title": "Vaporwave Interface",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Abstract",
+    "aesthetic": "Geometric",
+    "style": "Geometric",
+    "state": "static",
+    "file": "assets/wallpapers/vaporwave-interface-a6015d72.png",
+    "preview": "assets/wallpapers/vaporwave-interface-a6015d72.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:51:10.3912554\u002B00:00",
+    "size": "698 KB",
+    "tags": [
+      "Wallpaper",
+      "Abstract",
+      "Geometric",
+      "Static",
+      "One Dark",
+      "Vaporwave Interface"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "Gray",
+      "Pink"
+    ]
   }
 ]
