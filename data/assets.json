@@ -5634,5 +5634,37 @@
       "Pink",
       "Purple"
     ]
+  },
+  {
+    "id": "d04d0845-4562-465c-821a-1ec5a6089c2f",
+    "title": "Hirsute Hippo Wallpaper 01",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/hirsute-hippo-wallpaper-01-d04d0845.png",
+    "preview": "assets/wallpapers/hirsute-hippo-wallpaper-01-d04d0845.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:14:04.2777912\u002B00:00",
+    "size": "48 KB",
+    "tags": [
+      "Wallpaper",
+      "Animals",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Hirsute Hippo Wallpaper 01"
+    ],
+    "colors": [
+      "Pink",
+      "Blue",
+      "Cyan",
+      "White"
+    ]
   }
 ]
