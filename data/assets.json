@@ -1246,5 +1246,35 @@
       "Green",
       "Red"
     ]
+  },
+  {
+    "id": "2c7ff017-4268-4115-861d-d628ec5ae9f1",
+    "title": "Abstract Wave",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Abstract",
+    "aesthetic": "Geometric",
+    "style": "Geometric",
+    "state": "static",
+    "file": "assets/wallpapers/abstract-wave-2c7ff017.png",
+    "preview": "assets/wallpapers/abstract-wave-2c7ff017.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:50:05.1173496\u002B00:00",
+    "size": "344 KB",
+    "tags": [
+      "Wallpaper",
+      "Abstract",
+      "Geometric",
+      "Static",
+      "One Dark",
+      "Abstract Wave"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan"
+    ]
   }
 ]
