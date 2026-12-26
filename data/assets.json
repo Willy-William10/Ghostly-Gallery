@@ -717,5 +717,37 @@
       "White",
       "Silver"
     ]
+  },
+  {
+    "id": "51464b79-1b55-46e2-af58-db0eb024b029",
+    "title": "FreeBSD Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/freebsd-logo-51464b79.png",
+    "preview": "assets/wallpapers/freebsd-logo-51464b79.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:45:27.2691227\u002B00:00",
+    "size": "39 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "One Dark",
+      "FreeBSD Logo"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Pink",
+      "Purple"
+    ]
   }
 ]
