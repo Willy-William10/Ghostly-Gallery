@@ -7414,5 +7414,36 @@
       "Pink",
       "Orange"
     ]
+  },
+  {
+    "id": "89fa06e0-0dd6-45fe-97e7-c61cfec1173d",
+    "title": "Steven Universe Scene 01",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/steven-universe-scene-01-89fa06e0.png",
+    "preview": "assets/wallpapers/steven-universe-scene-01-89fa06e0.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:18:10.5215221\u002B00:00",
+    "size": "91 KB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Nord",
+      "Steven Universe Scene 01"
+    ],
+    "colors": [
+      "Yellow",
+      "White",
+      "Orange",
+      "Red"
+    ]
   }
 ]
