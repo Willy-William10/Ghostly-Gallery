@@ -3650,5 +3650,37 @@
       "Cyan",
       "Orange"
     ]
+  },
+  {
+    "id": "2793c462-4961-490d-81e8-a8269adc7570",
+    "title": "Planets in Space",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/planets-in-space-2793c462.png",
+    "preview": "assets/wallpapers/planets-in-space-2793c462.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:56:20.1431105\u002B00:00",
+    "size": "72 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Planets in Space"
+    ],
+    "colors": [
+      "Blue",
+      "Green",
+      "Pink",
+      "Red"
+    ]
   }
 ]
