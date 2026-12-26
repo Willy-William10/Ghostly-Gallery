@@ -13268,5 +13268,37 @@
       "Orange",
       "Red"
     ]
+  },
+  {
+    "id": "20dbcf1c-ec13-4998-aea4-ee251cb750aa",
+    "title": "Access control",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Minimal",
+    "style": "Minimal",
+    "state": "static",
+    "file": "assets/wallpapers/access-control-20dbcf1c.png",
+    "preview": "assets/wallpapers/access-control-20dbcf1c.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:36:41.4812340\u002B00:00",
+    "size": "1012 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Minimal",
+      "Static",
+      "Nord",
+      "Access control"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Pink",
+      "Purple"
+    ]
   }
 ]
