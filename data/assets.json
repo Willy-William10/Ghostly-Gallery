@@ -16952,5 +16952,37 @@
       "Cyan",
       "Pink"
     ]
+  },
+  {
+    "id": "83e80830-7129-408a-887a-101a2d7b2c0a",
+    "title": "Volcanic Valley",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/volcanic-valley-83e80830.png",
+    "preview": "assets/wallpapers/volcanic-valley-83e80830.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:55:24.8781768\u002B00:00",
+    "size": "5.7 MB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Volcanic Valley"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "White",
+      "Silver"
+    ]
   }
 ]
