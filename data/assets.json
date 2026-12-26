@@ -5073,5 +5073,37 @@
       "Cyan",
       "White"
     ]
+  },
+  {
+    "id": "fc876793-9076-4448-a0db-58fa0d657223",
+    "title": "Layered Mountain Art 02",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/layered-mountain-art-02-fc876793.png",
+    "preview": "assets/wallpapers/layered-mountain-art-02-fc876793.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:12:42.9837219\u002B00:00",
+    "size": "195 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Layered Mountain Art 02"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Pink",
+      "Purple"
+    ]
   }
 ]
