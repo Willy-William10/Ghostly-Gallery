@@ -5012,5 +5012,34 @@
       "Teal",
       "Cyan"
     ]
+  },
+  {
+    "id": "fb0264ae-9421-4436-9b15-0238301a0112",
+    "title": "Geometric Symbol Pattern 02",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Abstract",
+    "aesthetic": "Geometric",
+    "style": "Geometric",
+    "state": "static",
+    "file": "assets/wallpapers/geometric-symbol-pattern-02-fb0264ae.png",
+    "preview": "assets/wallpapers/geometric-symbol-pattern-02-fb0264ae.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:12:34.0533686\u002B00:00",
+    "size": "30 KB",
+    "tags": [
+      "Wallpaper",
+      "Abstract",
+      "Geometric",
+      "Static",
+      "Nord",
+      "Geometric Symbol Pattern 02"
+    ],
+    "colors": [
+      "Blue"
+    ]
   }
 ]
