@@ -12047,5 +12047,37 @@
       "Orange",
       "Yellow"
     ]
+  },
+  {
+    "id": "5dc53159-4abe-4054-8bf5-301c54798d88",
+    "title": "Chrome OS Water 1",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Minimal",
+    "style": "Minimal",
+    "state": "static",
+    "file": "assets/wallpapers/chrome-os-water-1-5dc53159.png",
+    "preview": "assets/wallpapers/chrome-os-water-1-5dc53159.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:33:00.9129222\u002B00:00",
+    "size": "168 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Minimal",
+      "Static",
+      "Nord",
+      "Chrome OS Water 1"
+    ],
+    "colors": [
+      "Cyan",
+      "White",
+      "Yellow",
+      "Orange"
+    ]
   }
 ]
