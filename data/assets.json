@@ -9202,5 +9202,37 @@
       "Purple",
       "Pink"
     ]
+  },
+  {
+    "id": "2eb0a5b7-44e4-4909-ba4e-efc16a099501",
+    "title": "Herakles Fantasy Art",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Fantasy",
+    "style": "Fantasy",
+    "state": "static",
+    "file": "assets/wallpapers/herakles-fantasy-art-2eb0a5b7.png",
+    "preview": "assets/wallpapers/herakles-fantasy-art-2eb0a5b7.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:24:38.8172393\u002B00:00",
+    "size": "861 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Fantasy",
+      "Static",
+      "Nord",
+      "Herakles Fantasy Art"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Orange",
+      "Red"
+    ]
   }
 ]
