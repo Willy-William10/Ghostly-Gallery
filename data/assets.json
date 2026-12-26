@@ -11922,5 +11922,37 @@
       "Purple",
       "Pink"
     ]
+  },
+  {
+    "id": "c975c9fe-710d-46bc-ba59-cb74165cddef",
+    "title": "Robot Illustration",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Minimal",
+    "style": "Minimal",
+    "state": "static",
+    "file": "assets/wallpapers/robot-illustration-c975c9fe.png",
+    "preview": "assets/wallpapers/robot-illustration-c975c9fe.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:32:42.3633946\u002B00:00",
+    "size": "4 MB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Minimal",
+      "Static",
+      "Nord",
+      "Robot Illustration"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "Red",
+      "Purple"
+    ]
   }
 ]
