@@ -10647,5 +10647,37 @@
       "Gray",
       "Blue"
     ]
+  },
+  {
+    "id": "bf66326e-be55-40b0-bbec-6e26df02c8f5",
+    "title": "Modern Building Wallpaper 02",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/modern-building-wallpaper-02-bf66326e.png",
+    "preview": "assets/wallpapers/modern-building-wallpaper-02-bf66326e.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:29:04.2129470\u002B00:00",
+    "size": "1.9 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Modern Building Wallpaper 02"
+    ],
+    "colors": [
+      "Blue",
+      "White",
+      "Cyan",
+      "Gray"
+    ]
   }
 ]
