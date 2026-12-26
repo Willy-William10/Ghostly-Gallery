@@ -8917,5 +8917,37 @@
       "Teal",
       "White"
     ]
+  },
+  {
+    "id": "4158c4eb-594a-4e24-a71d-0f51e0387418",
+    "title": "Mountain Solitude 01",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/mountain-solitude-01-4158c4eb.png",
+    "preview": "assets/wallpapers/mountain-solitude-01-4158c4eb.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:23:21.1516830\u002B00:00",
+    "size": "497 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Mountain Solitude 01"
+    ],
+    "colors": [
+      "White",
+      "Blue",
+      "Cyan",
+      "Gray"
+    ]
   }
 ]
