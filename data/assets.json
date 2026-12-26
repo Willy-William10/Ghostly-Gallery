@@ -14029,5 +14029,37 @@
       "Silver",
       "Blue"
     ]
+  },
+  {
+    "id": "2400614d-4f15-4d28-ba4b-6217119af70d",
+    "title": "Formula One Hamilton 3",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Sports",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/formula-one-hamilton-3-2400614d.jpg",
+    "preview": "assets/wallpapers/formula-one-hamilton-3-2400614d.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:38:47.9929996\u002B00:00",
+    "size": "713 KB",
+    "tags": [
+      "Wallpaper",
+      "Sports",
+      "Photography",
+      "Static",
+      "Nord",
+      "Formula One Hamilton 3"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Purple",
+      "Pink"
+    ]
   }
 ]
