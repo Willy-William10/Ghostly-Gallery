@@ -811,5 +811,35 @@
       "Blue",
       "Gray"
     ]
+  },
+  {
+    "id": "782bc1f4-e086-4ce5-9f28-ea5a0886fd79",
+    "title": "Kali Linux Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/kali-linux-logo-782bc1f4.png",
+    "preview": "assets/wallpapers/kali-linux-logo-782bc1f4.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:45:39.7729600\u002B00:00",
+    "size": "75 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "One Dark",
+      "Kali Linux Logo"
+    ],
+    "colors": [
+      "Blue",
+      "Gray"
+    ]
   }
 ]
