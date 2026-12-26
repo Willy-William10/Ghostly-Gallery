@@ -8070,5 +8070,34 @@
     "colors": [
       "Blue"
     ]
+  },
+  {
+    "id": "80dde69a-515d-4dde-87c6-c0ef40d239d6",
+    "title": "Lone Figure at Night",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/lone-figure-at-night-80dde69a.png",
+    "preview": "assets/wallpapers/lone-figure-at-night-80dde69a.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:19:47.0346655\u002B00:00",
+    "size": "12 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Lone Figure at Night"
+    ],
+    "colors": [
+      "Blue"
+    ]
   }
 ]
