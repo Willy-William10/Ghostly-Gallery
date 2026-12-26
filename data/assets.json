@@ -16542,5 +16542,37 @@
       "Blue",
       "Red"
     ]
+  },
+  {
+    "id": "416bf4a8-ac7e-47f2-aad6-e4140f6ce727",
+    "title": "Rocket in a Forest",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Space",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/rocket-in-a-forest-416bf4a8.png",
+    "preview": "assets/wallpapers/rocket-in-a-forest-416bf4a8.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:51:25.1999308\u002B00:00",
+    "size": "2.9 MB",
+    "tags": [
+      "Wallpaper",
+      "Space",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Rocket in a Forest"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "Gray",
+      "Teal"
+    ]
   }
 ]
