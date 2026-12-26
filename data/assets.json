@@ -12828,5 +12828,37 @@
     "colors": [
       "Blue"
     ]
+  },
+  {
+    "id": "43e955a5-5614-4c11-9855-6513af003a51",
+    "title": "Astronaut in Space",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Space",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/astronaut-in-space-43e955a5.png",
+    "preview": "assets/wallpapers/astronaut-in-space-43e955a5.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:35:19.1114470\u002B00:00",
+    "size": "516 KB",
+    "tags": [
+      "Wallpaper",
+      "Space",
+      "Photography",
+      "Static",
+      "Nord",
+      "Astronaut in Space"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Pink",
+      "Purple"
+    ]
   }
 ]
