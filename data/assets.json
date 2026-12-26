@@ -4184,5 +4184,37 @@
       "Cyan",
       "Red"
     ]
+  },
+  {
+    "id": "2c51fce5-8692-42db-8e77-79af7badfffe",
+    "title": "Awesome Window Manager Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/awesome-window-manager-logo-2c51fce5.png",
+    "preview": "assets/wallpapers/awesome-window-manager-logo-2c51fce5.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:57:34.0263592\u002B00:00",
+    "size": "39 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "One Dark",
+      "Awesome Window Manager Logo"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Silver",
+      "White"
+    ]
   }
 ]
