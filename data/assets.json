@@ -6416,5 +6416,36 @@
       "Gray",
       "Pink"
     ]
+  },
+  {
+    "id": "d9f4827d-c350-4d69-b631-89d30dc3e0a8",
+    "title": "Anime Girls",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-girls-d9f4827d.png",
+    "preview": "assets/wallpapers/anime-girls-d9f4827d.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:15:49.5498663\u002B00:00",
+    "size": "391 KB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Nord",
+      "Anime Girls"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "White",
+      "Gray"
+    ]
   }
 ]
