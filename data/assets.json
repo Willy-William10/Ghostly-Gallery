@@ -1399,5 +1399,36 @@
       "Blue",
       "Gray"
     ]
+  },
+  {
+    "id": "e7019190-5ca7-4e90-b41f-07fb47539bef",
+    "title": "Geometric Optical Illusion",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Abstract",
+    "aesthetic": "Geometric",
+    "style": "Geometric",
+    "state": "static",
+    "file": "assets/wallpapers/geometric-optical-illusion-e7019190.png",
+    "preview": "assets/wallpapers/geometric-optical-illusion-e7019190.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:50:24.4900249\u002B00:00",
+    "size": "75 KB",
+    "tags": [
+      "Wallpaper",
+      "Abstract",
+      "Geometric",
+      "Static",
+      "One Dark",
+      "Geometric Optical Illusion"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "Gray"
+    ]
   }
 ]
