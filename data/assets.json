@@ -13901,5 +13901,37 @@
       "Cyan",
       "Gray"
     ]
+  },
+  {
+    "id": "9826d881-31a7-4c3a-bb57-22a1efbcba81",
+    "title": "Formula One Button 1",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Sports",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/formula-one-button-1-9826d881.jpg",
+    "preview": "assets/wallpapers/formula-one-button-1-9826d881.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:38:21.5780731\u002B00:00",
+    "size": "545 KB",
+    "tags": [
+      "Wallpaper",
+      "Sports",
+      "Photography",
+      "Static",
+      "Nord",
+      "Formula One Button 1"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "Gray",
+      "Purple"
+    ]
   }
 ]
