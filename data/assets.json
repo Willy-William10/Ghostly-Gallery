@@ -10085,5 +10085,37 @@
     "colors": [
       "Blue"
     ]
+  },
+  {
+    "id": "29125143-de59-40bf-b3f7-012666286148",
+    "title": "EndeavourOS Space Wallpaper 01",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/endeavouros-space-wallpaper-01-29125143.png",
+    "preview": "assets/wallpapers/endeavouros-space-wallpaper-01-29125143.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:27:30.0080816\u002B00:00",
+    "size": "2.8 MB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Nord",
+      "EndeavourOS Space Wallpaper 01"
+    ],
+    "colors": [
+      "Pink",
+      "Blue",
+      "Red",
+      "Purple"
+    ]
   }
 ]
