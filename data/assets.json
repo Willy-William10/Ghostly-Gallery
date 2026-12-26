@@ -17205,5 +17205,37 @@
       "Cyan",
       "Gray"
     ]
+  },
+  {
+    "id": "f3cc893e-96e7-42d2-894f-7062ad7a2a89",
+    "title": "Man above the City 01",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/man-above-the-city-01-f3cc893e.png",
+    "preview": "assets/wallpapers/man-above-the-city-01-f3cc893e.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:56:21.6786718\u002B00:00",
+    "size": "509 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Man above the City 01"
+    ],
+    "colors": [
+      "Blue",
+      "Purple",
+      "Pink",
+      "Gray"
+    ]
   }
 ]
