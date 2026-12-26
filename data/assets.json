@@ -3554,5 +3554,37 @@
       "Gray",
       "Pink"
     ]
+  },
+  {
+    "id": "9693fffd-5bd7-4a7a-a0aa-de86a1a5589a",
+    "title": "Xbox Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Gaming",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/xbox-logo-9693fffd.webp",
+    "preview": "assets/wallpapers/xbox-logo-9693fffd.webp",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:56:07.2632094\u002B00:00",
+    "size": "18 KB",
+    "tags": [
+      "Wallpaper",
+      "Gaming",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Xbox Logo"
+    ],
+    "colors": [
+      "Blue",
+      "Green",
+      "Cyan",
+      "Gray"
+    ]
   }
 ]
