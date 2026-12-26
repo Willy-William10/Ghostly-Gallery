@@ -14188,5 +14188,35 @@
       "Red",
       "Silver"
     ]
+  },
+  {
+    "id": "954f899e-d3e7-4054-bf65-26eb50ee3ce4",
+    "title": "High Tech Globe",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/high-tech-globe-954f899e.png",
+    "preview": "assets/wallpapers/high-tech-globe-954f899e.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:39:18.1202669\u002B00:00",
+    "size": "752 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Nord",
+      "High Tech Globe"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan"
+    ]
   }
 ]
