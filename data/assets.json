@@ -5852,5 +5852,37 @@
       "Pink",
       "Orange"
     ]
+  },
+  {
+    "id": "f8988a91-46ba-4ace-8f63-45674418d0c1",
+    "title": "Lakeside Deer 03",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/lakeside-deer-03-f8988a91.png",
+    "preview": "assets/wallpapers/lakeside-deer-03-f8988a91.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:14:34.7456890\u002B00:00",
+    "size": "71 KB",
+    "tags": [
+      "Wallpaper",
+      "Animals",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Lakeside Deer 03"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Pink",
+      "Purple"
+    ]
   }
 ]
