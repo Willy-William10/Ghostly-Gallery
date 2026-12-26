@@ -10586,5 +10586,34 @@
       "Gray",
       "White"
     ]
+  },
+  {
+    "id": "d3d3bd2a-38a9-4a22-892d-bbe3a6695b6b",
+    "title": "Manjaro",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/manjaro-d3d3bd2a.png",
+    "preview": "assets/wallpapers/manjaro-d3d3bd2a.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:28:51.8121468\u002B00:00",
+    "size": "103 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Manjaro"
+    ],
+    "colors": [
+      "Blue"
+    ]
   }
 ]
