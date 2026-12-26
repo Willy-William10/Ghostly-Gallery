@@ -13112,5 +13112,37 @@
       "Orange",
       "Gray"
     ]
+  },
+  {
+    "id": "e694719b-6f07-4ef2-b8e2-c3f4330cf52a",
+    "title": "Minimal Planet 02",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Space",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/minimal-planet-02-e694719b.png",
+    "preview": "assets/wallpapers/minimal-planet-02-e694719b.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:36:12.9329503\u002B00:00",
+    "size": "610 KB",
+    "tags": [
+      "Wallpaper",
+      "Space",
+      "Photography",
+      "Static",
+      "Nord",
+      "Minimal Planet 02"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Pink",
+      "White"
+    ]
   }
 ]
