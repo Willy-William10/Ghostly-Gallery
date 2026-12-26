@@ -685,5 +685,37 @@
       "Pink",
       "Red"
     ]
+  },
+  {
+    "id": "920f9366-d98b-4fc0-8837-a92588bdf951",
+    "title": "Fedora Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/fedora-logo-920f9366.png",
+    "preview": "assets/wallpapers/fedora-logo-920f9366.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:45:23.6392813\u002B00:00",
+    "size": "52 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "One Dark",
+      "Fedora Logo"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "White",
+      "Silver"
+    ]
   }
 ]
