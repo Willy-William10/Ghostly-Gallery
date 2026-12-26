@@ -3897,5 +3897,37 @@
       "Blue",
       "Gray"
     ]
+  },
+  {
+    "id": "3556aab6-843b-4116-9386-f06b402f96bd",
+    "title": "NVIDIA Green Protest Wallpaper",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Minimal",
+    "style": "Minimal",
+    "state": "static",
+    "file": "assets/wallpapers/nvidia-green-protest-wallpaper-3556aab6.png",
+    "preview": "assets/wallpapers/nvidia-green-protest-wallpaper-3556aab6.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:56:54.8106173\u002B00:00",
+    "size": "26 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Minimal",
+      "Static",
+      "One Dark",
+      "NVIDIA Green Protest Wallpaper"
+    ],
+    "colors": [
+      "Blue",
+      "Green",
+      "Cyan",
+      "Teal"
+    ]
   }
 ]
