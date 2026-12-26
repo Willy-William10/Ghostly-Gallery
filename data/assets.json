@@ -15788,5 +15788,35 @@
       "Yellow",
       "Cyan"
     ]
+  },
+  {
+    "id": "60a15dda-3481-4631-878c-ce255186d4c3",
+    "title": "Moon over Mountains",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Space",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/moon-over-mountains-60a15dda.png",
+    "preview": "assets/wallpapers/moon-over-mountains-60a15dda.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:46:54.5633976\u002B00:00",
+    "size": "148 KB",
+    "tags": [
+      "Wallpaper",
+      "Space",
+      "Photography",
+      "Static",
+      "Nord",
+      "Moon over Mountains"
+    ],
+    "colors": [
+      "Blue",
+      "Silver"
+    ]
   }
 ]
