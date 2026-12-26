@@ -653,5 +653,37 @@
       "Pink",
       "Purple"
     ]
+  },
+  {
+    "id": "cdeb47c3-2bc7-45f9-b70e-b1c6e9da6bc0",
+    "title": "EndeavourOS Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/endeavouros-logo-cdeb47c3.png",
+    "preview": "assets/wallpapers/endeavouros-logo-cdeb47c3.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:45:19.0620124\u002B00:00",
+    "size": "82 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "One Dark",
+      "EndeavourOS Logo"
+    ],
+    "colors": [
+      "Blue",
+      "Purple",
+      "Pink",
+      "Red"
+    ]
   }
 ]
