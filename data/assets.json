@@ -2029,5 +2029,37 @@
       "Cyan",
       "Green"
     ]
+  },
+  {
+    "id": "25e6142c-e011-4c05-8b80-68ecea360476",
+    "title": "Tropical Plant",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Nature",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/tropical-plant-25e6142c.jpg",
+    "preview": "assets/wallpapers/tropical-plant-25e6142c.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:52:33.2805918\u002B00:00",
+    "size": "99 KB",
+    "tags": [
+      "Wallpaper",
+      "Nature",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Tropical Plant"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Cyan",
+      "Green"
+    ]
   }
 ]
