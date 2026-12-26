@@ -2853,5 +2853,37 @@
       "Gray",
       "Pink"
     ]
+  },
+  {
+    "id": "6f09065f-df3c-4979-9637-00bd3522b906",
+    "title": "Retro Food Icons",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Abstract",
+    "aesthetic": "Geometric",
+    "style": "Geometric",
+    "state": "static",
+    "file": "assets/wallpapers/retro-food-icons-6f09065f.png",
+    "preview": "assets/wallpapers/retro-food-icons-6f09065f.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:54:24.9271032\u002B00:00",
+    "size": "80 KB",
+    "tags": [
+      "Wallpaper",
+      "Abstract",
+      "Geometric",
+      "Static",
+      "One Dark",
+      "Retro Food Icons"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "White",
+      "Red"
+    ]
   }
 ]
