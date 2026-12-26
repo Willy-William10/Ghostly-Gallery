@@ -14871,5 +14871,37 @@
       "Orange",
       "Red"
     ]
+  },
+  {
+    "id": "efbffd66-fc87-43bf-987a-1e072c3f59ca",
+    "title": "Bird in Flight",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/bird-in-flight-efbffd66.png",
+    "preview": "assets/wallpapers/bird-in-flight-efbffd66.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:41:34.6224175\u002B00:00",
+    "size": "346 KB",
+    "tags": [
+      "Wallpaper",
+      "Animals",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Bird in Flight"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Red",
+      "White"
+    ]
   }
 ]
