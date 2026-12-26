@@ -10271,5 +10271,37 @@
       "Cyan",
       "Green"
     ]
+  },
+  {
+    "id": "a0c50ec2-355e-4383-86a2-6b6f214e9522",
+    "title": "Focal Fossa Wallpaper 02",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/focal-fossa-wallpaper-02-a0c50ec2.png",
+    "preview": "assets/wallpapers/focal-fossa-wallpaper-02-a0c50ec2.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:28:04.1742241\u002B00:00",
+    "size": "134 KB",
+    "tags": [
+      "Wallpaper",
+      "Animals",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Focal Fossa Wallpaper 02"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Pink",
+      "Purple"
+    ]
   }
 ]
