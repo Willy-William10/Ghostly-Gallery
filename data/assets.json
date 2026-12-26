@@ -16036,5 +16036,37 @@
       "Pink",
       "Purple"
     ]
+  },
+  {
+    "id": "62e423ec-bc3f-4a48-8d55-9e2800a3d477",
+    "title": "Night Duel",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/night-duel-62e423ec.png",
+    "preview": "assets/wallpapers/night-duel-62e423ec.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:48:28.6951988\u002B00:00",
+    "size": "567 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Night Duel"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Orange",
+      "Pink"
+    ]
   }
 ]
