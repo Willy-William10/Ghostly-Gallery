@@ -8575,5 +8575,37 @@
     "colors": [
       "Blue"
     ]
+  },
+  {
+    "id": "0e4001a4-688a-4197-9d1f-8efe9d5aa387",
+    "title": "Enchanted Lake",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/enchanted-lake-0e4001a4.png",
+    "preview": "assets/wallpapers/enchanted-lake-0e4001a4.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:22:14.7267358\u002B00:00",
+    "size": "718 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Enchanted Lake"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "Gray",
+      "Pink"
+    ]
   }
 ]
