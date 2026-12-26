@@ -16097,5 +16097,37 @@
     "colors": [
       "Blue"
     ]
+  },
+  {
+    "id": "5885cedb-ce21-442f-b003-65572072df2f",
+    "title": "Nord Sea Creature",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/nord-sea-creature-5885cedb.png",
+    "preview": "assets/wallpapers/nord-sea-creature-5885cedb.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:48:51.3710666\u002B00:00",
+    "size": "7.5 MB",
+    "tags": [
+      "Wallpaper",
+      "Animals",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Nord Sea Creature"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Silver",
+      "White"
+    ]
   }
 ]
