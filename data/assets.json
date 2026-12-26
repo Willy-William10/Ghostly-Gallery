@@ -13678,5 +13678,37 @@
       "Yellow",
       "Orange"
     ]
+  },
+  {
+    "id": "69378609-6605-415e-9116-891d59b13009",
+    "title": "Chrome OS Water 2",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Minimal",
+    "style": "Minimal",
+    "state": "static",
+    "file": "assets/wallpapers/chrome-os-water-2-69378609.png",
+    "preview": "assets/wallpapers/chrome-os-water-2-69378609.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:37:41.9842453\u002B00:00",
+    "size": "185 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Minimal",
+      "Static",
+      "Nord",
+      "Chrome OS Water 2"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Orange",
+      "Yellow"
+    ]
   }
 ]
