@@ -10458,5 +10458,37 @@
       "Pink",
       "Purple"
     ]
+  },
+  {
+    "id": "01ab1dee-7c14-43a7-a587-c6da2faf1a96",
+    "title": "Linux be good 4k",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/linux-be-good-4k-01ab1dee.png",
+    "preview": "assets/wallpapers/linux-be-good-4k-01ab1dee.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:28:34.8739985\u002B00:00",
+    "size": "211 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "Nord",
+      "Linux be good 4k"
+    ],
+    "colors": [
+      "Blue",
+      "White",
+      "Gray",
+      "Silver"
+    ]
   }
 ]
