@@ -15375,5 +15375,37 @@
       "Gray",
       "Silver"
     ]
+  },
+  {
+    "id": "c42b14af-2147-42d0-96f6-15ebfa2a1278",
+    "title": "Glass Skyscraper at Sunset",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/glass-skyscraper-at-sunset-c42b14af.png",
+    "preview": "assets/wallpapers/glass-skyscraper-at-sunset-c42b14af.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:44:41.8235083\u002B00:00",
+    "size": "8.7 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Glass Skyscraper at Sunset"
+    ],
+    "colors": [
+      "Red",
+      "Pink",
+      "Blue",
+      "Purple"
+    ]
   }
 ]
