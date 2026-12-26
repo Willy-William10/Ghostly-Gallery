@@ -5168,5 +5168,37 @@
       "Green",
       "Cyan"
     ]
+  },
+  {
+    "id": "814eed8a-8554-4bb9-819e-01517418ff46",
+    "title": "Nord design",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/nord-design-814eed8a.png",
+    "preview": "assets/wallpapers/nord-design-814eed8a.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:12:57.3014641\u002B00:00",
+    "size": "356 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Nord design"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "White",
+      "Silver"
+    ]
   }
 ]
