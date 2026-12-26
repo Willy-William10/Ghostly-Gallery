@@ -3362,5 +3362,37 @@
       "Gray",
       "Pink"
     ]
+  },
+  {
+    "id": "b094615d-2d9f-40e7-911c-995646f54865",
+    "title": "PlayStation Controller",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Gaming",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/playstation-controller-b094615d.jpg",
+    "preview": "assets/wallpapers/playstation-controller-b094615d.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:55:40.7540299\u002B00:00",
+    "size": "143 KB",
+    "tags": [
+      "Wallpaper",
+      "Gaming",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "PlayStation Controller"
+    ],
+    "colors": [
+      "Blue",
+      "Green",
+      "Purple",
+      "Red"
+    ]
   }
 ]
