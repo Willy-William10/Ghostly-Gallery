@@ -7476,5 +7476,37 @@
       "Blue",
       "Silver"
     ]
+  },
+  {
+    "id": "f85a66b5-012b-4be5-b8bf-4db23757bc23",
+    "title": "Super mario",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Gaming",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/super-mario-f85a66b5.png",
+    "preview": "assets/wallpapers/super-mario-f85a66b5.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:18:20.3409497\u002B00:00",
+    "size": "802 KB",
+    "tags": [
+      "Wallpaper",
+      "Gaming",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Super mario"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "Purple",
+      "Gray"
+    ]
   }
 ]
