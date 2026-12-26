@@ -8853,5 +8853,37 @@
       "Orange",
       "Pink"
     ]
+  },
+  {
+    "id": "bdcdbd0f-8fb0-484b-8d14-4dcdb506720b",
+    "title": "Layered Hills 01",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/layered-hills-01-bdcdbd0f.png",
+    "preview": "assets/wallpapers/layered-hills-01-bdcdbd0f.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:23:10.0029723\u002B00:00",
+    "size": "101 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Layered Hills 01"
+    ],
+    "colors": [
+      "White",
+      "Blue",
+      "Gray",
+      "Silver"
+    ]
   }
 ]
