@@ -10490,5 +10490,37 @@
       "Gray",
       "Silver"
     ]
+  },
+  {
+    "id": "329ad6bf-720b-40da-9b47-66e821fa2ac4",
+    "title": "Linux friends 4k",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/linux-friends-4k-329ad6bf.png",
+    "preview": "assets/wallpapers/linux-friends-4k-329ad6bf.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:28:38.9770132\u002B00:00",
+    "size": "108 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "Nord",
+      "Linux friends 4k"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Purple",
+      "Cyan"
+    ]
   }
 ]
