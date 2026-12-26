@@ -11109,5 +11109,37 @@
     "colors": [
       "Blue"
     ]
+  },
+  {
+    "id": "a0046442-5baf-489a-9dcb-094468a3c2b2",
+    "title": "Voidlinux 01",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/voidlinux-01-a0046442.png",
+    "preview": "assets/wallpapers/voidlinux-01-a0046442.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:30:19.1264845\u002B00:00",
+    "size": "57 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Voidlinux 01"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Silver",
+      "White"
+    ]
   }
 ]
