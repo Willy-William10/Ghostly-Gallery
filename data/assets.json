@@ -16699,5 +16699,36 @@
       "Blue",
       "Gray"
     ]
+  },
+  {
+    "id": "feed8531-838b-4c53-9a45-429768dc1aa2",
+    "title": "Snowy Hillside",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/snowy-hillside-feed8531.png",
+    "preview": "assets/wallpapers/snowy-hillside-feed8531.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:53:13.4541426\u002B00:00",
+    "size": "670 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Snowy Hillside"
+    ],
+    "colors": [
+      "White",
+      "Blue",
+      "Silver"
+    ]
   }
 ]
