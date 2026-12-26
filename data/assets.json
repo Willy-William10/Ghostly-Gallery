@@ -3458,5 +3458,37 @@
       "Cyan",
       "Green"
     ]
+  },
+  {
+    "id": "1334e31f-caac-4c19-9c6b-e7db916c9f50",
+    "title": "Systemd Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/systemd-logo-1334e31f.png",
+    "preview": "assets/wallpapers/systemd-logo-1334e31f.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:55:54.3616449\u002B00:00",
+    "size": "40 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "One Dark",
+      "Systemd Logo"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Silver",
+      "Green"
+    ]
   }
 ]
