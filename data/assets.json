@@ -1965,5 +1965,37 @@
       "Cyan",
       "Black"
     ]
+  },
+  {
+    "id": "53c28f87-bd60-4b8f-98a6-664e11b9b5e6",
+    "title": "Quiet Lake at Sunset",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/quiet-lake-at-sunset-53c28f87.jpg",
+    "preview": "assets/wallpapers/quiet-lake-at-sunset-53c28f87.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:52:20.5633821\u002B00:00",
+    "size": "265 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Quiet Lake at Sunset"
+    ],
+    "colors": [
+      "Silver",
+      "Gray",
+      "Blue",
+      "Red"
+    ]
   }
 ]
