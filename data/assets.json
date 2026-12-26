@@ -932,5 +932,37 @@
       "Blue",
       "Cyan"
     ]
+  },
+  {
+    "id": "4d288ab8-bf10-4420-8447-50ae9f131dd3",
+    "title": "OpenBSD Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/openbsd-logo-4d288ab8.png",
+    "preview": "assets/wallpapers/openbsd-logo-4d288ab8.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:45:55.6186509\u002B00:00",
+    "size": "136 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "One Dark",
+      "OpenBSD Logo"
+    ],
+    "colors": [
+      "Blue",
+      "Orange",
+      "Pink",
+      "Red"
+    ]
   }
 ]
