@@ -16574,5 +16574,37 @@
       "Gray",
       "Teal"
     ]
+  },
+  {
+    "id": "7d376096-bb30-416d-af2a-6409a377324c",
+    "title": "Rocky Shoreline",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/rocky-shoreline-7d376096.png",
+    "preview": "assets/wallpapers/rocky-shoreline-7d376096.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:52:17.8131683\u002B00:00",
+    "size": "17.8 MB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Rocky Shoreline"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "Gray",
+      "Orange"
+    ]
   }
 ]
