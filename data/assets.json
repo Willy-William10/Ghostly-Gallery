@@ -6540,5 +6540,36 @@
       "Gray",
       "Red"
     ]
+  },
+  {
+    "id": "440d8b0f-877e-4fea-bc7a-8d78671c4c3e",
+    "title": "Anime Witch",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-witch-440d8b0f.png",
+    "preview": "assets/wallpapers/anime-witch-440d8b0f.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:16:07.2015275\u002B00:00",
+    "size": "241 KB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Nord",
+      "Anime Witch"
+    ],
+    "colors": [
+      "Blue",
+      "White",
+      "Pink",
+      "Purple"
+    ]
   }
 ]
