@@ -16888,5 +16888,37 @@
       "Gray",
       "Purple"
     ]
+  },
+  {
+    "id": "5349465a-1cce-43bf-886c-e9de12ff9bce",
+    "title": "Torii Gate at Sunset",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/torii-gate-at-sunset-5349465a.png",
+    "preview": "assets/wallpapers/torii-gate-at-sunset-5349465a.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:54:50.2339006\u002B00:00",
+    "size": "16.3 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Torii Gate at Sunset"
+    ],
+    "colors": [
+      "Orange",
+      "Red",
+      "Gray",
+      "Blue"
+    ]
   }
 ]
