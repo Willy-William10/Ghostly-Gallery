@@ -15154,5 +15154,37 @@
     "colors": [
       "Blue"
     ]
+  },
+  {
+    "id": "785456d2-0f35-400a-9337-0743275130ab",
+    "title": "Desert Ruins",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/desert-ruins-785456d2.png",
+    "preview": "assets/wallpapers/desert-ruins-785456d2.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:43:33.0127785\u002B00:00",
+    "size": "4.6 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Desert Ruins"
+    ],
+    "colors": [
+      "Silver",
+      "Orange",
+      "White",
+      "Red"
+    ]
   }
 ]
