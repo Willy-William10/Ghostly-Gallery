@@ -15439,5 +15439,37 @@
       "White",
       "Silver"
     ]
+  },
+  {
+    "id": "7285ff5a-3315-4374-8550-8d95ed8cd1f6",
+    "title": "Japanese Temple Entrance",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/japanese-temple-entrance-7285ff5a.png",
+    "preview": "assets/wallpapers/japanese-temple-entrance-7285ff5a.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:44:54.8282216\u002B00:00",
+    "size": "2 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Japanese Temple Entrance"
+    ],
+    "colors": [
+      "Gray",
+      "Blue",
+      "Red",
+      "Orange"
+    ]
   }
 ]
