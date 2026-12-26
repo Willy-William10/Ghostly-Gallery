@@ -13330,5 +13330,36 @@
       "Blue",
       "Purple"
     ]
+  },
+  {
+    "id": "bc356e64-5962-420e-bb00-37866e249d92",
+    "title": "Chrome OS Blues 1",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Minimal",
+    "style": "Minimal",
+    "state": "static",
+    "file": "assets/wallpapers/chrome-os-blues-1-bc356e64.png",
+    "preview": "assets/wallpapers/chrome-os-blues-1-bc356e64.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:36:49.9498177\u002B00:00",
+    "size": "119 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Minimal",
+      "Static",
+      "Nord",
+      "Chrome OS Blues 1"
+    ],
+    "colors": [
+      "Blue",
+      "White",
+      "Cyan"
+    ]
   }
 ]
