@@ -16286,5 +16286,37 @@
       "Cyan",
       "Silver"
     ]
+  },
+  {
+    "id": "3cfcfc9e-46ac-466a-8753-52c5385bd503",
+    "title": "Quiet Mountain Lake",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/quiet-mountain-lake-3cfcfc9e.png",
+    "preview": "assets/wallpapers/quiet-mountain-lake-3cfcfc9e.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:50:05.1849850\u002B00:00",
+    "size": "3.2 MB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Quiet Mountain Lake"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "White",
+      "Silver"
+    ]
   }
 ]
