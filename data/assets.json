@@ -7102,5 +7102,36 @@
       "Red",
       "Pink"
     ]
+  },
+  {
+    "id": "5596ebf1-de19-478d-867c-c22fc71fcb1e",
+    "title": "Lo-Fi Girl at Her Desk 01",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/lo-fi-girl-at-her-desk-01-5596ebf1.png",
+    "preview": "assets/wallpapers/lo-fi-girl-at-her-desk-01-5596ebf1.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:17:24.6236169\u002B00:00",
+    "size": "467 KB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Nord",
+      "Lo-Fi Girl at Her Desk 01"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Yellow",
+      "Orange"
+    ]
   }
 ]
