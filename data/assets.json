@@ -5136,5 +5136,37 @@
       "Blue",
       "Teal"
     ]
+  },
+  {
+    "id": "57f02d77-28d8-4f78-9efe-8de6266a5eee",
+    "title": "Nord balloons",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/nord-balloons-57f02d77.png",
+    "preview": "assets/wallpapers/nord-balloons-57f02d77.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:12:53.1271270\u002B00:00",
+    "size": "311 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Nord balloons"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Green",
+      "Cyan"
+    ]
   }
 ]
