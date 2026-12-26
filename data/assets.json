@@ -4823,5 +4823,37 @@
       "Orange",
       "Yellow"
     ]
+  },
+  {
+    "id": "30132dcb-3f3d-4f10-945b-ad224dc1c632",
+    "title": "Abstract Color Pattern 08",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Abstract",
+    "aesthetic": "Geometric",
+    "style": "Geometric",
+    "state": "static",
+    "file": "assets/wallpapers/abstract-color-pattern-08-30132dcb.png",
+    "preview": "assets/wallpapers/abstract-color-pattern-08-30132dcb.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:11:57.6487910\u002B00:00",
+    "size": "377 KB",
+    "tags": [
+      "Wallpaper",
+      "Abstract",
+      "Geometric",
+      "Static",
+      "Nord",
+      "Abstract Color Pattern 08"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Cyan",
+      "Orange"
+    ]
   }
 ]
