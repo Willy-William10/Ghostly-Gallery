@@ -10554,5 +10554,37 @@
       "Purple",
       "Pink"
     ]
+  },
+  {
+    "id": "85e54951-de2d-4630-a921-4793ccb69b86",
+    "title": "Linux tux",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/linux-tux-85e54951.png",
+    "preview": "assets/wallpapers/linux-tux-85e54951.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:28:47.3761359\u002B00:00",
+    "size": "176 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "Nord",
+      "Linux tux"
+    ],
+    "colors": [
+      "Blue",
+      "Yellow",
+      "Gray",
+      "White"
+    ]
   }
 ]
