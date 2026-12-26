@@ -11954,5 +11954,34 @@
       "Red",
       "Purple"
     ]
+  },
+  {
+    "id": "0a958c93-1a31-43e0-9183-6d54f416c58f",
+    "title": "Star Wars Space Scene",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Space",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/star-wars-space-scene-0a958c93.png",
+    "preview": "assets/wallpapers/star-wars-space-scene-0a958c93.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:32:47.4353686\u002B00:00",
+    "size": "114 KB",
+    "tags": [
+      "Wallpaper",
+      "Space",
+      "Photography",
+      "Static",
+      "Nord",
+      "Star Wars Space Scene"
+    ],
+    "colors": [
+      "Blue"
+    ]
   }
 ]
