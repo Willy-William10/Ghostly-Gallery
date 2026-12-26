@@ -3867,5 +3867,35 @@
     "colors": [
       "Blue"
     ]
+  },
+  {
+    "id": "89984e53-14c3-4047-8cdc-815edb7b5095",
+    "title": "NVIDIA Gray Protest Wallpaper",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Minimal",
+    "style": "Minimal",
+    "state": "static",
+    "file": "assets/wallpapers/nvidia-gray-protest-wallpaper-89984e53.png",
+    "preview": "assets/wallpapers/nvidia-gray-protest-wallpaper-89984e53.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:56:51.0169088\u002B00:00",
+    "size": "26 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Minimal",
+      "Static",
+      "One Dark",
+      "NVIDIA Gray Protest Wallpaper"
+    ],
+    "colors": [
+      "Blue",
+      "Gray"
+    ]
   }
 ]
