@@ -13965,5 +13965,37 @@
       "Silver",
       "Pink"
     ]
+  },
+  {
+    "id": "b157a5fc-8d9e-4e16-b051-504f7d7babde",
+    "title": "Formula One Hamilton 1",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Sports",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/formula-one-hamilton-1-b157a5fc.jpg",
+    "preview": "assets/wallpapers/formula-one-hamilton-1-b157a5fc.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:38:30.9258135\u002B00:00",
+    "size": "602 KB",
+    "tags": [
+      "Wallpaper",
+      "Sports",
+      "Photography",
+      "Static",
+      "Nord",
+      "Formula One Hamilton 1"
+    ],
+    "colors": [
+      "Gray",
+      "Blue",
+      "Silver",
+      "Red"
+    ]
   }
 ]
