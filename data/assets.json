@@ -1462,5 +1462,36 @@
       "Pink",
       "Cyan"
     ]
+  },
+  {
+    "id": "ea76fcaf-31c0-429d-b2fa-60b4988ed09c",
+    "title": "Minimal Gauge Icon",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Minimal",
+    "aesthetic": "Minimal",
+    "style": "Minimal",
+    "state": "static",
+    "file": "assets/wallpapers/minimal-gauge-icon-ea76fcaf.png",
+    "preview": "assets/wallpapers/minimal-gauge-icon-ea76fcaf.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:50:31.5166188\u002B00:00",
+    "size": "35 KB",
+    "tags": [
+      "Wallpaper",
+      "Minimal",
+      "Static",
+      "One Dark",
+      "Minimal Gauge Icon"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Pink",
+      "Gray"
+    ]
   }
 ]
