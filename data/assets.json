@@ -2283,5 +2283,37 @@
       "Blue",
       "Gray"
     ]
+  },
+  {
+    "id": "2f5196f9-57fa-457a-8e70-4b7d4a3799ef",
+    "title": "Lazygit Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/lazygit-logo-2f5196f9.png",
+    "preview": "assets/wallpapers/lazygit-logo-2f5196f9.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:53:08.3807610\u002B00:00",
+    "size": "50 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "One Dark",
+      "Lazygit Logo"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "Purple",
+      "Green"
+    ]
   }
 ]
