@@ -10303,5 +10303,35 @@
       "Pink",
       "Purple"
     ]
+  },
+  {
+    "id": "a04817db-311a-451c-af6a-7bd7ca7d4dbb",
+    "title": "Gnu linux",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/gnu-linux-a04817db.png",
+    "preview": "assets/wallpapers/gnu-linux-a04817db.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:28:08.6154102\u002B00:00",
+    "size": "104 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "Nord",
+      "Gnu linux"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan"
+    ]
   }
 ]
