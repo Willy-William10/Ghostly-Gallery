@@ -15908,5 +15908,37 @@
     "colors": [
       "Blue"
     ]
+  },
+  {
+    "id": "245769e4-cbbb-498d-890f-b37760c1d76a",
+    "title": "Mount Fuji and Pagoda",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/mount-fuji-and-pagoda-245769e4.png",
+    "preview": "assets/wallpapers/mount-fuji-and-pagoda-245769e4.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:48:01.0972435\u002B00:00",
+    "size": "16.2 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Mount Fuji and Pagoda"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Cyan",
+      "Silver"
+    ]
   }
 ]
