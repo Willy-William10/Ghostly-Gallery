@@ -4503,5 +4503,37 @@
       "Pink",
       "Gray"
     ]
+  },
+  {
+    "id": "1b31c0b0-642c-4e12-8d95-d7e5e2f04c20",
+    "title": "Sway Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/sway-logo-1b31c0b0.png",
+    "preview": "assets/wallpapers/sway-logo-1b31c0b0.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:58:09.9577465\u002B00:00",
+    "size": "68 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "One Dark",
+      "Sway Logo"
+    ],
+    "colors": [
+      "Blue",
+      "Green",
+      "Orange",
+      "Red"
+    ]
   }
 ]
