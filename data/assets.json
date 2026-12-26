@@ -17429,5 +17429,36 @@
       "Gray",
       "Purple"
     ]
+  },
+  {
+    "id": "7fceafeb-653c-40bf-8f37-9abab6162df2",
+    "title": "Street blues",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/street-blues-7fceafeb.png",
+    "preview": "assets/wallpapers/street-blues-7fceafeb.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:57:17.9051559\u002B00:00",
+    "size": "482 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Street blues"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "Gray"
+    ]
   }
 ]
