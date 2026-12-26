@@ -4248,5 +4248,37 @@
       "Pink",
       "Purple"
     ]
+  },
+  {
+    "id": "2279b1a0-c433-4404-babc-afca4e944d54",
+    "title": "Cinnamon Desktop Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/cinnamon-desktop-logo-2279b1a0.png",
+    "preview": "assets/wallpapers/cinnamon-desktop-logo-2279b1a0.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:57:41.0025942\u002B00:00",
+    "size": "92 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "One Dark",
+      "Cinnamon Desktop Logo"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Pink",
+      "Purple"
+    ]
   }
 ]
