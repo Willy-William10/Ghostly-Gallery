@@ -5262,5 +5262,34 @@
       "Pink",
       "Orange"
     ]
+  },
+  {
+    "id": "ec02c580-d60e-4cbe-ab7c-b63a9a61ecce",
+    "title": "Nordic Rose Pattern",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Abstract",
+    "aesthetic": "Geometric",
+    "style": "Geometric",
+    "state": "static",
+    "file": "assets/wallpapers/nordic-rose-pattern-ec02c580.png",
+    "preview": "assets/wallpapers/nordic-rose-pattern-ec02c580.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:13:09.5186438\u002B00:00",
+    "size": "23 KB",
+    "tags": [
+      "Wallpaper",
+      "Abstract",
+      "Geometric",
+      "Static",
+      "Nord",
+      "Nordic Rose Pattern"
+    ],
+    "colors": [
+      "Blue"
+    ]
   }
 ]
