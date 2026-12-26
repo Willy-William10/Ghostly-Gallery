@@ -5509,5 +5509,37 @@
       "Pink",
       "Purple"
     ]
+  },
+  {
+    "id": "4ffe1cf9-a2af-4b6d-8d2e-525b0f0d88f7",
+    "title": "Groovy Gorilla Wallpaper 01",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/groovy-gorilla-wallpaper-01-4ffe1cf9.png",
+    "preview": "assets/wallpapers/groovy-gorilla-wallpaper-01-4ffe1cf9.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:13:45.9639585\u002B00:00",
+    "size": "417 KB",
+    "tags": [
+      "Wallpaper",
+      "Animals",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Groovy Gorilla Wallpaper 01"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "Cyan",
+      "Green"
+    ]
   }
 ]
