@@ -8387,5 +8387,36 @@
       "Blue",
       "Orange"
     ]
+  },
+  {
+    "id": "a851a205-c1c8-4080-a318-887d071f6b12",
+    "title": "Coffee Shop Interior",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/coffee-shop-interior-a851a205.png",
+    "preview": "assets/wallpapers/coffee-shop-interior-a851a205.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:21:04.6131589\u002B00:00",
+    "size": "1.7 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Photography",
+      "Static",
+      "Nord",
+      "Coffee Shop Interior"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "Teal"
+    ]
   }
 ]
