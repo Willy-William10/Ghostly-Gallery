@@ -11860,5 +11860,35 @@
       "Red",
       "Purple"
     ]
+  },
+  {
+    "id": "ef290920-f6e8-46f4-a5e5-17110693a1dc",
+    "title": "Groot Portrait",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/groot-portrait-ef290920.png",
+    "preview": "assets/wallpapers/groot-portrait-ef290920.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:32:24.9862160\u002B00:00",
+    "size": "278 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Groot Portrait"
+    ],
+    "colors": [
+      "Blue",
+      "Purple"
+    ]
   }
 ]
