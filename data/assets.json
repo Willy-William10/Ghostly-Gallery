@@ -2569,5 +2569,37 @@
       "Gray",
       "Purple"
     ]
+  },
+  {
+    "id": "1c4ffca3-be6a-43ee-994c-785e11bff706",
+    "title": "Geometric Shards",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Abstract",
+    "aesthetic": "Geometric",
+    "style": "Geometric",
+    "state": "static",
+    "file": "assets/wallpapers/geometric-shards-1c4ffca3.png",
+    "preview": "assets/wallpapers/geometric-shards-1c4ffca3.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:53:51.7289298\u002B00:00",
+    "size": "174 KB",
+    "tags": [
+      "Wallpaper",
+      "Abstract",
+      "Geometric",
+      "Static",
+      "One Dark",
+      "Geometric Shards"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Pink",
+      "Purple"
+    ]
   }
 ]
