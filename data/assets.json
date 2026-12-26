@@ -7724,5 +7724,37 @@
       "Red",
       "Purple"
     ]
+  },
+  {
+    "id": "b66333b4-b420-4159-ab6a-83ffe7799ea3",
+    "title": "Lakeside Deer 02 2",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/lakeside-deer-02-2-b66333b4.png",
+    "preview": "assets/wallpapers/lakeside-deer-02-2-b66333b4.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:18:58.2085309\u002B00:00",
+    "size": "371 KB",
+    "tags": [
+      "Wallpaper",
+      "Animals",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Lakeside Deer 02 2"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Pink",
+      "Orange"
+    ]
   }
 ]
