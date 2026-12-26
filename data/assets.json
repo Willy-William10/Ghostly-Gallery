@@ -12453,5 +12453,37 @@
       "Orange",
       "Blue"
     ]
+  },
+  {
+    "id": "f3ecbc74-a799-47a2-839c-91d5106f8a69",
+    "title": "Firewatch Sunset 08",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/firewatch-sunset-08-f3ecbc74.png",
+    "preview": "assets/wallpapers/firewatch-sunset-08-f3ecbc74.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:34:05.2910841\u002B00:00",
+    "size": "35 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Firewatch Sunset 08"
+    ],
+    "colors": [
+      "Red",
+      "Blue",
+      "Orange",
+      "Pink"
+    ]
   }
 ]
