@@ -15095,5 +15095,35 @@
       "Gray",
       "Red"
     ]
+  },
+  {
+    "id": "83001af8-ccfc-4a34-ac8c-a219be24a12d",
+    "title": "CRON Nord",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/cron-nord-83001af8.png",
+    "preview": "assets/wallpapers/cron-nord-83001af8.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:43:06.6804300\u002B00:00",
+    "size": "204 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Nord",
+      "CRON Nord"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan"
+    ]
   }
 ]
