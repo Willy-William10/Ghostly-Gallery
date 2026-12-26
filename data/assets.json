@@ -3618,5 +3618,37 @@
       "Gray",
       "Cyan"
     ]
+  },
+  {
+    "id": "eabc9524-f7da-48d1-82da-7a83cf4ce88d",
+    "title": "Classic Berlinetta",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/classic-berlinetta-eabc9524.png",
+    "preview": "assets/wallpapers/classic-berlinetta-eabc9524.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:56:16.2560506\u002B00:00",
+    "size": "175 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Classic Berlinetta"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Cyan",
+      "Orange"
+    ]
   }
 ]
