@@ -14621,5 +14621,37 @@
       "Red",
       "Orange"
     ]
+  },
+  {
+    "id": "040e984a-f0b6-430a-b55e-06ccac2611b9",
+    "title": "Vintage Van by the Road 01",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/vintage-van-by-the-road-01-040e984a.png",
+    "preview": "assets/wallpapers/vintage-van-by-the-road-01-040e984a.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:40:32.2741494\u002B00:00",
+    "size": "763 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Vintage Van by the Road 01"
+    ],
+    "colors": [
+      "Yellow",
+      "Blue",
+      "Orange",
+      "White"
+    ]
   }
 ]
