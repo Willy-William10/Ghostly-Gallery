@@ -1340,5 +1340,34 @@
       "Yellow",
       "Red"
     ]
+  },
+  {
+    "id": "b84882a3-dbd3-4cbb-b354-8bf5db75bb5c",
+    "title": "Drifting Car Illustration",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/drifting-car-illustration-b84882a3.png",
+    "preview": "assets/wallpapers/drifting-car-illustration-b84882a3.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:50:17.1726143\u002B00:00",
+    "size": "100 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Drifting Car Illustration"
+    ],
+    "colors": [
+      "Blue"
+    ]
   }
 ]
