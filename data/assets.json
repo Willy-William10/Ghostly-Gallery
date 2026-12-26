@@ -7382,5 +7382,37 @@
       "Gray",
       "Cyan"
     ]
+  },
+  {
+    "id": "55053938-adc8-476d-91ea-f5517a33f6d6",
+    "title": "Plastic Beach Scene 02",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/plastic-beach-scene-02-55053938.png",
+    "preview": "assets/wallpapers/plastic-beach-scene-02-55053938.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:18:06.2621453\u002B00:00",
+    "size": "1 MB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Plastic Beach Scene 02"
+    ],
+    "colors": [
+      "Red",
+      "Blue",
+      "Pink",
+      "Orange"
+    ]
   }
 ]
