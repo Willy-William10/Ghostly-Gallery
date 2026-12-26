@@ -3586,5 +3586,37 @@
       "Cyan",
       "Gray"
     ]
+  },
+  {
+    "id": "2ebbf51a-6cc3-4e15-9f33-81c36be4cda6",
+    "title": "Airplane in Flight",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/airplane-in-flight-2ebbf51a.jpg",
+    "preview": "assets/wallpapers/airplane-in-flight-2ebbf51a.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:56:12.4767252\u002B00:00",
+    "size": "937 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Airplane in Flight"
+    ],
+    "colors": [
+      "Blue",
+      "Silver",
+      "Gray",
+      "Cyan"
+    ]
   }
 ]
