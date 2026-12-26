@@ -5105,5 +5105,36 @@
       "Pink",
       "Purple"
     ]
+  },
+  {
+    "id": "d73d40c2-0de5-48b7-9827-4cb87e695051",
+    "title": "Minimal Nord",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Minimal",
+    "aesthetic": "Minimal",
+    "style": "Minimal",
+    "state": "static",
+    "file": "assets/wallpapers/minimal-nord-d73d40c2.png",
+    "preview": "assets/wallpapers/minimal-nord-d73d40c2.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:12:48.0584175\u002B00:00",
+    "size": "33 KB",
+    "tags": [
+      "Wallpaper",
+      "Minimal",
+      "Static",
+      "Nord",
+      "Minimal Nord"
+    ],
+    "colors": [
+      "Black",
+      "Cyan",
+      "Blue",
+      "Teal"
+    ]
   }
 ]
