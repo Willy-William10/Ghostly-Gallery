@@ -5383,5 +5383,37 @@
     "colors": [
       "Blue"
     ]
+  },
+  {
+    "id": "4cd53529-ec28-4ce4-a67e-2b7be3c2b9cb",
+    "title": "Vaporwave Landscape",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/vaporwave-landscape-4cd53529.png",
+    "preview": "assets/wallpapers/vaporwave-landscape-4cd53529.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:13:26.2556609\u002B00:00",
+    "size": "220 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Vaporwave Landscape"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Red",
+      "Pink"
+    ]
   }
 ]
