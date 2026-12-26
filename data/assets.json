@@ -8546,5 +8546,34 @@
       "Blue",
       "Gray"
     ]
+  },
+  {
+    "id": "67b1d842-c294-48e1-b0d8-91be57de39fc",
+    "title": "Desert Rock Formation 02",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/desert-rock-formation-02-67b1d842.png",
+    "preview": "assets/wallpapers/desert-rock-formation-02-67b1d842.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:22:08.6766577\u002B00:00",
+    "size": "208 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Desert Rock Formation 02"
+    ],
+    "colors": [
+      "Blue"
+    ]
   }
 ]
