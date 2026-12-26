@@ -2221,5 +2221,37 @@
       "Purple",
       "Pink"
     ]
+  },
+  {
+    "id": "65540609-dbb4-4da5-8fea-1a1b2a30a102",
+    "title": "Google Chrome Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/google-chrome-logo-65540609.png",
+    "preview": "assets/wallpapers/google-chrome-logo-65540609.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:53:00.4286152\u002B00:00",
+    "size": "64 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "One Dark",
+      "Google Chrome Logo"
+    ],
+    "colors": [
+      "Blue",
+      "Orange",
+      "Green",
+      "Red"
+    ]
   }
 ]
