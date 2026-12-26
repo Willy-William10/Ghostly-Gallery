@@ -15125,5 +15125,34 @@
       "Blue",
       "Cyan"
     ]
+  },
+  {
+    "id": "dbec4e70-72e2-4d66-9665-d89d7f374458",
+    "title": "Desert Dunes",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/desert-dunes-dbec4e70.png",
+    "preview": "assets/wallpapers/desert-dunes-dbec4e70.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:43:21.2349150\u002B00:00",
+    "size": "5.2 MB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Desert Dunes"
+    ],
+    "colors": [
+      "Blue"
+    ]
   }
 ]
