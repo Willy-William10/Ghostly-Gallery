@@ -9361,5 +9361,36 @@
       "Blue",
       "Cyan"
     ]
+  },
+  {
+    "id": "48c197ae-d0ca-4492-b49a-c1109b3b418a",
+    "title": "Anime Action Scene",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-action-scene-48c197ae.png",
+    "preview": "assets/wallpapers/anime-action-scene-48c197ae.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:25:11.3300789\u002B00:00",
+    "size": "1.5 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Nord",
+      "Anime Action Scene"
+    ],
+    "colors": [
+      "Blue",
+      "White",
+      "Gray",
+      "Silver"
+    ]
   }
 ]
