@@ -781,5 +781,35 @@
       "Gray",
       "Silver"
     ]
+  },
+  {
+    "id": "3a7f1ae5-56f7-4419-b3b2-4d79367a4698",
+    "title": "GNU Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/gnu-logo-3a7f1ae5.png",
+    "preview": "assets/wallpapers/gnu-logo-3a7f1ae5.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:45:36.2954522\u002B00:00",
+    "size": "86 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "One Dark",
+      "GNU Logo"
+    ],
+    "colors": [
+      "Blue",
+      "Gray"
+    ]
   }
 ]
