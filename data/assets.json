@@ -9138,5 +9138,37 @@
       "Green",
       "Yellow"
     ]
+  },
+  {
+    "id": "9ce445fb-76a2-494d-8b1b-eb61cc90a249",
+    "title": "Rocky Valley 01",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/rocky-valley-01-9ce445fb.png",
+    "preview": "assets/wallpapers/rocky-valley-01-9ce445fb.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:24:23.3888505\u002B00:00",
+    "size": "3.3 MB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Rocky Valley 01"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "Gray",
+      "White"
+    ]
   }
 ]
