@@ -12988,5 +12988,35 @@
       "Pink",
       "Red"
     ]
+  },
+  {
+    "id": "6d633275-2fa2-4cec-895c-2089ed5eecc9",
+    "title": "Earth in space",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Space",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/earth-in-space-6d633275.png",
+    "preview": "assets/wallpapers/earth-in-space-6d633275.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:35:52.6414494\u002B00:00",
+    "size": "994 KB",
+    "tags": [
+      "Wallpaper",
+      "Space",
+      "Photography",
+      "Static",
+      "Nord",
+      "Earth in space"
+    ],
+    "colors": [
+      "Blue",
+      "Gray"
+    ]
   }
 ]
