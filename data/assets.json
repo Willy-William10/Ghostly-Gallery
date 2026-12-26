@@ -13742,5 +13742,37 @@
       "Cyan",
       "Blue"
     ]
+  },
+  {
+    "id": "296819f8-df2d-4273-9c19-f86b4a154b47",
+    "title": "Chrome OS Wind 2",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Minimal",
+    "style": "Minimal",
+    "state": "static",
+    "file": "assets/wallpapers/chrome-os-wind-2-296819f8.png",
+    "preview": "assets/wallpapers/chrome-os-wind-2-296819f8.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:37:49.8254140\u002B00:00",
+    "size": "159 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Minimal",
+      "Static",
+      "Nord",
+      "Chrome OS Wind 2"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Pink",
+      "Purple"
+    ]
   }
 ]
