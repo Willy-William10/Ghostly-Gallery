@@ -15503,5 +15503,37 @@
       "Red",
       "Pink"
     ]
+  },
+  {
+    "id": "c39cc5df-29bf-49b2-bfb0-7fe3dc3f3bd2",
+    "title": "Koi Fish in a Pond",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/koi-fish-in-a-pond-c39cc5df.png",
+    "preview": "assets/wallpapers/koi-fish-in-a-pond-c39cc5df.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:45:21.4836821\u002B00:00",
+    "size": "719 KB",
+    "tags": [
+      "Wallpaper",
+      "Animals",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Koi Fish in a Pond"
+    ],
+    "colors": [
+      "Blue",
+      "Purple",
+      "Gray",
+      "Pink"
+    ]
   }
 ]
