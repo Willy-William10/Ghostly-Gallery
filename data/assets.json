@@ -1055,5 +1055,37 @@
       "Cyan",
       "Silver"
     ]
+  },
+  {
+    "id": "7e67e03d-6321-4325-ae00-342930654c4e",
+    "title": "Pop!_OS Logo 02",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/pop-os-logo-02-7e67e03d.png",
+    "preview": "assets/wallpapers/pop-os-logo-02-7e67e03d.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:46:11.1784538\u002B00:00",
+    "size": "46 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "One Dark",
+      "Pop!_OS Logo 02"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "Gray",
+      "Yellow"
+    ]
   }
 ]
