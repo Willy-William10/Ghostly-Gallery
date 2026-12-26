@@ -2726,5 +2726,37 @@
       "Blue",
       "Black"
     ]
+  },
+  {
+    "id": "b87a4c18-fe6e-4d3d-9a7e-474bd5deb24c",
+    "title": "Linux Tux",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/linux-tux-b87a4c18.png",
+    "preview": "assets/wallpapers/linux-tux-b87a4c18.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:54:11.7401394\u002B00:00",
+    "size": "54 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "One Dark",
+      "Linux Tux"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Orange",
+      "Yellow"
+    ]
   }
 ]
