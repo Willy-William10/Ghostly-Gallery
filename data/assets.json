@@ -2189,5 +2189,37 @@
       "Pink",
       "Orange"
     ]
+  },
+  {
+    "id": "1a8c1e07-4bf7-44b7-9eb6-3269a13dcdea",
+    "title": "Git Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/git-logo-1a8c1e07.png",
+    "preview": "assets/wallpapers/git-logo-1a8c1e07.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:52:54.4255745\u002B00:00",
+    "size": "59 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "One Dark",
+      "Git Logo"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Purple",
+      "Pink"
+    ]
   }
 ]
