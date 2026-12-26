@@ -9454,5 +9454,36 @@
       "Cyan",
       "Teal"
     ]
+  },
+  {
+    "id": "da9017d8-ffe8-4497-ad0b-d5f2eda86d74",
+    "title": "Chrome OS Blues 1",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Minimal",
+    "style": "Minimal",
+    "state": "static",
+    "file": "assets/wallpapers/chrome-os-blues-1-da9017d8.png",
+    "preview": "assets/wallpapers/chrome-os-blues-1-da9017d8.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:25:31.6894187\u002B00:00",
+    "size": "119 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Minimal",
+      "Static",
+      "Nord",
+      "Chrome OS Blues 1"
+    ],
+    "colors": [
+      "Blue",
+      "White",
+      "Cyan"
+    ]
   }
 ]
