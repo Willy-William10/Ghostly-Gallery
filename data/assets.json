@@ -12799,5 +12799,34 @@
     "colors": [
       "Blue"
     ]
+  },
+  {
+    "id": "234fd923-a5fb-4c66-b13b-fcb3ecf96df3",
+    "title": "Windows panic",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/windows-panic-234fd923.png",
+    "preview": "assets/wallpapers/windows-panic-234fd923.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:35:14.3993133\u002B00:00",
+    "size": "32 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "Nord",
+      "Windows panic"
+    ],
+    "colors": [
+      "Blue"
+    ]
   }
 ]
