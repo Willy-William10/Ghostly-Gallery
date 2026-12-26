@@ -13710,5 +13710,37 @@
       "Orange",
       "Yellow"
     ]
+  },
+  {
+    "id": "927de48e-ddfa-499d-bf15-3f6e91b36fec",
+    "title": "Chrome OS Wind 1",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Minimal",
+    "style": "Minimal",
+    "state": "static",
+    "file": "assets/wallpapers/chrome-os-wind-1-927de48e.png",
+    "preview": "assets/wallpapers/chrome-os-wind-1-927de48e.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:37:46.0246891\u002B00:00",
+    "size": "137 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Minimal",
+      "Static",
+      "Nord",
+      "Chrome OS Wind 1"
+    ],
+    "colors": [
+      "White",
+      "Pink",
+      "Cyan",
+      "Blue"
+    ]
   }
 ]
