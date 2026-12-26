@@ -8949,5 +8949,34 @@
       "Cyan",
       "Gray"
     ]
+  },
+  {
+    "id": "2af82453-0727-4f62-b971-15569b5a6910",
+    "title": "Mountain Solitude 02",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/mountain-solitude-02-2af82453.png",
+    "preview": "assets/wallpapers/mountain-solitude-02-2af82453.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:23:29.2865749\u002B00:00",
+    "size": "218 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Mountain Solitude 02"
+    ],
+    "colors": [
+      "Blue"
+    ]
   }
 ]
