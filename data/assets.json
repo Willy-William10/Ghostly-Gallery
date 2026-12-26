@@ -9266,5 +9266,37 @@
       "Pink",
       "Purple"
     ]
+  },
+  {
+    "id": "e2ff9930-c3ea-4fd0-ae34-0c8f63161bc9",
+    "title": "Neon City Bus",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/neon-city-bus-e2ff9930.png",
+    "preview": "assets/wallpapers/neon-city-bus-e2ff9930.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:24:51.6903036\u002B00:00",
+    "size": "1.5 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Neon City Bus"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Pink",
+      "Purple"
+    ]
   }
 ]
