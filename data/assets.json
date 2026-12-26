@@ -12741,5 +12741,34 @@
       "Cyan",
       "Teal"
     ]
+  },
+  {
+    "id": "ec060f83-e4e2-49f1-9f27-ff6fe55d5401",
+    "title": "Watercolor Hills 02",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/watercolor-hills-02-ec060f83.png",
+    "preview": "assets/wallpapers/watercolor-hills-02-ec060f83.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:34:56.4236587\u002B00:00",
+    "size": "49 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Watercolor Hills 02"
+    ],
+    "colors": [
+      "Blue"
+    ]
   }
 ]
