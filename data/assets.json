@@ -11521,5 +11521,37 @@
       "Orange",
       "White"
     ]
+  },
+  {
+    "id": "25ce22a7-d6eb-489b-9aaf-9c51807f3fb8",
+    "title": "Mojave Desert Dynamic Wallpaper 10",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/mojave-desert-dynamic-wallpaper-10-25ce22a7.jpeg",
+    "preview": "assets/wallpapers/mojave-desert-dynamic-wallpaper-10-25ce22a7.jpeg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:31:27.2036283\u002B00:00",
+    "size": "742 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Mojave Desert Dynamic Wallpaper 10"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "Red",
+      "White"
+    ]
   }
 ]
