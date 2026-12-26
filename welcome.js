@@ -7,6 +7,9 @@ import {PREFERENCE_CHOICES,renderPreferenceChoices} from './preferences.js';
 const form=document.querySelector('#welcome-form');
 const sections=[...form.querySelectorAll('[data-step]')];
 const entry=document.querySelector('#entry-screen'), setup=document.querySelector('#setup-content');
+const phone=matchMedia('(max-width: 720px)').matches;
+const stepGroups=phone?[[0],[1,2],[3],[4]]:[[0],[1],[2],[3],[4]];
+const stepIndex=()=>stepGroups.findIndex(group=>group.includes(step));
 let step=0, transitioning=false;
 let previous={};try{previous=JSON.parse(localStorage.getItem('ghostly_user_profile_v1')||'{}')||{}}catch{}
 const appearance=readAppearance();
@@ -27,11 +30,12 @@ form.elements.theme.addEventListener('change',()=>{
 });
 const custom=mountCustomization(document.querySelector('#signup-custom-controls'),appearance,p=>applyAppearance(p));
 function render(){
-  sections.forEach((s,i)=>s.hidden=i!==step);
-  document.querySelector('#step-count').textContent='Step '+(step+1)+' of '+sections.length;
-  document.querySelector('#progress').value=step+1;
+  sections.forEach((s,i)=>s.hidden=!stepGroups[stepIndex()].includes(i));
+  document.querySelector('#step-count').textContent='Step '+(stepIndex()+1)+' of '+stepGroups.length;
+  document.querySelector('#progress').max=stepGroups.length;
+  document.querySelector('#progress').value=stepIndex()+1;
   document.querySelector('#back').hidden=step===0;
-  document.querySelector('#continue').textContent=step===sections.length-1?'Enter Gallery →':'Continue →';
+  document.querySelector('#continue').textContent=stepIndex()===stepGroups.length-1?'Enter Gallery →':'Continue →';
   if(step===4)renderReview();
 }
 function renderReview(){
@@ -45,7 +49,7 @@ function renderReview(){
     ['Styles',data.getAll('style').join(', ')||'None selected'],
     ['Asset types',data.getAll('assetType').map(v=>labels.get(v)||v).join(', ')||'None selected'],
     ['Theme',theme?.name||'Ghostlight'],
-    ['Bar size',appearance.barSize]
+    ['Bar size',appearance.barSize],['Bar position',appearance.barPosition]
   ];
   review.replaceChildren();
   for(const [label,value] of rows){
@@ -82,7 +86,7 @@ document.querySelector('#start-signup').addEventListener('click',startSetup);
 bindBackupControls();
 if(new URLSearchParams(location.search).has('edit'))startSetup();
 form.noValidate=true;
-document.querySelector('#back').addEventListener('click',()=>goToStep(step-1));
+document.querySelector('#back').addEventListener('click',()=>{const previous=stepGroups[stepIndex()-1];if(previous)goToStep(previous[0])});
 form.addEventListener('submit',e=>{
   e.preventDefault();if(transitioning)return;
   const name=form.elements.username.value.trim(),err=document.querySelector('#welcome-error');
@@ -92,7 +96,8 @@ form.addEventListener('submit',e=>{
     err.textContent='Enter at least two characters.';return;
   }
   err.textContent='';
-  if(step<sections.length-1){goToStep(step+1);return}
+  const next=stepGroups[stepIndex()+1];
+  if(next){goToStep(next[0]);return}
   const data=new FormData(form),theme=previewTheme(data.get('theme'));
   const profile={...previous,id:previous.id||crypto.randomUUID(),username:name,
     preferredCategories:data.getAll('category'),preferredStyles:data.getAll('style'),

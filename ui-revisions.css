@@ -299,3 +299,158 @@ html[data-bar-labels="auto"] .gallery-bar .top-search>svg{display:none}
 }
 .collection-controls .active-filters{flex:1;min-width:0}
 .collection-controls .sort-wrap{margin-left:auto;flex:0 0 auto}
+
+
+/* Dock placement */
+:root{--rail-width:92px;--mobile-keyboard-offset:0px}
+html[data-bar-size="compact"]{--rail-width:72px}
+html[data-bar-size="large"]{--rail-width:128px}
+html[data-bar-position="bottom"] .app-shell .gallery-bar{
+  position:fixed;top:auto;bottom:12px;left:50%;right:auto;
+  margin:0;transform:translateX(-50%);
+}
+html[data-bar-position="bottom"] .app-shell .main-column{padding-bottom:80px!important}
+html:is([data-bar-position="left"],[data-bar-position="right"]) .app-shell .gallery-bar{
+  position:fixed;top:12px;bottom:auto;margin:0;transform:none;
+  width:var(--rail-width);max-height:calc(100dvh - 24px);height:auto;min-height:0;
+  flex-direction:column;align-items:stretch;gap:7px;padding:7px;
+}
+html[data-bar-position="left"] .app-shell .gallery-bar{left:12px;right:auto}
+html[data-bar-position="right"] .app-shell .gallery-bar{right:12px;left:auto}
+html:is([data-bar-position="left"],[data-bar-position="right"]) .bar-brand{
+  justify-content:center;align-self:center;
+}
+html:is([data-bar-position="left"],[data-bar-position="right"]) .bar-brand span{display:none}
+html:is([data-bar-position="left"],[data-bar-position="right"]) .bar-nav{
+  flex:1 1 auto;min-height:0;overflow-x:hidden;overflow-y:auto;
+  flex-direction:column;align-items:stretch;padding:2px 0;
+}
+html:is([data-bar-position="left"],[data-bar-position="right"]) .bar-nav .nav-item{
+  width:100%;height:auto;min-height:var(--bar-height);padding:5px 2px;
+  flex-direction:column;gap:3px;white-space:normal;text-align:center;font-size:10px;
+}
+html:is([data-bar-position="left"],[data-bar-position="right"]) .bar-tools{
+  flex-direction:column;align-items:stretch;gap:4px;min-width:0;
+}
+html:is([data-bar-position="left"],[data-bar-position="right"]) .bar-tools .repo-link{
+  font-size:0!important;gap:0!important;padding:0!important;
+}
+html:is([data-bar-position="left"],[data-bar-position="right"]) .bar-search{justify-content:center}
+html:is([data-bar-position="left"],[data-bar-position="right"]) .bar-search-toggle{display:flex}
+html:is([data-bar-position="left"],[data-bar-position="right"]) .bar-search .top-search{display:none}
+html:is([data-bar-position="left"],[data-bar-position="right"]) .gallery-bar.is-search-open{
+  width:min(320px,calc(100vw - 24px));
+}
+html:is([data-bar-position="left"],[data-bar-position="right"]) .is-search-open .bar-nav{display:none}
+html:is([data-bar-position="left"],[data-bar-position="right"]) .is-search-open .bar-search .top-search{
+  display:flex;flex:1;min-width:0;width:auto;
+}
+html[data-bar-position="left"] .app-shell .main-column{padding-left:calc(var(--rail-width) + 32px)!important}
+html[data-bar-position="right"] .app-shell .main-column{padding-right:calc(var(--rail-width) + 32px)!important}
+.tour-spotlight{z-index:1}
+.tour-line{z-index:2}
+.tour-ghost{z-index:4}
+.tour-card{z-index:5}
+.ghost-stage{z-index:90}
+.tour-key-hint{display:flex;align-items:center;gap:8px}
+.tour-next-button{
+  border:1px solid var(--line);border-radius:10px;padding:9px 16px;
+  background:var(--accent);color:var(--on-accent,var(--bg));font-weight:700;pointer-events:auto;
+}
+.custom-bar-preview[data-position="left"],.custom-bar-preview[data-position="right"]{
+  max-height:160px;overflow:auto;flex-direction:column;align-items:stretch;flex-wrap:nowrap;
+}
+
+/* Touch docks use the screen edge and leave room for page content. */
+@media(max-width:720px){
+  :root{--dock-width:87vw;--rail-width:58px;--bar-icon:19px;--bar-height:38px;--bar-pad:6px}
+  html[data-bar-size="compact"]{
+    --dock-width:58vw;--rail-width:44px;--bar-icon:17px;--bar-height:34px;--bar-pad:4px;
+  }
+  html[data-bar-size="large"]{
+    --dock-width:100vw;--rail-width:76px;--bar-icon:21px;--bar-height:42px;--bar-pad:8px;
+  }
+  html .app-shell .gallery-bar{
+    position:fixed;left:50%;right:auto;top:calc(env(safe-area-inset-top,0px) + 6px);
+    bottom:auto;transform:translateX(-50%);margin:0;
+    width:min(var(--dock-width),calc(100vw - 12px));min-height:0;
+    padding:4px;gap:4px;border-radius:16px;z-index:80;
+  }
+  html[data-bar-size="large"] .app-shell .gallery-bar{
+    width:100%;border-radius:12px;
+  }
+  .gallery-bar .bar-brand img{width:22px;height:22px}
+  .gallery-bar .bar-nav{gap:2px;padding:0;scrollbar-width:none}
+  .gallery-bar .bar-nav::-webkit-scrollbar{display:none}
+  .gallery-bar .bar-tools{gap:2px}
+  .gallery-bar .nav-item,.gallery-bar .bar-search-toggle{height:var(--bar-height);min-height:var(--bar-height)}
+  .gallery-bar .repo-link{height:var(--bar-height);min-height:var(--bar-height);padding:0 5px!important}
+  html[data-bar-size="compact"] .gallery-bar .bar-nav .nav-label{display:none!important}
+  html .app-shell .main-column{padding:calc(env(safe-area-inset-top,0px) + var(--bar-height) + 20px) 12px 24px!important}
+  html[data-bar-position="bottom"] .app-shell .gallery-bar{
+    top:auto;bottom:calc(env(safe-area-inset-bottom,0px) + var(--mobile-keyboard-offset) + 6px);
+  }
+  html[data-bar-position="bottom"] .app-shell .main-column{
+    padding:12px 12px calc(env(safe-area-inset-bottom,0px) + var(--bar-height) + 24px)!important;
+  }
+  html:is([data-bar-position="left"],[data-bar-position="right"]) .app-shell .gallery-bar{
+    top:calc(env(safe-area-inset-top,0px) + 6px);bottom:auto;transform:none;
+    width:var(--rail-width);max-height:calc(100dvh - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px) - 12px);
+    padding:4px;gap:4px;
+  }
+  html[data-bar-position="left"] .app-shell .gallery-bar{left:6px;right:auto}
+  html[data-bar-position="right"] .app-shell .gallery-bar{right:6px;left:auto}
+  html[data-bar-size="compact"]:is([data-bar-position="left"],[data-bar-position="right"]) .gallery-bar{
+    max-height:min(48dvh,calc(100dvh - 12px));
+  }
+  html[data-bar-size="normal"]:is([data-bar-position="left"],[data-bar-position="right"]) .gallery-bar{
+    max-height:min(72dvh,calc(100dvh - 12px));
+  }
+  html[data-bar-position="left"] .app-shell .main-column{padding:12px 12px 24px calc(var(--rail-width) + 14px)!important}
+  html[data-bar-position="right"] .app-shell .main-column{padding:12px calc(var(--rail-width) + 14px) 24px 12px!important}
+  html:is([data-bar-position="left"],[data-bar-position="right"]) .gallery-bar.is-search-open,
+  html:is([data-bar-position="top"],[data-bar-position="bottom"]) .gallery-bar.is-search-open{
+    width:min(380px,calc(100vw - 12px));
+  }
+  html[data-bar-position="left"] .gallery-bar.is-search-open{left:6px;right:auto}
+  html[data-bar-position="right"] .gallery-bar.is-search-open{right:6px;left:auto}
+  .gallery-bar.is-search-open .bar-search .top-search{min-height:var(--bar-height)}
+  .main-column .dashboard-section{padding-top:8px}
+  .dashboard-heading{min-height:0;padding:16px;gap:10px}
+  .home-sections{gap:8px;margin-top:10px}
+  .dashboard-panel,.home-sections .stat-card{padding:12px}
+  .stats-grid{gap:7px}
+  .home-sections .stat-card{min-height:78px}
+  .collection-heading{gap:8px}
+  .collection-controls{gap:6px;padding:6px}
+  .gallery-grid{gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(145px,100%),1fr))}
+  .gallery-tutorial{z-index:1000;isolation:isolate}
+  .tour-ghost{z-index:4}
+  .tour-card{
+    top:auto!important;left:12px!important;right:12px;bottom:calc(env(safe-area-inset-bottom,0px) + 12px);
+    width:auto;max-width:none;transform:none;pointer-events:auto;
+  }
+  .tour-transcript{min-height:2.9em}
+  .tour-next{justify-content:flex-end}
+  .tour-next-button{min-height:40px;min-width:82px}
+  .ghost-stage{z-index:100}
+  .welcome-panel{margin-top:140px}
+  .welcome-choices{gap:5px}
+  .welcome-choices label{padding:5px 8px;font-size:12px}
+  .welcome-panel fieldset{margin:10px 0}
+  .welcome-panel [data-step="2"] .welcome-kicker{margin-top:12px}
+}
+
+
+@media(max-width:720px){
+  .ghost-stage{height:96px}
+  .ghost-stage .welcome-brand{top:12px;left:14px;font-size:15px}
+  .ghost-stage .guide-ghost{width:66px;top:8px;right:15px}
+  .ghost-stage .ghost-orbit{width:80px;top:3px}
+  .ghost-stage .guide-speech{top:47px;left:14px;font-size:11px}
+  .welcome-panel{margin:110px 10px 20px;padding:15px}
+  .welcome-panel input:not([type="checkbox"]),.welcome-panel select,
+  .gallery-bar .top-search input,.filter-popover input{font-size:16px}
+  .welcome-panel h1{font-size:clamp(25px,7vw,34px)}
+  .welcome-panel .custom-details summary{padding:10px 12px}
+}

@@ -15,7 +15,8 @@ export function closeGalleryBar(restoreFocus=false){
 }
 export function focusGallerySearch(){
   if(!bar||searchBox.hidden)return false;
-  if(readAppearance().barLabels==='auto'||matchMedia('(max-width: 720px)').matches){
+  const prefs=readAppearance();
+  if(prefs.barLabels==='auto'||['left','right'].includes(prefs.barPosition)||matchMedia('(max-width: 720px)').matches){
     bar.classList.add('is-search-open');
     searchToggle.setAttribute('aria-expanded','true');
     searchToggle.setAttribute('aria-label','Close search');
@@ -64,6 +65,18 @@ export function initGalleryBar(){
   });
   document.addEventListener('ghostly:appearance',queueLayout);
   if('ResizeObserver' in window)new ResizeObserver(queueLayout).observe(bar);
+  if(window.visualViewport){
+    const updateViewport=()=>{
+      const viewport=window.visualViewport;
+      const inset=bar.classList.contains('is-search-open')
+        ? Math.max(0,window.innerHeight-viewport.height-viewport.offsetTop) : 0;
+      document.documentElement.style.setProperty('--mobile-keyboard-offset',inset+'px');
+    };
+    window.visualViewport.addEventListener('resize',updateViewport);
+    window.visualViewport.addEventListener('scroll',updateViewport);
+    searchInput.addEventListener('focus',updateViewport);
+    searchInput.addEventListener('blur',()=>document.documentElement.style.setProperty('--mobile-keyboard-offset','0px'));
+  }
   window.addEventListener('resize',()=>{
     if(!matchMedia('(max-width: 720px)').matches)closeGalleryBar();
     queueLayout();

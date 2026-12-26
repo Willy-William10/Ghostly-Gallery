@@ -12,6 +12,12 @@ const steps=[
   [['[data-view="favorites"]','#bar-nav'],'Favourites','Save assets you love with the heart. Your favourites are waiting here.'],
   [['#settings-open'],'Settings','Make the Gallery yours with themes, fonts, and layout options. You can also back up your local profile here.']
 ];
+const phoneSteps=[
+  [['#dashboard-title'],'Your Home','Your activity and saved finds live here.'],
+  [['#bar-nav'],'Navigation','Swipe along the dock to explore Gallery sections.'],
+  [['#bar-search-toggle','#search-input','#bar-nav'],'Find assets','Use search to find a name. Filter and Sort are beside the results.'],
+  [['#settings-open'],'Settings','Choose your theme, dock position, and layout here.']
+];
 const ghost=`<svg viewBox="0 0 180 190" aria-hidden="true">
   <defs><linearGradient id="tour-ghost-fill" x2=".8" y2="1"><stop stop-color="var(--text)"/><stop offset="1" stop-color="var(--accent)"/></linearGradient></defs>
   <g class="tour-point-right">
@@ -37,6 +43,8 @@ export function startPendingTutorial(){
 }
 function begin(initial){
   if(document.querySelector('#gallery-tutorial'))return;
+  const phone=matchMedia('(max-width: 720px)').matches;
+  const tourSteps=phone?phoneSteps:steps;
   const dialog=document.createElement('dialog');
   dialog.id='gallery-tutorial';dialog.className='gallery-tutorial';
   dialog.setAttribute('aria-labelledby','tour-title');
@@ -48,14 +56,14 @@ function begin(initial){
       <p class="eyebrow" id="tour-count"></p><h2 id="tour-title"></h2>
       <p class="sr-only" id="tour-description" aria-live="polite"></p>
       <p class="tour-transcript" aria-hidden="true"></p>
-      <div class="tour-next"><kbd>Space</kbd> <span>Press Space for Next</span></div>
+      <div class="tour-next"><span class="tour-key-hint"><kbd>Space</kbd> <span>Press Space for Next</span></span><button class="tour-next-button" type="button" hidden>Next</button></div>
     </section>`;
   document.body.append(dialog);
   const spot=dialog.querySelector('.tour-spotlight'),line=dialog.querySelector('.tour-line path');
   const guide=dialog.querySelector('.tour-ghost');
   const card=dialog.querySelector('.tour-card'),transcript=dialog.querySelector('.tour-transcript');
   const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  let index=Math.max(0,Math.min(steps.length-1,initial)),target=null,x=-180,y=100;
+  let index=Math.max(0,Math.min(tourSteps.length-1,initial)),target=null,x=-180,y=100;
   let leaving=false,finishTime=0,frame=0,voiceTimer=0,revision=0;
   function findTarget(selectors){
     for(const selector of selectors){
@@ -91,12 +99,13 @@ function begin(initial){
     },48);
   }
   function showStep(){
-    const [selectors,title,description]=steps[index];
+    const [selectors,title,description]=tourSteps[index];
     target=findTarget(selectors)||document.querySelector('#bar-nav')||document.querySelector('#dashboard-title');
-    dialog.querySelector('#tour-count').textContent='GALLERY GUIDE · '+(index+1)+' / '+steps.length;
+    dialog.querySelector('#tour-count').textContent='GALLERY GUIDE · '+(index+1)+' / '+tourSteps.length;
     dialog.querySelector('#tour-title').textContent=title;
     dialog.querySelector('#tour-description').textContent=description;
-    dialog.querySelector('.tour-next span').textContent=index===steps.length-1?'Press Space to finish':'Press Space for Next';
+    dialog.querySelector('.tour-key-hint>span').textContent=index===tourSteps.length-1?'Press Space to finish':'Press Space for Next';
+    dialog.querySelector('.tour-next-button').textContent=index===tourSteps.length-1?'Finish':'Next';
     try{sessionStorage.setItem(pendingKey,String(index))}catch{}
     revealDialogue(description);
     if(!target)return;
@@ -120,13 +129,17 @@ function begin(initial){
     try{sessionStorage.removeItem(pendingKey)}catch{}
     dialog.close();dialog.remove();window.scrollTo({top:0,behavior:'instant'});
   }
+  function advance(){
+    if(leaving)return;
+    primeGuideAudio();
+    if(index===tourSteps.length-1)leave();
+    else{index++;showStep()}
+  }
   function onKey(event){
-    if(!dialog.open)return;
+    if(!dialog.open||phone)return;
     event.preventDefault();event.stopImmediatePropagation();
     if((event.code==='Space'||event.key===' ')&&!event.repeat&&!leaving){
-      primeGuideAudio();
-      if(index===steps.length-1)leave();
-      else{index++;showStep()}
+      advance();
     }
   }
   const clamp=(v,min,max)=>Math.max(min,Math.min(Math.max(min,max),v));
@@ -159,7 +172,9 @@ function begin(initial){
       const size=Math.min(115,w*.24),tx=(left+right)/2,ty=(top+bottom)/2;
       let gx=tx>w/2?left-size-24:right+24,gy=ty-size/2;
       if(gx<8||gx+size>w-8){gx=clamp(tx-size/2,8,w-size-8);gy=top>size+12?top-size-12:bottom+12}
-      gx=clamp(gx,8,w-size-8);gy=clamp(gy,8,h-size-8);
+      gx=clamp(gx,8,w-size-8);
+      const usableHeight=phone?Math.max(size+16,h-card.offsetHeight-32):h;
+      gy=clamp(gy,8,usableHeight-size-8);
       if(leaving){gx=w+size;gy=y}
       const factor=reduced?1:leaving?.12:.13;
       x+=(gx-x)*factor;y+=(gy-y)*factor;
@@ -168,13 +183,17 @@ function begin(initial){
       guide.classList.toggle('points-left',pointsLeft);
       const px=clamp(tx,10,w-10),py=clamp(ty,10,h-10);
       line.setAttribute('d','M '+(x+size/2)+' '+(y+size/2)+' Q '+((x+size/2+px)/2)+' '+(Math.min(y,py)-16)+' '+px+' '+py);
-      placeCard(x,y,size,w,h,r);
+      if(!phone)placeCard(x,y,size,w,h,r);
       dialog.classList.toggle('tour-leaving',leaving);
     }
     frame=requestAnimationFrame(tick);
   }
   dialog.addEventListener('cancel',event=>event.preventDefault());
   dialog.addEventListener('pointerdown',primeGuideAudio);
+  const nextButton=dialog.querySelector('.tour-next-button');
+  nextButton.hidden=!phone;
+  dialog.querySelector('.tour-key-hint').hidden=phone;
+  if(phone)nextButton.addEventListener('click',advance);
   dialog.showModal();document.addEventListener('keydown',onKey,true);
   showStep();frame=requestAnimationFrame(tick);
 }

@@ -41,12 +41,13 @@ export const HOME_ITEMS = [
 const allBar = BAR_ITEMS.map(([id])=>id);
 const allHome = HOME_ITEMS.map(([id])=>id);
 export const NAV_ORDER=['home','recommended','wallpapers','phone-wallpapers','cursors','icons','collections','favorites','settings'];
-export const defaults = {font:'system',barSize:'normal',barLabels:'auto',barIconStyle:'auto',
+export const defaults = {font:'system',barSize:'normal',barPosition:'top',barLabels:'auto',barIconStyle:'auto',
   barItems:allBar,barOrder:NAV_ORDER,homeItems:allHome,homeOrder:allHome};
 export function normalizeAppearance(value={}) {
   const p = {...defaults,...value};
   if (!FONT_OPTIONS.some(([id])=>id===p.font)) p.font='system';
   if (!['compact','normal','large'].includes(p.barSize)) p.barSize='normal';
+  if (!['top','bottom','left','right'].includes(p.barPosition)) p.barPosition='top';
   if (!['auto','icons','both'].includes(p.barLabels)) p.barLabels='auto';
   if (!['auto','mono','color'].includes(p.barIconStyle)) p.barIconStyle='auto';
   const list=(v,allowed)=>Array.isArray(v)?[...new Set(v.filter(x=>allowed.includes(x)))]:[...allowed];
@@ -58,7 +59,7 @@ export function normalizeAppearance(value={}) {
   p.homeItems=list(p.homeItems,allHome);
   p.homeOrder=list(p.homeOrder,allHome);
   for(const id of allHome) if(!p.homeOrder.includes(id)) p.homeOrder.push(id);
-  return {font:p.font,barSize:p.barSize,barLabels:p.barLabels,barIconStyle:p.barIconStyle,barItems:p.barItems,barOrder:p.barOrder,
+  return {font:p.font,barSize:p.barSize,barPosition:p.barPosition,barLabels:p.barLabels,barIconStyle:p.barIconStyle,barItems:p.barItems,barOrder:p.barOrder,
     homeItems:p.homeItems,homeOrder:p.homeOrder};
 }
 export function readAppearance(){
@@ -70,6 +71,7 @@ export function applyAppearance(p=readAppearance()){
   const root=document.documentElement;
   root.dataset.nav='unified';
   root.dataset.barSize=p.barSize;
+  root.dataset.barPosition=p.barPosition;
   root.dataset.barLabels=p.barLabels;
   root.dataset.barIconStyle=p.barIconStyle;
   const font=FONT_OPTIONS.find(([id])=>id===p.font)[2];

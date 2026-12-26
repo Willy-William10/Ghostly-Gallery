@@ -62,7 +62,8 @@ export function mountCustomization(target,initial,onChange=()=>{}){
   bar.append(make('summary','','Navigation bar'));
   const barBody=make('div','custom-body');
   const fields=make('div','custom-fields');
-  fields.append(selectField('Bar size',[['compact','Compact'],['normal','Normal'],['large','Large']],'barSize'),
+  fields.append(selectField('Bar position',[['top','Top'],['bottom','Bottom'],['left','Left'],['right','Right']],'barPosition'),
+    selectField('Bar size',[['compact','Compact'],['normal','Normal'],['large','Large']],'barSize'),
     selectField('Labels',[['auto','Automatic'],['icons','Icons only'],['both','Icons and labels']],'barLabels'),
     selectField('Icon colours',[['auto','Automatic'],['mono','Monochrome'],['color','Category colours']],'barIconStyle'));
   barBody.append(fields,make('p','custom-hint','Choose which items appear. Home and Settings stay available.'));
@@ -128,7 +129,7 @@ export function mountCustomization(target,initial,onChange=()=>{}){
     });
   }
   function drawPreview(){
-    preview.dataset.size=p.barSize;preview.dataset.labels=p.barLabels;
+    preview.dataset.size=p.barSize;preview.dataset.position=p.barPosition;preview.dataset.labels=p.barLabels;
     const order=[...p.barOrder,...BAR_ITEMS.map(([id])=>id).filter(id=>!p.barOrder.includes(id))];
     preview.replaceChildren(...order.map(id=>BAR_ITEMS.find(([v])=>v===id)).filter(([id])=>p.barItems.includes(id)).map(([id,label])=>{
       const item=make('span','custom-preview-item');item.append(icon(id),make('span','custom-preview-label',label));return item;
