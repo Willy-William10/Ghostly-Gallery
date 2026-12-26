@@ -15311,5 +15311,37 @@
       "Orange",
       "Red"
     ]
+  },
+  {
+    "id": "20113868-ee01-479c-8b29-acd20d09132d",
+    "title": "Forest Shoreline",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Nature",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/forest-shoreline-20113868.png",
+    "preview": "assets/wallpapers/forest-shoreline-20113868.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:44:16.4273567\u002B00:00",
+    "size": "2.5 MB",
+    "tags": [
+      "Wallpaper",
+      "Nature",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Forest Shoreline"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Cyan",
+      "Red"
+    ]
   }
 ]
