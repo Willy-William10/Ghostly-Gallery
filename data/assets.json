@@ -1024,5 +1024,36 @@
       "Blue",
       "Cyan"
     ]
+  },
+  {
+    "id": "7b03ec3e-e91b-4483-b935-783561b5c664",
+    "title": "Pop!_OS Logo 01",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/pop-os-logo-01-7b03ec3e.png",
+    "preview": "assets/wallpapers/pop-os-logo-01-7b03ec3e.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:46:06.9772985\u002B00:00",
+    "size": "49 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "One Dark",
+      "Pop!_OS Logo 01"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "Silver"
+    ]
   }
 ]
