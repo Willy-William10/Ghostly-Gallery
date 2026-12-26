@@ -16318,5 +16318,37 @@
       "White",
       "Silver"
     ]
+  },
+  {
+    "id": "b6095b7d-139b-4da8-b644-ea40ff5cf400",
+    "title": "Radioactive Symbol",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Abstract",
+    "aesthetic": "Geometric",
+    "style": "Geometric",
+    "state": "static",
+    "file": "assets/wallpapers/radioactive-symbol-b6095b7d.png",
+    "preview": "assets/wallpapers/radioactive-symbol-b6095b7d.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:50:10.8941800\u002B00:00",
+    "size": "1.2 MB",
+    "tags": [
+      "Wallpaper",
+      "Abstract",
+      "Geometric",
+      "Static",
+      "Nord",
+      "Radioactive Symbol"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Cyan",
+      "Silver"
+    ]
   }
 ]
