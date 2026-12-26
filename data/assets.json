@@ -14714,5 +14714,37 @@
     "colors": [
       "Blue"
     ]
+  },
+  {
+    "id": "fac59d73-8b18-402a-b182-58422ea698c1",
+    "title": "Abstract Color Study",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Abstract",
+    "aesthetic": "Geometric",
+    "style": "Geometric",
+    "state": "static",
+    "file": "assets/wallpapers/abstract-color-study-fac59d73.png",
+    "preview": "assets/wallpapers/abstract-color-study-fac59d73.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:40:50.0675988\u002B00:00",
+    "size": "715 KB",
+    "tags": [
+      "Wallpaper",
+      "Abstract",
+      "Geometric",
+      "Static",
+      "Nord",
+      "Abstract Color Study"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "Orange",
+      "Gray"
+    ]
   }
 ]
