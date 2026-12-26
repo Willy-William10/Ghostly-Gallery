@@ -4088,5 +4088,37 @@
       "Cyan",
       "Green"
     ]
+  },
+  {
+    "id": "3e87827a-2a70-4e1d-a27f-45f84db0f96a",
+    "title": "Classical Bust",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/classical-bust-3e87827a.jpg",
+    "preview": "assets/wallpapers/classical-bust-3e87827a.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:57:17.4818903\u002B00:00",
+    "size": "716 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Classical Bust"
+    ],
+    "colors": [
+      "Blue",
+      "Orange",
+      "Gray",
+      "Red"
+    ]
   }
 ]
