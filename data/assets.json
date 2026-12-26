@@ -15063,5 +15063,37 @@
       "Cyan",
       "Pink"
     ]
+  },
+  {
+    "id": "13db5a08-c1f6-49b0-b869-11bf974a8b88",
+    "title": "Cloudy Mountain Range",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/cloudy-mountain-range-13db5a08.png",
+    "preview": "assets/wallpapers/cloudy-mountain-range-13db5a08.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:43:01.0925596\u002B00:00",
+    "size": "10.1 MB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Cloudy Mountain Range"
+    ],
+    "colors": [
+      "Blue",
+      "Orange",
+      "Gray",
+      "Red"
+    ]
   }
 ]
