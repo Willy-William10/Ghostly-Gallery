@@ -10679,5 +10679,37 @@
       "Cyan",
       "Gray"
     ]
+  },
+  {
+    "id": "f961a31f-7fbd-4e66-8a2c-98c22828757e",
+    "title": "Modern Building Wallpaper 03",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/modern-building-wallpaper-03-f961a31f.png",
+    "preview": "assets/wallpapers/modern-building-wallpaper-03-f961a31f.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:29:11.5019089\u002B00:00",
+    "size": "1.9 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Modern Building Wallpaper 03"
+    ],
+    "colors": [
+      "White",
+      "Cyan",
+      "Teal",
+      "Gray"
+    ]
   }
 ]
