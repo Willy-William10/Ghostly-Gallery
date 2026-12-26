@@ -6634,5 +6634,37 @@
       "Orange",
       "Yellow"
     ]
+  },
+  {
+    "id": "f98510d8-18b7-4dac-b29e-4c114c919c68",
+    "title": "Dynamic Fry Scene 01",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/dynamic-fry-scene-01-f98510d8.png",
+    "preview": "assets/wallpapers/dynamic-fry-scene-01-f98510d8.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:16:21.9220993\u002B00:00",
+    "size": "182 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Dynamic Fry Scene 01"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Red",
+      "Cyan"
+    ]
   }
 ]
