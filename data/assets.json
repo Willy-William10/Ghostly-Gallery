@@ -10024,5 +10024,37 @@
       "Blue",
       "Cyan"
     ]
+  },
+  {
+    "id": "87112939-f6be-442c-9cf8-0636c585bd92",
+    "title": "Debian galaxy",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/debian-galaxy-87112939.png",
+    "preview": "assets/wallpapers/debian-galaxy-87112939.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:27:15.6261522\u002B00:00",
+    "size": "229 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "Nord",
+      "Debian galaxy"
+    ],
+    "colors": [
+      "Blue",
+      "Purple",
+      "Pink",
+      "Red"
+    ]
   }
 ]
