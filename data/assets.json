@@ -3960,5 +3960,37 @@
       "Purple",
       "Cyan"
     ]
+  },
+  {
+    "id": "d311ad7e-ecd7-48b8-a201-82edfc838251",
+    "title": "NVIDIA Yellow Protest Wallpaper",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Minimal",
+    "style": "Minimal",
+    "state": "static",
+    "file": "assets/wallpapers/nvidia-yellow-protest-wallpaper-d311ad7e.png",
+    "preview": "assets/wallpapers/nvidia-yellow-protest-wallpaper-d311ad7e.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:57:01.3225833\u002B00:00",
+    "size": "27 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Minimal",
+      "Static",
+      "One Dark",
+      "NVIDIA Yellow Protest Wallpaper"
+    ],
+    "colors": [
+      "Blue",
+      "Orange",
+      "Gray",
+      "Yellow"
+    ]
   }
 ]
