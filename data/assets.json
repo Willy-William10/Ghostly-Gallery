@@ -500,5 +500,37 @@
       "Gray",
       "Teal"
     ]
+  },
+  {
+    "id": "2d562a26-41fc-44b9-b94c-99b8bbd866c9",
+    "title": "Android Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/android-logo-2d562a26.png",
+    "preview": "assets/wallpapers/android-logo-2d562a26.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:45:01.2516515\u002B00:00",
+    "size": "39 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "One Dark",
+      "Android Logo"
+    ],
+    "colors": [
+      "Blue",
+      "Green",
+      "Teal",
+      "Cyan"
+    ]
   }
 ]
