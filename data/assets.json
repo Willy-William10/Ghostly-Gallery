@@ -10522,5 +10522,37 @@
       "Purple",
       "Cyan"
     ]
+  },
+  {
+    "id": "3961cb64-dbc1-4965-bf0b-3782e663d622",
+    "title": "Linux is coming 4k",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/linux-is-coming-4k-3961cb64.png",
+    "preview": "assets/wallpapers/linux-is-coming-4k-3961cb64.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:28:43.3812653\u002B00:00",
+    "size": "203 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "Nord",
+      "Linux is coming 4k"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Purple",
+      "Pink"
+    ]
   }
 ]
