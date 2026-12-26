@@ -8639,5 +8639,34 @@
       "Orange",
       "Gray"
     ]
+  },
+  {
+    "id": "1ac9dc14-aac7-47b4-bf5b-ba8ba86bb418",
+    "title": "Firewatch Sunset 02",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/firewatch-sunset-02-1ac9dc14.png",
+    "preview": "assets/wallpapers/firewatch-sunset-02-1ac9dc14.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:22:29.5237002\u002B00:00",
+    "size": "29 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Firewatch Sunset 02"
+    ],
+    "colors": [
+      "Blue"
+    ]
   }
 ]
