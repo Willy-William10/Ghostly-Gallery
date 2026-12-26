@@ -16478,5 +16478,37 @@
       "Gray",
       "Red"
     ]
+  },
+  {
+    "id": "29f32148-e5f7-4765-b491-bd4f4f08495b",
+    "title": "Red Torii Path",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/red-torii-path-29f32148.png",
+    "preview": "assets/wallpapers/red-torii-path-29f32148.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:51:11.4196623\u002B00:00",
+    "size": "2.4 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Red Torii Path"
+    ],
+    "colors": [
+      "Red",
+      "Blue",
+      "Pink",
+      "Purple"
+    ]
   }
 ]
