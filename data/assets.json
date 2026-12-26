@@ -6571,5 +6571,36 @@
       "Pink",
       "Purple"
     ]
+  },
+  {
+    "id": "822fc846-af64-41eb-9902-72485aa62525",
+    "title": "Chainsaw Man",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/chainsaw-man-822fc846.png",
+    "preview": "assets/wallpapers/chainsaw-man-822fc846.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:16:11.4416509\u002B00:00",
+    "size": "350 KB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Nord",
+      "Chainsaw Man"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Red",
+      "Pink"
+    ]
   }
 ]
