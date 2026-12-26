@@ -591,5 +591,35 @@
     "colors": [
       "Blue"
     ]
+  },
+  {
+    "id": "94f661bf-68e9-4b56-9b2b-ef646bbf48d1",
+    "title": "Artix Linux Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/artix-linux-logo-94f661bf.png",
+    "preview": "assets/wallpapers/artix-linux-logo-94f661bf.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:45:11.6361862\u002B00:00",
+    "size": "67 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "One Dark",
+      "Artix Linux Logo"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan"
+    ]
   }
 ]
