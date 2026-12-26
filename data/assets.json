@@ -13614,5 +13614,37 @@
       "Blue",
       "Yellow"
     ]
+  },
+  {
+    "id": "ff80bcc5-2bb5-422d-8338-f7d5c904f591",
+    "title": "Chrome OS Reds 2",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Minimal",
+    "style": "Minimal",
+    "state": "static",
+    "file": "assets/wallpapers/chrome-os-reds-2-ff80bcc5.png",
+    "preview": "assets/wallpapers/chrome-os-reds-2-ff80bcc5.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:37:32.6658827\u002B00:00",
+    "size": "78 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Minimal",
+      "Static",
+      "Nord",
+      "Chrome OS Reds 2"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Pink",
+      "Purple"
+    ]
   }
 ]
