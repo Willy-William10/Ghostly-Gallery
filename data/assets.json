@@ -15186,5 +15186,37 @@
       "White",
       "Red"
     ]
+  },
+  {
+    "id": "9cb77c28-c0a5-459e-ac39-6ba0ba7a197d",
+    "title": "Desert Sunset",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/desert-sunset-9cb77c28.png",
+    "preview": "assets/wallpapers/desert-sunset-9cb77c28.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:43:40.2813985\u002B00:00",
+    "size": "2.1 MB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Desert Sunset"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "Purple",
+      "Red"
+    ]
   }
 ]
