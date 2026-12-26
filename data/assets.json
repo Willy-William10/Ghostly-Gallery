@@ -4471,5 +4471,37 @@
       "Teal",
       "Cyan"
     ]
+  },
+  {
+    "id": "8ae132b9-fb49-47f2-9920-52f28dde42af",
+    "title": "Qtile Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/qtile-logo-8ae132b9.png",
+    "preview": "assets/wallpapers/qtile-logo-8ae132b9.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:58:06.3458189\u002B00:00",
+    "size": "64 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "One Dark",
+      "Qtile Logo"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Pink",
+      "Gray"
+    ]
   }
 ]
