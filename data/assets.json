@@ -17174,5 +17174,36 @@
       "Cyan",
       "White"
     ]
+  },
+  {
+    "id": "6f0d11bd-0f66-4d36-adb7-d49d6299863e",
+    "title": "CPU city",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Minimal",
+    "style": "Minimal",
+    "state": "static",
+    "file": "assets/wallpapers/cpu-city-6f0d11bd.png",
+    "preview": "assets/wallpapers/cpu-city-6f0d11bd.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:56:15.7675710\u002B00:00",
+    "size": "616 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Minimal",
+      "Static",
+      "Nord",
+      "CPU city"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "Gray"
+    ]
   }
 ]
