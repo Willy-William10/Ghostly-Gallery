@@ -9962,5 +9962,37 @@
       "Orange",
       "Pink"
     ]
+  },
+  {
+    "id": "b9b140e0-6027-4ab2-bf71-ae12274ff1c9",
+    "title": "City at Evening 01",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/city-at-evening-01-b9b140e0.png",
+    "preview": "assets/wallpapers/city-at-evening-01-b9b140e0.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:27:05.3325319\u002B00:00",
+    "size": "50 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Nord",
+      "City at Evening 01"
+    ],
+    "colors": [
+      "Red",
+      "Pink",
+      "Blue",
+      "Orange"
+    ]
   }
 ]
