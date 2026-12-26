@@ -10711,5 +10711,37 @@
       "Teal",
       "Gray"
     ]
+  },
+  {
+    "id": "492cec71-9d4a-4354-bb43-271f1f7b81ed",
+    "title": "Modern Building Wallpaper 04",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/modern-building-wallpaper-04-492cec71.png",
+    "preview": "assets/wallpapers/modern-building-wallpaper-04-492cec71.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:29:17.4877846\u002B00:00",
+    "size": "1.9 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Modern Building Wallpaper 04"
+    ],
+    "colors": [
+      "Pink",
+      "White",
+      "Cyan",
+      "Gray"
+    ]
   }
 ]
