@@ -7601,5 +7601,35 @@
       "Red",
       "Purple"
     ]
+  },
+  {
+    "id": "ffccb00b-7adb-4e8f-a838-8c8d42c3338a",
+    "title": "Groot Portrait",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/groot-portrait-ffccb00b.png",
+    "preview": "assets/wallpapers/groot-portrait-ffccb00b.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:18:39.9847761\u002B00:00",
+    "size": "278 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Groot Portrait"
+    ],
+    "colors": [
+      "Blue",
+      "Purple"
+    ]
   }
 ]
