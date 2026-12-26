@@ -1682,5 +1682,37 @@
       "Cyan",
       "Purple"
     ]
+  },
+  {
+    "id": "985a5684-aba4-4862-b706-5b7acdb282cc",
+    "title": "Triangle Shapes",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Abstract",
+    "aesthetic": "Geometric",
+    "style": "Geometric",
+    "state": "static",
+    "file": "assets/wallpapers/triangle-shapes-985a5684.png",
+    "preview": "assets/wallpapers/triangle-shapes-985a5684.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:51:03.4451044\u002B00:00",
+    "size": "23 KB",
+    "tags": [
+      "Wallpaper",
+      "Abstract",
+      "Geometric",
+      "Static",
+      "One Dark",
+      "Triangle Shapes"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Cyan",
+      "Pink"
+    ]
   }
 ]
