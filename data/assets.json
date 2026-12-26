@@ -5322,5 +5322,37 @@
       "Cyan",
       "Teal"
     ]
+  },
+  {
+    "id": "d5861dd2-0df9-455f-9cec-59d5776db745",
+    "title": "Nord triangles",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/nord-triangles-d5861dd2.png",
+    "preview": "assets/wallpapers/nord-triangles-d5861dd2.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:13:18.7425290\u002B00:00",
+    "size": "50 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Nord triangles"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Pink",
+      "Purple"
+    ]
   }
 ]
