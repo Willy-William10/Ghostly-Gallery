@@ -3426,5 +3426,37 @@
       "Cyan",
       "Pink"
     ]
+  },
+  {
+    "id": "471a56f0-109c-4ff6-be97-3b55a030df23",
+    "title": "Raspberry Pi Board",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/raspberry-pi-board-471a56f0.jpg",
+    "preview": "assets/wallpapers/raspberry-pi-board-471a56f0.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:55:50.9326491\u002B00:00",
+    "size": "644 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Raspberry Pi Board"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Cyan",
+      "Green"
+    ]
   }
 ]
