@@ -10956,5 +10956,37 @@
       "Orange",
       "White"
     ]
+  },
+  {
+    "id": "a50b4ea4-6ac2-4e62-9bb4-2b0668d34149",
+    "title": "Plan9",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/plan9-a50b4ea4.png",
+    "preview": "assets/wallpapers/plan9-a50b4ea4.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:29:51.9579969\u002B00:00",
+    "size": "204 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Plan9"
+    ],
+    "colors": [
+      "Blue",
+      "White",
+      "Gray",
+      "Silver"
+    ]
   }
 ]
