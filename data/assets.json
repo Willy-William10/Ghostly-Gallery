@@ -964,5 +964,35 @@
       "Pink",
       "Red"
     ]
+  },
+  {
+    "id": "fe3e2e05-c144-44b4-8fdc-83bf6819f157",
+    "title": "openSUSE Leap Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/opensuse-leap-logo-fe3e2e05.png",
+    "preview": "assets/wallpapers/opensuse-leap-logo-fe3e2e05.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:45:58.7173739\u002B00:00",
+    "size": "61 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "One Dark",
+      "openSUSE Leap Logo"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan"
+    ]
   }
 ]
