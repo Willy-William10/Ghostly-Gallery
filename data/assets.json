@@ -2885,5 +2885,37 @@
       "White",
       "Red"
     ]
+  },
+  {
+    "id": "535daf33-6e32-448d-831b-65e311242f95",
+    "title": "Vaporwave Interface",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Abstract",
+    "aesthetic": "Geometric",
+    "style": "Geometric",
+    "state": "static",
+    "file": "assets/wallpapers/vaporwave-interface-535daf33.png",
+    "preview": "assets/wallpapers/vaporwave-interface-535daf33.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:54:29.4498666\u002B00:00",
+    "size": "698 KB",
+    "tags": [
+      "Wallpaper",
+      "Abstract",
+      "Geometric",
+      "Static",
+      "One Dark",
+      "Vaporwave Interface"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "Gray",
+      "Pink"
+    ]
   }
 ]
