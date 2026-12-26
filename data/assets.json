@@ -7508,5 +7508,34 @@
       "Purple",
       "Gray"
     ]
+  },
+  {
+    "id": "caf2fa64-0b5c-48ed-a1a4-f9d4d5208171",
+    "title": "Your Name Anime Scene",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/your-name-anime-scene-caf2fa64.png",
+    "preview": "assets/wallpapers/your-name-anime-scene-caf2fa64.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:18:26.6847069\u002B00:00",
+    "size": "2.2 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Nord",
+      "Your Name Anime Scene"
+    ],
+    "colors": [
+      "Blue",
+      "Gray"
+    ]
   }
 ]
