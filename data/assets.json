@@ -5291,5 +5291,36 @@
     "colors": [
       "Blue"
     ]
+  },
+  {
+    "id": "77c5b464-5448-4e8d-bc70-8a72acfbceaa",
+    "title": "Nordic Triangle Pattern",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Abstract",
+    "aesthetic": "Geometric",
+    "style": "Geometric",
+    "state": "static",
+    "file": "assets/wallpapers/nordic-triangle-pattern-77c5b464.png",
+    "preview": "assets/wallpapers/nordic-triangle-pattern-77c5b464.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:13:14.8232615\u002B00:00",
+    "size": "132 KB",
+    "tags": [
+      "Wallpaper",
+      "Abstract",
+      "Geometric",
+      "Static",
+      "Nord",
+      "Nordic Triangle Pattern"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "Teal"
+    ]
   }
 ]
