@@ -532,5 +532,35 @@
       "Teal",
       "Cyan"
     ]
+  },
+  {
+    "id": "953af236-cd7e-47a2-8d74-4048588bc100",
+    "title": "Apple Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/apple-logo-953af236.png",
+    "preview": "assets/wallpapers/apple-logo-953af236.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:45:04.6919186\u002B00:00",
+    "size": "51 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "One Dark",
+      "Apple Logo"
+    ],
+    "colors": [
+      "Blue",
+      "Gray"
+    ]
   }
 ]
