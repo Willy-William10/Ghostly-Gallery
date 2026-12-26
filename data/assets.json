@@ -749,5 +749,37 @@
       "Pink",
       "Purple"
     ]
+  },
+  {
+    "id": "3ea67786-2946-458f-af67-8dc8e2dec77d",
+    "title": "Gentoo Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/gentoo-logo-3ea67786.png",
+    "preview": "assets/wallpapers/gentoo-logo-3ea67786.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:45:30.7585644\u002B00:00",
+    "size": "62 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "One Dark",
+      "Gentoo Logo"
+    ],
+    "colors": [
+      "Blue",
+      "Purple",
+      "Gray",
+      "Silver"
+    ]
   }
 ]
