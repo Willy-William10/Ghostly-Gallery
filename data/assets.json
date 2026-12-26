@@ -13080,5 +13080,37 @@
       "Blue",
       "Cyan"
     ]
+  },
+  {
+    "id": "a83e8907-632b-461d-91c3-3e732ee37878",
+    "title": "Minimal Planet 01",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Space",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/minimal-planet-01-a83e8907.png",
+    "preview": "assets/wallpapers/minimal-planet-01-a83e8907.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:36:07.9836811\u002B00:00",
+    "size": "1.2 MB",
+    "tags": [
+      "Wallpaper",
+      "Space",
+      "Photography",
+      "Static",
+      "Nord",
+      "Minimal Planet 01"
+    ],
+    "colors": [
+      "White",
+      "Yellow",
+      "Orange",
+      "Gray"
+    ]
   }
 ]
