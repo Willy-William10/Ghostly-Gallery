@@ -4056,5 +4056,37 @@
       "Red",
       "Gray"
     ]
+  },
+  {
+    "id": "8df37532-0cf8-416c-ae22-4df59da29b62",
+    "title": "Underwater Scene",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/underwater-scene-8df37532.png",
+    "preview": "assets/wallpapers/underwater-scene-8df37532.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:57:13.2377857\u002B00:00",
+    "size": "65 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Underwater Scene"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Cyan",
+      "Green"
+    ]
   }
 ]
