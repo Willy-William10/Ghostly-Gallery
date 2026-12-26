@@ -7350,5 +7350,37 @@
       "Purple",
       "Red"
     ]
+  },
+  {
+    "id": "ac486f82-b0bc-44b6-a0a6-de533ab97d7e",
+    "title": "Plastic Beach Scene 01",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/plastic-beach-scene-01-ac486f82.png",
+    "preview": "assets/wallpapers/plastic-beach-scene-01-ac486f82.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:18:01.2270276\u002B00:00",
+    "size": "1.3 MB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Plastic Beach Scene 01"
+    ],
+    "colors": [
+      "White",
+      "Blue",
+      "Gray",
+      "Cyan"
+    ]
   }
 ]
