@@ -4980,5 +4980,37 @@
       "Pink",
       "Purple"
     ]
+  },
+  {
+    "id": "3ac9842c-15f1-4b6e-9b81-8487f6ccd538",
+    "title": "Geometric Symbol Pattern 01",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Abstract",
+    "aesthetic": "Geometric",
+    "style": "Geometric",
+    "state": "static",
+    "file": "assets/wallpapers/geometric-symbol-pattern-01-3ac9842c.png",
+    "preview": "assets/wallpapers/geometric-symbol-pattern-01-3ac9842c.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:12:29.4606352\u002B00:00",
+    "size": "315 KB",
+    "tags": [
+      "Wallpaper",
+      "Abstract",
+      "Geometric",
+      "Static",
+      "Nord",
+      "Geometric Symbol Pattern 01"
+    ],
+    "colors": [
+      "Green",
+      "Blue",
+      "Teal",
+      "Cyan"
+    ]
   }
 ]
