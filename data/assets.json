@@ -2917,5 +2917,37 @@
       "Gray",
       "Pink"
     ]
+  },
+  {
+    "id": "d2299132-b3fb-43c3-bca4-99907e2b1139",
+    "title": "Astronaut near a Black Hole",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Space",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/astronaut-near-a-black-hole-d2299132.webp",
+    "preview": "assets/wallpapers/astronaut-near-a-black-hole-d2299132.webp",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:54:32.6161701\u002B00:00",
+    "size": "46 KB",
+    "tags": [
+      "Wallpaper",
+      "Space",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Astronaut near a Black Hole"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Black",
+      "Cyan"
+    ]
   }
 ]
