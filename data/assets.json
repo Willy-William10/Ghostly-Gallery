@@ -621,5 +621,37 @@
       "Blue",
       "Cyan"
     ]
+  },
+  {
+    "id": "b2d01ef2-26d1-4ce1-9f34-2f4977d51f87",
+    "title": "Debian Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/debian-logo-b2d01ef2.png",
+    "preview": "assets/wallpapers/debian-logo-b2d01ef2.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:45:15.6089408\u002B00:00",
+    "size": "75 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "One Dark",
+      "Debian Logo"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Pink",
+      "Purple"
+    ]
   }
 ]
