@@ -2790,5 +2790,36 @@
       "Pink",
       "Red"
     ]
+  },
+  {
+    "id": "5052256c-c731-475b-a60e-a133db471c27",
+    "title": "Pac-Man",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Gaming",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/pac-man-5052256c.png",
+    "preview": "assets/wallpapers/pac-man-5052256c.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:54:18.1095355\u002B00:00",
+    "size": "17 KB",
+    "tags": [
+      "Wallpaper",
+      "Gaming",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Pac-Man"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Orange"
+    ]
   }
 ]
