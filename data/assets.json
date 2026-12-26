@@ -15972,5 +15972,37 @@
       "Pink",
       "Cyan"
     ]
+  },
+  {
+    "id": "f1952d49-ed92-4d73-9035-a10aeaa05776",
+    "title": "Neon Osaka Street",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/neon-osaka-street-f1952d49.png",
+    "preview": "assets/wallpapers/neon-osaka-street-f1952d49.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:48:17.2028474\u002B00:00",
+    "size": "2.4 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Neon Osaka Street"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "Gray",
+      "Purple"
+    ]
   }
 ]
