@@ -11890,5 +11890,37 @@
       "Blue",
       "Purple"
     ]
+  },
+  {
+    "id": "4a1b6a5d-b977-4128-a09a-e8d5a3b46ddb",
+    "title": "Nighttime Game Raid",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Gaming",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/nighttime-game-raid-4a1b6a5d.png",
+    "preview": "assets/wallpapers/nighttime-game-raid-4a1b6a5d.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:32:30.4879224\u002B00:00",
+    "size": "941 KB",
+    "tags": [
+      "Wallpaper",
+      "Gaming",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Nighttime Game Raid"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Purple",
+      "Pink"
+    ]
   }
 ]
