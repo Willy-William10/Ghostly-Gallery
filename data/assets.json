@@ -13361,5 +13361,34 @@
       "White",
       "Cyan"
     ]
+  },
+  {
+    "id": "0aebffa2-25d2-4ea3-84cf-0043e2f5ee09",
+    "title": "Chrome OS Blues 2",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Minimal",
+    "style": "Minimal",
+    "state": "static",
+    "file": "assets/wallpapers/chrome-os-blues-2-0aebffa2.png",
+    "preview": "assets/wallpapers/chrome-os-blues-2-0aebffa2.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:36:54.5090309\u002B00:00",
+    "size": "94 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Minimal",
+      "Static",
+      "Nord",
+      "Chrome OS Blues 2"
+    ],
+    "colors": [
+      "Blue"
+    ]
   }
 ]
