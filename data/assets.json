@@ -17110,5 +17110,37 @@
       "Gray",
       "Purple"
     ]
+  },
+  {
+    "id": "d87e3799-ee03-4070-9178-6d8e56dc84b4",
+    "title": "City Skyline at Night",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/city-skyline-at-night-d87e3799.png",
+    "preview": "assets/wallpapers/city-skyline-at-night-d87e3799.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:56:04.4376434\u002B00:00",
+    "size": "158 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Nord",
+      "City Skyline at Night"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "Purple",
+      "Gray"
+    ]
   }
 ]
