@@ -2315,5 +2315,35 @@
       "Purple",
       "Green"
     ]
+  },
+  {
+    "id": "9125b84e-c9d0-42bf-9916-edc529080c86",
+    "title": "Nano Editor Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/nano-editor-logo-9125b84e.png",
+    "preview": "assets/wallpapers/nano-editor-logo-9125b84e.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:53:12.1414343\u002B00:00",
+    "size": "66 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "One Dark",
+      "Nano Editor Logo"
+    ],
+    "colors": [
+      "Blue",
+      "Purple"
+    ]
   }
 ]
