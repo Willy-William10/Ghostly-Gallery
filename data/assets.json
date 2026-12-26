@@ -8726,5 +8726,37 @@
     "colors": [
       "Blue"
     ]
+  },
+  {
+    "id": "85126f40-e8de-4c0d-93bb-eede1b6e966f",
+    "title": "Firewatch Sunset 05",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/firewatch-sunset-05-85126f40.png",
+    "preview": "assets/wallpapers/firewatch-sunset-05-85126f40.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:22:47.6840168\u002B00:00",
+    "size": "100 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Firewatch Sunset 05"
+    ],
+    "colors": [
+      "Blue",
+      "Green",
+      "Yellow",
+      "Orange"
+    ]
   }
 ]
