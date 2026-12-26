@@ -10773,5 +10773,34 @@
       "Blue",
       "Cyan"
     ]
+  },
+  {
+    "id": "5eb177cc-05b1-478b-a572-3ffd657f9ef1",
+    "title": "Openbsd",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/openbsd-5eb177cc.png",
+    "preview": "assets/wallpapers/openbsd-5eb177cc.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:29:26.4879054\u002B00:00",
+    "size": "347 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Openbsd"
+    ],
+    "colors": [
+      "Blue"
+    ]
   }
 ]
