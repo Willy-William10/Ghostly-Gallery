@@ -8514,5 +8514,37 @@
       "Pink",
       "Gray"
     ]
+  },
+  {
+    "id": "e21f8fd5-684e-4b3a-a72a-14fa40a2978e",
+    "title": "Desert Rock Formation 01",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/desert-rock-formation-01-e21f8fd5.png",
+    "preview": "assets/wallpapers/desert-rock-formation-01-e21f8fd5.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:22:02.9652906\u002B00:00",
+    "size": "620 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Desert Rock Formation 01"
+    ],
+    "colors": [
+      "Cyan",
+      "White",
+      "Blue",
+      "Gray"
+    ]
   }
 ]
