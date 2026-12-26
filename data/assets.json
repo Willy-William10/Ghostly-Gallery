@@ -9106,5 +9106,37 @@
       "Pink",
       "Gray"
     ]
+  },
+  {
+    "id": "ec84b10d-5210-4962-a3fe-a82a46b0be93",
+    "title": "Rocket",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Space",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/rocket-ec84b10d.png",
+    "preview": "assets/wallpapers/rocket-ec84b10d.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:24:08.6657273\u002B00:00",
+    "size": "58 KB",
+    "tags": [
+      "Wallpaper",
+      "Space",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Rocket"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Green",
+      "Yellow"
+    ]
   }
 ]
