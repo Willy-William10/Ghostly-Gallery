@@ -3682,5 +3682,37 @@
       "Pink",
       "Red"
     ]
+  },
+  {
+    "id": "65583f43-18b7-4202-ad13-e5c857491b50",
+    "title": "Fantasy Guardian",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Fantasy",
+    "style": "Fantasy",
+    "state": "static",
+    "file": "assets/wallpapers/fantasy-guardian-65583f43.png",
+    "preview": "assets/wallpapers/fantasy-guardian-65583f43.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:56:25.3824192\u002B00:00",
+    "size": "1.5 MB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Fantasy",
+      "Static",
+      "One Dark",
+      "Fantasy Guardian"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Cyan",
+      "Green"
+    ]
   }
 ]
