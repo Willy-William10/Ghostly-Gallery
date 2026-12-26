@@ -14557,5 +14557,37 @@
       "White",
       "Silver"
     ]
+  },
+  {
+    "id": "2fe5293f-feb9-4eaf-a5a2-9112f7ff552b",
+    "title": "Gray Spaceship",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Space",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/gray-spaceship-2fe5293f.png",
+    "preview": "assets/wallpapers/gray-spaceship-2fe5293f.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:40:22.8308564\u002B00:00",
+    "size": "303 KB",
+    "tags": [
+      "Wallpaper",
+      "Space",
+      "Photography",
+      "Static",
+      "Nord",
+      "Gray Spaceship"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Yellow",
+      "Cyan"
+    ]
   }
 ]
