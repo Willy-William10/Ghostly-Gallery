@@ -841,5 +841,36 @@
       "Blue",
       "Gray"
     ]
+  },
+  {
+    "id": "cbaef5e6-0120-4532-85f3-ef81d74c1a73",
+    "title": "Linux Mint Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/linux-mint-logo-cbaef5e6.png",
+    "preview": "assets/wallpapers/linux-mint-logo-cbaef5e6.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:45:43.8786396\u002B00:00",
+    "size": "42 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "One Dark",
+      "Linux Mint Logo"
+    ],
+    "colors": [
+      "Blue",
+      "Green",
+      "Gray"
+    ]
   }
 ]
