@@ -1493,5 +1493,37 @@
       "Pink",
       "Gray"
     ]
+  },
+  {
+    "id": "4acf4a77-947f-4122-b5ef-c0bfb385171b",
+    "title": "Ocean Waves",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/ocean-waves-4acf4a77.jpg",
+    "preview": "assets/wallpapers/ocean-waves-4acf4a77.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:50:40.5537152\u002B00:00",
+    "size": "656 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Ocean Waves"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Cyan",
+      "Black"
+    ]
   }
 ]
