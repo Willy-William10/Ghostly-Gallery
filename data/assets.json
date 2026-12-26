@@ -10056,5 +10056,34 @@
       "Pink",
       "Red"
     ]
+  },
+  {
+    "id": "0a058b23-5683-45aa-9c86-dfa3c7b01b00",
+    "title": "Elementaryos",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/elementaryos-0a058b23.png",
+    "preview": "assets/wallpapers/elementaryos-0a058b23.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:27:20.8499121\u002B00:00",
+    "size": "12 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Elementaryos"
+    ],
+    "colors": [
+      "Blue"
+    ]
   }
 ]
