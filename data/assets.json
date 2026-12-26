@@ -15756,5 +15756,37 @@
       "Pink",
       "Red"
     ]
+  },
+  {
+    "id": "77abca7d-5de4-4113-a98b-7cd69f27e482",
+    "title": "Moonlit Tree",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Nature",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/moonlit-tree-77abca7d.png",
+    "preview": "assets/wallpapers/moonlit-tree-77abca7d.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:46:50.2276377\u002B00:00",
+    "size": "4.4 MB",
+    "tags": [
+      "Wallpaper",
+      "Nature",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Moonlit Tree"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Yellow",
+      "Cyan"
+    ]
   }
 ]
