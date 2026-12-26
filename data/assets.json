@@ -11766,5 +11766,35 @@
       "Gray",
       "Orange"
     ]
+  },
+  {
+    "id": "2e8fdf1d-ba6f-4f49-8e49-72cd2bac4855",
+    "title": "Pixel Moon",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Space",
+    "aesthetic": "Pixel Art",
+    "style": "Pixel Art",
+    "state": "static",
+    "file": "assets/wallpapers/pixel-moon-2e8fdf1d.png",
+    "preview": "assets/wallpapers/pixel-moon-2e8fdf1d.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:32:08.2547648\u002B00:00",
+    "size": "46 KB",
+    "tags": [
+      "Wallpaper",
+      "Space",
+      "Pixel Art",
+      "Static",
+      "Nord",
+      "Pixel Moon"
+    ],
+    "colors": [
+      "Blue",
+      "Gray"
+    ]
   }
 ]
