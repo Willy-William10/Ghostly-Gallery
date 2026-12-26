@@ -17078,5 +17078,37 @@
       "Pink",
       "Purple"
     ]
+  },
+  {
+    "id": "3b0edfc1-4c4b-45fc-bc9b-f870538b1d3e",
+    "title": "Bratislava City at Night",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/bratislava-city-at-night-3b0edfc1.png",
+    "preview": "assets/wallpapers/bratislava-city-at-night-3b0edfc1.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:56:00.0918121\u002B00:00",
+    "size": "5.5 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Bratislava City at Night"
+    ],
+    "colors": [
+      "Blue",
+      "White",
+      "Gray",
+      "Purple"
+    ]
   }
 ]
