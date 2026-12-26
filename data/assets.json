@@ -10117,5 +10117,37 @@
       "Red",
       "Purple"
     ]
+  },
+  {
+    "id": "b19d2992-1807-411d-a14a-9064686fbe1b",
+    "title": "EndeavourOS Space Wallpaper 02",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/endeavouros-space-wallpaper-02-b19d2992.png",
+    "preview": "assets/wallpapers/endeavouros-space-wallpaper-02-b19d2992.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:27:36.8917347\u002B00:00",
+    "size": "1.2 MB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Nord",
+      "EndeavourOS Space Wallpaper 02"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "White",
+      "Gray"
+    ]
   }
 ]
