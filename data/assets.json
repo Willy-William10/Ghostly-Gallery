@@ -12709,5 +12709,37 @@
       "Gray",
       "Pink"
     ]
+  },
+  {
+    "id": "d73e82c8-3865-43e7-a39e-2004ab2f3f4b",
+    "title": "Watercolor Hills 01",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/watercolor-hills-01-d73e82c8.png",
+    "preview": "assets/wallpapers/watercolor-hills-01-d73e82c8.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:34:51.6046549\u002B00:00",
+    "size": "317 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Watercolor Hills 01"
+    ],
+    "colors": [
+      "White",
+      "Blue",
+      "Cyan",
+      "Teal"
+    ]
   }
 ]
