@@ -14401,5 +14401,37 @@
       "Pink",
       "Purple"
     ]
+  },
+  {
+    "id": "6c072e25-baba-4eb9-a46a-743d39d4e6f3",
+    "title": "Formula Racing Car",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Sports",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/formula-racing-car-6c072e25.png",
+    "preview": "assets/wallpapers/formula-racing-car-6c072e25.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:39:58.5571453\u002B00:00",
+    "size": "1.3 MB",
+    "tags": [
+      "Wallpaper",
+      "Sports",
+      "Photography",
+      "Static",
+      "Nord",
+      "Formula Racing Car"
+    ],
+    "colors": [
+      "Cyan",
+      "Blue",
+      "Red",
+      "Gray"
+    ]
   }
 ]
