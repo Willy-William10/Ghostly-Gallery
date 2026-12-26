@@ -16669,5 +16669,35 @@
       "Cyan",
       "Red"
     ]
+  },
+  {
+    "id": "65b364b6-ebc8-4a8b-9060-430ae5fc2edf",
+    "title": "Small Planet in Space",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Space",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/small-planet-in-space-65b364b6.png",
+    "preview": "assets/wallpapers/small-planet-in-space-65b364b6.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:53:08.3666998\u002B00:00",
+    "size": "157 KB",
+    "tags": [
+      "Wallpaper",
+      "Space",
+      "Photography",
+      "Static",
+      "Nord",
+      "Small Planet in Space"
+    ],
+    "colors": [
+      "Blue",
+      "Gray"
+    ]
   }
 ]
