@@ -13518,5 +13518,37 @@
       "Orange",
       "Yellow"
     ]
+  },
+  {
+    "id": "d4f1ad61-464d-40f9-a33b-55195f4faa25",
+    "title": "Chrome OS Greens 1",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Minimal",
+    "style": "Minimal",
+    "state": "static",
+    "file": "assets/wallpapers/chrome-os-greens-1-d4f1ad61.png",
+    "preview": "assets/wallpapers/chrome-os-greens-1-d4f1ad61.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:37:17.2626142\u002B00:00",
+    "size": "141 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Minimal",
+      "Static",
+      "Nord",
+      "Chrome OS Greens 1"
+    ],
+    "colors": [
+      "Green",
+      "Teal",
+      "White",
+      "Blue"
+    ]
   }
 ]
