@@ -14247,5 +14247,34 @@
     "colors": [
       "Blue"
     ]
+  },
+  {
+    "id": "8cdc9aab-5ea1-4bdd-b9f2-85cf82ec5691",
+    "title": "Windows 11 Wallpaper",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/windows-11-wallpaper-8cdc9aab.png",
+    "preview": "assets/wallpapers/windows-11-wallpaper-8cdc9aab.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:39:32.1283770\u002B00:00",
+    "size": "4 MB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "Nord",
+      "Windows 11 Wallpaper"
+    ],
+    "colors": [
+      "Blue"
+    ]
   }
 ]
