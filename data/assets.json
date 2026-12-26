@@ -15661,5 +15661,36 @@
       "Blue",
       "White"
     ]
+  },
+  {
+    "id": "3edbf490-2a2f-4b8c-a445-d3cbc6f3b8be",
+    "title": "Lunar Surface",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Space",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/lunar-surface-3edbf490.png",
+    "preview": "assets/wallpapers/lunar-surface-3edbf490.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:46:08.8213342\u002B00:00",
+    "size": "781 KB",
+    "tags": [
+      "Wallpaper",
+      "Space",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Lunar Surface"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Silver"
+    ]
   }
 ]
