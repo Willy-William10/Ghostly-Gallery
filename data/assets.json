@@ -16824,5 +16824,37 @@
       "Blue",
       "Gray"
     ]
+  },
+  {
+    "id": "4509ad58-26e8-4676-b301-8338cce2b613",
+    "title": "Sports Car in a Garage",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/sports-car-in-a-garage-4509ad58.png",
+    "preview": "assets/wallpapers/sports-car-in-a-garage-4509ad58.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:54:02.7633834\u002B00:00",
+    "size": "8.9 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Sports Car in a Garage"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Cyan",
+      "Pink"
+    ]
   }
 ]
