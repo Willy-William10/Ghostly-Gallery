@@ -2157,5 +2157,37 @@
       "Cyan",
       "Silver"
     ]
+  },
+  {
+    "id": "fadb931b-e3c5-4b93-887d-ab247c7aba55",
+    "title": "Firefox Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/firefox-logo-fadb931b.png",
+    "preview": "assets/wallpapers/firefox-logo-fadb931b.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:52:50.5304050\u002B00:00",
+    "size": "38 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "One Dark",
+      "Firefox Logo"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Pink",
+      "Orange"
+    ]
   }
 ]
