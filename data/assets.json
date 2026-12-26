@@ -14337,5 +14337,37 @@
       "Pink",
       "Orange"
     ]
+  },
+  {
+    "id": "0bc4c000-f361-4f93-a300-d4cc367309bc",
+    "title": "Container ship",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/container-ship-0bc4c000.png",
+    "preview": "assets/wallpapers/container-ship-0bc4c000.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:39:47.6882535\u002B00:00",
+    "size": "499 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Container ship"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "White",
+      "Red"
+    ]
   }
 ]
