@@ -12015,5 +12015,37 @@
       "White",
       "Orange"
     ]
+  },
+  {
+    "id": "4ad7c637-da66-45ec-b543-e447c30b0f7a",
+    "title": "Chrome OS Fire 2",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Minimal",
+    "style": "Minimal",
+    "state": "static",
+    "file": "assets/wallpapers/chrome-os-fire-2-4ad7c637.png",
+    "preview": "assets/wallpapers/chrome-os-fire-2-4ad7c637.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:32:56.4013040\u002B00:00",
+    "size": "82 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Minimal",
+      "Static",
+      "Nord",
+      "Chrome OS Fire 2"
+    ],
+    "colors": [
+      "Red",
+      "Blue",
+      "Orange",
+      "Yellow"
+    ]
   }
 ]
