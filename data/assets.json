@@ -2253,5 +2253,35 @@
       "Green",
       "Red"
     ]
+  },
+  {
+    "id": "e0167e26-1df2-42fb-8274-46ffe3b29d21",
+    "title": "Inkscape Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/inkscape-logo-e0167e26.png",
+    "preview": "assets/wallpapers/inkscape-logo-e0167e26.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:53:05.2482241\u002B00:00",
+    "size": "50 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "One Dark",
+      "Inkscape Logo"
+    ],
+    "colors": [
+      "Blue",
+      "Gray"
+    ]
   }
 ]
