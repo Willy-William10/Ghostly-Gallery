@@ -16004,5 +16004,37 @@
       "Gray",
       "Purple"
     ]
+  },
+  {
+    "id": "88e9024c-93c4-466e-8fcf-8c50ad2f8ce1",
+    "title": "Night City Interior",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/night-city-interior-88e9024c.png",
+    "preview": "assets/wallpapers/night-city-interior-88e9024c.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:48:22.7225545\u002B00:00",
+    "size": "610 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Night City Interior"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Pink",
+      "Purple"
+    ]
   }
 ]
