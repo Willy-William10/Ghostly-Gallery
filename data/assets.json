@@ -16446,5 +16446,37 @@
       "Red",
       "Purple"
     ]
+  },
+  {
+    "id": "e3aba323-9a48-4549-8793-5e2642ff951f",
+    "title": "Red Sports Car",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/red-sports-car-e3aba323.png",
+    "preview": "assets/wallpapers/red-sports-car-e3aba323.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:51:01.1694278\u002B00:00",
+    "size": "7.4 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Red Sports Car"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "Gray",
+      "Red"
+    ]
   }
 ]
