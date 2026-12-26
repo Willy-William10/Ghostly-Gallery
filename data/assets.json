@@ -16414,5 +16414,37 @@
       "Red",
       "Pink"
     ]
+  },
+  {
+    "id": "7ecd98fb-6fe1-49d4-a786-e7a279f9ee4d",
+    "title": "Red Calligraphy",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/red-calligraphy-7ecd98fb.png",
+    "preview": "assets/wallpapers/red-calligraphy-7ecd98fb.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:50:43.2474681\u002B00:00",
+    "size": "48 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Red Calligraphy"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "Red",
+      "Purple"
+    ]
   }
 ]
