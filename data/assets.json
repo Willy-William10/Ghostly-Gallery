@@ -3203,5 +3203,37 @@
       "Blue",
       "Purple"
     ]
+  },
+  {
+    "id": "f64ede8b-5fa1-462c-b038-0a8a92798409",
+    "title": "Nintendo 64 Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Gaming",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/nintendo-64-logo-f64ede8b.webp",
+    "preview": "assets/wallpapers/nintendo-64-logo-f64ede8b.webp",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:55:10.6670461\u002B00:00",
+    "size": "35 KB",
+    "tags": [
+      "Wallpaper",
+      "Gaming",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Nintendo 64 Logo"
+    ],
+    "colors": [
+      "Blue",
+      "Green",
+      "Gray",
+      "Cyan"
+    ]
   }
 ]
