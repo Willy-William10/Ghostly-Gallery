@@ -1151,5 +1151,36 @@
       "Orange",
       "Pink"
     ]
+  },
+  {
+    "id": "c180514d-d95a-4123-90f4-aadf75aff4fc",
+    "title": "Void Linux Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/void-linux-logo-c180514d.png",
+    "preview": "assets/wallpapers/void-linux-logo-c180514d.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:46:23.6688750\u002B00:00",
+    "size": "80 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "One Dark",
+      "Void Linux Logo"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "Gray"
+    ]
   }
 ]
