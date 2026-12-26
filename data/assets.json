@@ -3808,5 +3808,35 @@
       "Blue",
       "Gray"
     ]
+  },
+  {
+    "id": "bd59997b-1a42-4b6d-9b54-037b707963bf",
+    "title": "NVIDIA Aqua Protest Wallpaper",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Minimal",
+    "style": "Minimal",
+    "state": "static",
+    "file": "assets/wallpapers/nvidia-aqua-protest-wallpaper-bd59997b.png",
+    "preview": "assets/wallpapers/nvidia-aqua-protest-wallpaper-bd59997b.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:56:42.1725650\u002B00:00",
+    "size": "26 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Minimal",
+      "Static",
+      "One Dark",
+      "NVIDIA Aqua Protest Wallpaper"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan"
+    ]
   }
 ]
