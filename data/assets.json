@@ -872,5 +872,35 @@
       "Green",
       "Gray"
     ]
+  },
+  {
+    "id": "a3bb748a-7a0b-4b1c-83bd-8cc2a62cf2a5",
+    "title": "Manjaro Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/manjaro-logo-a3bb748a.png",
+    "preview": "assets/wallpapers/manjaro-logo-a3bb748a.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:45:47.8264359\u002B00:00",
+    "size": "34 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "One Dark",
+      "Manjaro Logo"
+    ],
+    "colors": [
+      "Blue",
+      "Green"
+    ]
   }
 ]
