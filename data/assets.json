@@ -6166,5 +6166,37 @@
     "colors": [
       "Blue"
     ]
+  },
+  {
+    "id": "b66d4983-e69f-4bc1-8659-7bd25f864383",
+    "title": "Nord arctic fox",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/nord-arctic-fox-b66d4983.png",
+    "preview": "assets/wallpapers/nord-arctic-fox-b66d4983.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:15:10.2800992\u002B00:00",
+    "size": "116 KB",
+    "tags": [
+      "Wallpaper",
+      "Animals",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Nord arctic fox"
+    ],
+    "colors": [
+      "Blue",
+      "White",
+      "Gray",
+      "Silver"
+    ]
   }
 ]
