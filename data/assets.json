@@ -1087,5 +1087,37 @@
       "Gray",
       "Yellow"
     ]
+  },
+  {
+    "id": "147c6fcd-cabe-448d-bcaa-139375a96e7c",
+    "title": "Red Hat Enterprise Linux Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/red-hat-enterprise-linux-logo-147c6fcd.png",
+    "preview": "assets/wallpapers/red-hat-enterprise-linux-logo-147c6fcd.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:46:14.2856619\u002B00:00",
+    "size": "53 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "One Dark",
+      "Red Hat Enterprise Linux Logo"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Pink",
+      "Purple"
+    ]
   }
 ]
