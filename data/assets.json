@@ -17460,5 +17460,37 @@
       "Cyan",
       "Gray"
     ]
+  },
+  {
+    "id": "5db29db4-4828-4105-b474-4e26132b2e6b",
+    "title": "Tokyo Street at Night 01",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/tokyo-street-at-night-01-5db29db4.png",
+    "preview": "assets/wallpapers/tokyo-street-at-night-01-5db29db4.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:57:24.2691333\u002B00:00",
+    "size": "1.2 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Tokyo Street at Night 01"
+    ],
+    "colors": [
+      "Red",
+      "Orange",
+      "Pink",
+      "Blue"
+    ]
   }
 ]
