@@ -3522,5 +3522,37 @@
       "Cyan",
       "Purple"
     ]
+  },
+  {
+    "id": "cc2d1a38-757c-4eae-bfa0-2244e941c70b",
+    "title": "Warm Neon City",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/warm-neon-city-cc2d1a38.png",
+    "preview": "assets/wallpapers/warm-neon-city-cc2d1a38.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:56:03.2873296\u002B00:00",
+    "size": "1.3 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Warm Neon City"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Gray",
+      "Pink"
+    ]
   }
 ]
