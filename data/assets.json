@@ -17365,5 +17365,37 @@
       "Purple",
       "Gray"
     ]
+  },
+  {
+    "id": "d09e4f59-357f-449b-84a0-3cf8e6b3a5b5",
+    "title": "Pixel City at Night",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Pixel Art",
+    "style": "Pixel Art",
+    "state": "static",
+    "file": "assets/wallpapers/pixel-city-at-night-d09e4f59.png",
+    "preview": "assets/wallpapers/pixel-city-at-night-d09e4f59.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:56:59.2519621\u002B00:00",
+    "size": "24 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Pixel Art",
+      "Static",
+      "Nord",
+      "Pixel City at Night"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Gray",
+      "Orange"
+    ]
   }
 ]
