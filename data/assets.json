@@ -1557,5 +1557,35 @@
       "Red",
       "Cyan"
     ]
+  },
+  {
+    "id": "b419102e-5931-4a89-bc0b-0ad01e38ef2c",
+    "title": "QR Code Wallpaper",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Minimal",
+    "style": "Minimal",
+    "state": "static",
+    "file": "assets/wallpapers/qr-code-wallpaper-b419102e.png",
+    "preview": "assets/wallpapers/qr-code-wallpaper-b419102e.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:50:48.9791635\u002B00:00",
+    "size": "13 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Minimal",
+      "Static",
+      "One Dark",
+      "QR Code Wallpaper"
+    ],
+    "colors": [
+      "Blue",
+      "Purple"
+    ]
   }
 ]
