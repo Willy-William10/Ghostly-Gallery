@@ -1901,5 +1901,37 @@
       "Gray",
       "Cyan"
     ]
+  },
+  {
+    "id": "a11df43e-93ac-4601-b811-38f4dfa478f7",
+    "title": "Mountain Lake",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/mountain-lake-a11df43e.jpeg",
+    "preview": "assets/wallpapers/mountain-lake-a11df43e.jpeg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:52:05.5674951\u002B00:00",
+    "size": "428 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Mountain Lake"
+    ],
+    "colors": [
+      "Cyan",
+      "Blue",
+      "Gray",
+      "Green"
+    ]
   }
 ]
