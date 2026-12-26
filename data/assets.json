@@ -9170,5 +9170,37 @@
       "Gray",
       "White"
     ]
+  },
+  {
+    "id": "750d06e6-da90-42df-b5eb-a7b4366fb798",
+    "title": "Rocky Valley 02",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/rocky-valley-02-750d06e6.png",
+    "preview": "assets/wallpapers/rocky-valley-02-750d06e6.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:24:32.2551814\u002B00:00",
+    "size": "889 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Rocky Valley 02"
+    ],
+    "colors": [
+      "Blue",
+      "White",
+      "Purple",
+      "Pink"
+    ]
   }
 ]
