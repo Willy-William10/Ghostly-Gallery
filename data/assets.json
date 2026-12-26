@@ -5948,5 +5948,36 @@
       "Yellow",
       "Teal"
     ]
+  },
+  {
+    "id": "a1e339b4-37a4-4e96-b0a1-6a114711504f",
+    "title": "Lakeside Deer 06",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/lakeside-deer-06-a1e339b4.png",
+    "preview": "assets/wallpapers/lakeside-deer-06-a1e339b4.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:14:45.2861714\u002B00:00",
+    "size": "90 KB",
+    "tags": [
+      "Wallpaper",
+      "Animals",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Lakeside Deer 06"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "White"
+    ]
   }
 ]
