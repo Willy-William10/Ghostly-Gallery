@@ -10924,5 +10924,37 @@
     "colors": [
       "Blue"
     ]
+  },
+  {
+    "id": "92163b9d-7b5a-4bad-a589-9bc123ae1af1",
+    "title": "Pastel Sunrise Landscape",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/pastel-sunrise-landscape-92163b9d.png",
+    "preview": "assets/wallpapers/pastel-sunrise-landscape-92163b9d.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:29:47.8874289\u002B00:00",
+    "size": "65 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Pastel Sunrise Landscape"
+    ],
+    "colors": [
+      "Yellow",
+      "Red",
+      "Orange",
+      "White"
+    ]
   }
 ]
