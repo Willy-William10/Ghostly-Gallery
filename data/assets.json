@@ -9898,5 +9898,37 @@
       "Pink",
       "Purple"
     ]
+  },
+  {
+    "id": "6963b7c8-f4d8-4bb6-827b-5bc7f2aa3de7",
+    "title": "Chrome OS Yellows 1",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Minimal",
+    "style": "Minimal",
+    "state": "static",
+    "file": "assets/wallpapers/chrome-os-yellows-1-6963b7c8.png",
+    "preview": "assets/wallpapers/chrome-os-yellows-1-6963b7c8.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:26:55.1628681\u002B00:00",
+    "size": "62 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Minimal",
+      "Static",
+      "Nord",
+      "Chrome OS Yellows 1"
+    ],
+    "colors": [
+      "Yellow",
+      "Orange",
+      "White",
+      "Green"
+    ]
   }
 ]
