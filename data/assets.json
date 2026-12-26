@@ -16510,5 +16510,37 @@
       "Pink",
       "Purple"
     ]
+  },
+  {
+    "id": "71b96d95-919f-42f1-be54-6381e36d4c34",
+    "title": "Retro Blaster Icon",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Abstract",
+    "aesthetic": "Geometric",
+    "style": "Geometric",
+    "state": "static",
+    "file": "assets/wallpapers/retro-blaster-icon-71b96d95.png",
+    "preview": "assets/wallpapers/retro-blaster-icon-71b96d95.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:51:15.9648024\u002B00:00",
+    "size": "70 KB",
+    "tags": [
+      "Wallpaper",
+      "Abstract",
+      "Geometric",
+      "Static",
+      "Nord",
+      "Retro Blaster Icon"
+    ],
+    "colors": [
+      "Pink",
+      "Gray",
+      "Blue",
+      "Red"
+    ]
   }
 ]
