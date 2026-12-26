@@ -5756,5 +5756,37 @@
     "colors": [
       "Blue"
     ]
+  },
+  {
+    "id": "8fe5015b-f05f-4bdf-a028-0410eb69b4b6",
+    "title": "Lakeside Deer 01 2",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/lakeside-deer-01-2-8fe5015b.png",
+    "preview": "assets/wallpapers/lakeside-deer-01-2-8fe5015b.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:14:23.4208513\u002B00:00",
+    "size": "490 KB",
+    "tags": [
+      "Wallpaper",
+      "Animals",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Lakeside Deer 01 2"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "White",
+      "Yellow"
+    ]
   }
 ]
