@@ -8195,5 +8195,37 @@
       "Cyan",
       "White"
     ]
+  },
+  {
+    "id": "de7390a2-6979-4cbd-8474-d38291ec8cfc",
+    "title": "Straw Hat Pirates",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/straw-hat-pirates-de7390a2.png",
+    "preview": "assets/wallpapers/straw-hat-pirates-de7390a2.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:20:17.9340255\u002B00:00",
+    "size": "31 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Straw Hat Pirates"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "White",
+      "Orange"
+    ]
   }
 ]
