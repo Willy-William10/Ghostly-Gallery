@@ -13838,5 +13838,37 @@
       "Orange",
       "Pink"
     ]
+  },
+  {
+    "id": "c719fa62-9624-4117-8274-9aefbd3aba12",
+    "title": "Circuit",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Minimal",
+    "style": "Minimal",
+    "state": "static",
+    "file": "assets/wallpapers/circuit-c719fa62.png",
+    "preview": "assets/wallpapers/circuit-c719fa62.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:38:08.7953758\u002B00:00",
+    "size": "3.8 MB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Minimal",
+      "Static",
+      "Nord",
+      "Circuit"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Red",
+      "Orange"
+    ]
   }
 ]
