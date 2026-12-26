@@ -3394,5 +3394,37 @@
       "Purple",
       "Red"
     ]
+  },
+  {
+    "id": "f96751f3-1894-4ae4-b232-8f3dbbfe22e3",
+    "title": "PlayStation Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Gaming",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/playstation-logo-f96751f3.webp",
+    "preview": "assets/wallpapers/playstation-logo-f96751f3.webp",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:55:44.6571373\u002B00:00",
+    "size": "31 KB",
+    "tags": [
+      "Wallpaper",
+      "Gaming",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "PlayStation Logo"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Cyan",
+      "Pink"
+    ]
   }
 ]
