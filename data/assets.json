@@ -12175,5 +12175,37 @@
       "Pink",
       "Purple"
     ]
+  },
+  {
+    "id": "0d3424fc-7d26-4443-b7f9-17a5067d7614",
+    "title": "City at Evening",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/city-at-evening-0d3424fc.png",
+    "preview": "assets/wallpapers/city-at-evening-0d3424fc.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:33:24.1430768\u002B00:00",
+    "size": "3.6 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Nord",
+      "City at Evening"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "Purple",
+      "Red"
+    ]
   }
 ]
