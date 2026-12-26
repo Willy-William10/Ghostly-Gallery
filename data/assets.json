@@ -12549,5 +12549,37 @@
       "Orange",
       "White"
     ]
+  },
+  {
+    "id": "8bd3970e-25f6-41c2-a509-be5e1eca6ac1",
+    "title": "Rainy City Street",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/rainy-city-street-8bd3970e.png",
+    "preview": "assets/wallpapers/rainy-city-street-8bd3970e.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:34:22.9355431\u002B00:00",
+    "size": "2.7 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Rainy City Street"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "Gray",
+      "Purple"
+    ]
   }
 ]
