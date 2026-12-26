@@ -9674,5 +9674,37 @@
       "White",
       "Blue"
     ]
+  },
+  {
+    "id": "1c3683ee-581d-4066-917c-c73765b8be9d",
+    "title": "Chrome OS Greens 2",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Minimal",
+    "style": "Minimal",
+    "state": "static",
+    "file": "assets/wallpapers/chrome-os-greens-2-1c3683ee.png",
+    "preview": "assets/wallpapers/chrome-os-greens-2-1c3683ee.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:26:12.8609851\u002B00:00",
+    "size": "139 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Minimal",
+      "Static",
+      "Nord",
+      "Chrome OS Greens 2"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Pink",
+      "Gray"
+    ]
   }
 ]
