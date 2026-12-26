@@ -13422,5 +13422,37 @@
       "Red",
       "Orange"
     ]
+  },
+  {
+    "id": "9e8d1381-fe16-4593-acfd-81c343e21f0a",
+    "title": "Chrome OS Earth 2",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Minimal",
+    "style": "Minimal",
+    "state": "static",
+    "file": "assets/wallpapers/chrome-os-earth-2-9e8d1381.png",
+    "preview": "assets/wallpapers/chrome-os-earth-2-9e8d1381.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:37:03.7214118\u002B00:00",
+    "size": "87 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Minimal",
+      "Static",
+      "Nord",
+      "Chrome OS Earth 2"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Pink",
+      "Orange"
+    ]
   }
 ]
