@@ -15407,5 +15407,37 @@
       "Blue",
       "Purple"
     ]
+  },
+  {
+    "id": "e558f3cd-0955-4524-acf4-5a6a3f878cbc",
+    "title": "HP Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/hp-logo-e558f3cd.png",
+    "preview": "assets/wallpapers/hp-logo-e558f3cd.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:44:46.4330013\u002B00:00",
+    "size": "44 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "Nord",
+      "HP Logo"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "White",
+      "Silver"
+    ]
   }
 ]
