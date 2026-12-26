@@ -5230,5 +5230,37 @@
       "Blue",
       "Cyan"
     ]
+  },
+  {
+    "id": "cc3d3eea-12fd-4e4a-a378-f790831afbe4",
+    "title": "Nordic obsession",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Abstract",
+    "aesthetic": "Geometric",
+    "style": "Geometric",
+    "state": "static",
+    "file": "assets/wallpapers/nordic-obsession-cc3d3eea.png",
+    "preview": "assets/wallpapers/nordic-obsession-cc3d3eea.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:13:06.1346634\u002B00:00",
+    "size": "149 KB",
+    "tags": [
+      "Wallpaper",
+      "Abstract",
+      "Geometric",
+      "Static",
+      "Nord",
+      "Nordic obsession"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "Pink",
+      "Orange"
+    ]
   }
 ]
