@@ -16637,5 +16637,37 @@
       "Cyan",
       "Gray"
     ]
+  },
+  {
+    "id": "e2427591-7412-4a56-bb5a-34ac4e937d64",
+    "title": "Shibuya Crossing at Night",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/shibuya-crossing-at-night-e2427591.png",
+    "preview": "assets/wallpapers/shibuya-crossing-at-night-e2427591.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:53:02.8345771\u002B00:00",
+    "size": "13.5 MB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Shibuya Crossing at Night"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Cyan",
+      "Red"
+    ]
   }
 ]
