@@ -6230,5 +6230,35 @@
       "Orange",
       "Red"
     ]
+  },
+  {
+    "id": "cfd96d84-fedc-495f-8cd9-0399a3a29d5d",
+    "title": "Wild Fish Illustration",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/wild-fish-illustration-cfd96d84.png",
+    "preview": "assets/wallpapers/wild-fish-illustration-cfd96d84.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:15:19.7693904\u002B00:00",
+    "size": "32 KB",
+    "tags": [
+      "Wallpaper",
+      "Animals",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Wild Fish Illustration"
+    ],
+    "colors": [
+      "Blue",
+      "Gray"
+    ]
   }
 ]
