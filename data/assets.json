@@ -6478,5 +6478,36 @@
       "Pink",
       "Purple"
     ]
+  },
+  {
+    "id": "5c10311b-b10c-4b7a-bc17-32f573cb8f66",
+    "title": "Anime Girls with a Gun",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-girls-with-a-gun-5c10311b.png",
+    "preview": "assets/wallpapers/anime-girls-with-a-gun-5c10311b.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:15:58.4184364\u002B00:00",
+    "size": "446 KB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Nord",
+      "Anime Girls with a Gun"
+    ],
+    "colors": [
+      "Blue",
+      "White",
+      "Gray",
+      "Cyan"
+    ]
   }
 ]
