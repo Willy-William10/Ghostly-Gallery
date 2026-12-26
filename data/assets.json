@@ -7537,5 +7537,37 @@
       "Blue",
       "Gray"
     ]
+  },
+  {
+    "id": "c0ed13bc-c6dc-432b-a84f-3535dd84ff33",
+    "title": "Batman Silhouette",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/batman-silhouette-c0ed13bc.png",
+    "preview": "assets/wallpapers/batman-silhouette-c0ed13bc.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:18:31.3853490\u002B00:00",
+    "size": "197 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Batman Silhouette"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Gray",
+      "Pink"
+    ]
   }
 ]
