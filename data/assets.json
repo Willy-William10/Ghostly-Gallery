@@ -16856,5 +16856,37 @@
       "Cyan",
       "Pink"
     ]
+  },
+  {
+    "id": "5e8fb76c-d63b-4b92-ae40-a9e240e3218c",
+    "title": "Tokyo Shopfront",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/tokyo-shopfront-5e8fb76c.png",
+    "preview": "assets/wallpapers/tokyo-shopfront-5e8fb76c.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:54:13.5110477\u002B00:00",
+    "size": "3.7 MB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Tokyo Shopfront"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "Gray",
+      "Purple"
+    ]
   }
 ]
