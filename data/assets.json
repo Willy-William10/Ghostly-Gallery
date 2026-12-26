@@ -1746,5 +1746,37 @@
       "Gray",
       "Pink"
     ]
+  },
+  {
+    "id": "d952c4dd-56b0-4904-9311-f5153a9e44a3",
+    "title": "Autumn Forest",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Nature",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/autumn-forest-d952c4dd.jpg",
+    "preview": "assets/wallpapers/autumn-forest-d952c4dd.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:51:27.4631357\u002B00:00",
+    "size": "3.1 MB",
+    "tags": [
+      "Wallpaper",
+      "Nature",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Autumn Forest"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "Purple",
+      "Red"
+    ]
   }
 ]
