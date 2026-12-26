@@ -6260,5 +6260,35 @@
       "Blue",
       "Gray"
     ]
+  },
+  {
+    "id": "33a43ff3-214f-4ee0-bffd-8f779c6d2803",
+    "title": "Wolf Illustration",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/wolf-illustration-33a43ff3.png",
+    "preview": "assets/wallpapers/wolf-illustration-33a43ff3.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:15:24.4273551\u002B00:00",
+    "size": "12 KB",
+    "tags": [
+      "Wallpaper",
+      "Animals",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Wolf Illustration"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan"
+    ]
   }
 ]
