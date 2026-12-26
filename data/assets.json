@@ -9329,5 +9329,37 @@
       "Cyan",
       "Teal"
     ]
+  },
+  {
+    "id": "80c345ba-40c8-4f11-9e1c-63caa9492bf3",
+    "title": "Abstract Afternoon Wallpaper",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Abstract",
+    "aesthetic": "Geometric",
+    "style": "Geometric",
+    "state": "static",
+    "file": "assets/wallpapers/abstract-afternoon-wallpaper-80c345ba.png",
+    "preview": "assets/wallpapers/abstract-afternoon-wallpaper-80c345ba.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:25:05.2360241\u002B00:00",
+    "size": "68 KB",
+    "tags": [
+      "Wallpaper",
+      "Abstract",
+      "Geometric",
+      "Static",
+      "Nord",
+      "Abstract Afternoon Wallpaper"
+    ],
+    "colors": [
+      "Pink",
+      "Red",
+      "Blue",
+      "Cyan"
+    ]
   }
 ]
