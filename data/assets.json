@@ -13933,5 +13933,37 @@
       "Gray",
       "Purple"
     ]
+  },
+  {
+    "id": "6278a90b-8ae6-46ce-b46c-6c8264f1f5e8",
+    "title": "Formula One Button 2",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Sports",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/formula-one-button-2-6278a90b.jpg",
+    "preview": "assets/wallpapers/formula-one-button-2-6278a90b.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:38:26.0875772\u002B00:00",
+    "size": "455 KB",
+    "tags": [
+      "Wallpaper",
+      "Sports",
+      "Photography",
+      "Static",
+      "Nord",
+      "Formula One Button 2"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Silver",
+      "Pink"
+    ]
   }
 ]
