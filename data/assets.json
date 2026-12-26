@@ -8418,5 +8418,37 @@
       "Cyan",
       "Teal"
     ]
+  },
+  {
+    "id": "f0c1c5dd-7a6d-4edc-b047-0d98a68e38ef",
+    "title": "Lighthouse by the Sea",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/lighthouse-by-the-sea-f0c1c5dd.png",
+    "preview": "assets/wallpapers/lighthouse-by-the-sea-f0c1c5dd.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:21:17.4931703\u002B00:00",
+    "size": "3.8 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Photography",
+      "Static",
+      "Nord",
+      "Lighthouse by the Sea"
+    ],
+    "colors": [
+      "White",
+      "Blue",
+      "Cyan",
+      "Silver"
+    ]
   }
 ]
