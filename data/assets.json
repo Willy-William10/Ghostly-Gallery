@@ -4120,5 +4120,37 @@
       "Gray",
       "Red"
     ]
+  },
+  {
+    "id": "a4de048e-ebf2-44ef-a255-7f899ec29adf",
+    "title": "Quiet City Street",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/quiet-city-street-a4de048e.png",
+    "preview": "assets/wallpapers/quiet-city-street-a4de048e.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:57:22.6588306\u002B00:00",
+    "size": "276 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Quiet City Street"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Gray",
+      "Pink"
+    ]
   }
 ]
