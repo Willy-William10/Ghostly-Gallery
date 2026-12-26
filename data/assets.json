@@ -16762,5 +16762,37 @@
       "Gray",
       "Orange"
     ]
+  },
+  {
+    "id": "bf6f36e8-58ec-4d25-bb17-5e459d721934",
+    "title": "Soup Bowl Illustration",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/soup-bowl-illustration-bf6f36e8.png",
+    "preview": "assets/wallpapers/soup-bowl-illustration-bf6f36e8.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:53:36.8290508\u002B00:00",
+    "size": "349 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Soup Bowl Illustration"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Red",
+      "Pink"
+    ]
   }
 ]
