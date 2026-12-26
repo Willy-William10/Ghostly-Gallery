@@ -1997,5 +1997,37 @@
       "Blue",
       "Red"
     ]
+  },
+  {
+    "id": "6a8527e2-021f-4202-817d-ca399561a630",
+    "title": "Sea from Above",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/sea-from-above-6a8527e2.jpg",
+    "preview": "assets/wallpapers/sea-from-above-6a8527e2.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:52:29.5318689\u002B00:00",
+    "size": "782 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Sea from Above"
+    ],
+    "colors": [
+      "Gray",
+      "Blue",
+      "Cyan",
+      "Green"
+    ]
   }
 ]
