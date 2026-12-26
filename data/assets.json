@@ -1525,5 +1525,37 @@
       "Cyan",
       "Black"
     ]
+  },
+  {
+    "id": "4e7b9d9b-acf3-42ed-b5df-92b08ae131d5",
+    "title": "Outrun Wave",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Abstract",
+    "aesthetic": "Geometric",
+    "style": "Geometric",
+    "state": "static",
+    "file": "assets/wallpapers/outrun-wave-4e7b9d9b.png",
+    "preview": "assets/wallpapers/outrun-wave-4e7b9d9b.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:50:44.6142279\u002B00:00",
+    "size": "210 KB",
+    "tags": [
+      "Wallpaper",
+      "Abstract",
+      "Geometric",
+      "Static",
+      "One Dark",
+      "Outrun Wave"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Red",
+      "Cyan"
+    ]
   }
 ]
