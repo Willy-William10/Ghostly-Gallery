@@ -15850,5 +15850,34 @@
       "Cyan",
       "Gray"
     ]
+  },
+  {
+    "id": "cd5b430e-593f-4b08-9e64-0df521eaca71",
+    "title": "Mountain under Stars",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/mountain-under-stars-cd5b430e.png",
+    "preview": "assets/wallpapers/mountain-under-stars-cd5b430e.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:47:21.4948637\u002B00:00",
+    "size": "5.4 MB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Mountain under Stars"
+    ],
+    "colors": [
+      "Blue"
+    ]
   }
 ]
