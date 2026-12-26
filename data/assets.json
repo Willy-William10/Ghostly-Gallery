@@ -11329,5 +11329,37 @@
       "Blue",
       "Cyan"
     ]
+  },
+  {
+    "id": "91108c66-5f30-4af1-bc12-ba93a40966d2",
+    "title": "Mojave Desert Dynamic Wallpaper 04",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/mojave-desert-dynamic-wallpaper-04-91108c66.jpeg",
+    "preview": "assets/wallpapers/mojave-desert-dynamic-wallpaper-04-91108c66.jpeg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:30:52.2207000\u002B00:00",
+    "size": "1.2 MB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Mojave Desert Dynamic Wallpaper 04"
+    ],
+    "colors": [
+      "White",
+      "Orange",
+      "Red",
+      "Blue"
+    ]
   }
 ]
