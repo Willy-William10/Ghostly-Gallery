@@ -4663,5 +4663,37 @@
       "Teal",
       "Gray"
     ]
+  },
+  {
+    "id": "8ff57e26-eb49-4342-a5fa-19cc272f87ee",
+    "title": "Abstract Color Pattern 03",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Abstract",
+    "aesthetic": "Geometric",
+    "style": "Geometric",
+    "state": "static",
+    "file": "assets/wallpapers/abstract-color-pattern-03-8ff57e26.png",
+    "preview": "assets/wallpapers/abstract-color-pattern-03-8ff57e26.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:11:29.5028607\u002B00:00",
+    "size": "604 KB",
+    "tags": [
+      "Wallpaper",
+      "Abstract",
+      "Geometric",
+      "Static",
+      "Nord",
+      "Abstract Color Pattern 03"
+    ],
+    "colors": [
+      "White",
+      "Cyan",
+      "Silver",
+      "Teal"
+    ]
   }
 ]
