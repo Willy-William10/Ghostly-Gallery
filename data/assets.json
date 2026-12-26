@@ -14305,5 +14305,37 @@
     "colors": [
       "Blue"
     ]
+  },
+  {
+    "id": "f1b4bc0a-726c-4662-bf73-85c507cf0a01",
+    "title": "Car Interior",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/car-interior-f1b4bc0a.png",
+    "preview": "assets/wallpapers/car-interior-f1b4bc0a.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:39:42.2963719\u002B00:00",
+    "size": "831 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Car Interior"
+    ],
+    "colors": [
+      "Blue",
+      "Purple",
+      "Pink",
+      "Orange"
+    ]
   }
 ]
