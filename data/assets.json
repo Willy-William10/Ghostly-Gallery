@@ -4152,5 +4152,37 @@
       "Gray",
       "Pink"
     ]
+  },
+  {
+    "id": "ba80cace-97bd-4516-8b20-4a395871d8f8",
+    "title": "Tokyo at Night",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/tokyo-at-night-ba80cace.jpg",
+    "preview": "assets/wallpapers/tokyo-at-night-ba80cace.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:57:30.2648832\u002B00:00",
+    "size": "1 MB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Tokyo at Night"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Cyan",
+      "Red"
+    ]
   }
 ]
