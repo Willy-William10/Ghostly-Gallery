@@ -9074,5 +9074,37 @@
       "Orange",
       "Teal"
     ]
+  },
+  {
+    "id": "f00f58c5-300b-4c6c-aa94-d7325287cc02",
+    "title": "Painted Dunes 02",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/painted-dunes-02-f00f58c5.png",
+    "preview": "assets/wallpapers/painted-dunes-02-f00f58c5.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:24:02.9605966\u002B00:00",
+    "size": "1.9 MB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Painted Dunes 02"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Pink",
+      "Gray"
+    ]
   }
 ]
