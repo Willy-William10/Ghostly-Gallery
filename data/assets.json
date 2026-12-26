@@ -6698,5 +6698,37 @@
       "Orange",
       "Yellow"
     ]
+  },
+  {
+    "id": "82d267bd-cb8a-44aa-adf2-c4f300ea3244",
+    "title": "Girl with Headphones",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Music",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/girl-with-headphones-82d267bd.png",
+    "preview": "assets/wallpapers/girl-with-headphones-82d267bd.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:16:30.5892060\u002B00:00",
+    "size": "634 KB",
+    "tags": [
+      "Wallpaper",
+      "Music",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Girl with Headphones"
+    ],
+    "colors": [
+      "Red",
+      "Blue",
+      "Pink",
+      "Orange"
+    ]
   }
 ]
