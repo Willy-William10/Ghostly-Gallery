@@ -10365,5 +10365,36 @@
       "Cyan",
       "Green"
     ]
+  },
+  {
+    "id": "3b79968d-30cd-411f-acf0-64771033dd1a",
+    "title": "Groovy Gorilla Wallpaper 02",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/groovy-gorilla-wallpaper-02-3b79968d.png",
+    "preview": "assets/wallpapers/groovy-gorilla-wallpaper-02-3b79968d.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:28:19.3326119\u002B00:00",
+    "size": "297 KB",
+    "tags": [
+      "Wallpaper",
+      "Animals",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Groovy Gorilla Wallpaper 02"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Purple"
+    ]
   }
 ]
