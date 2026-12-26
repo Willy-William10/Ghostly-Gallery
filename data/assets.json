@@ -3107,5 +3107,37 @@
       "Silver",
       "Gray"
     ]
+  },
+  {
+    "id": "e11ecabf-ef6a-4238-abdc-fac6e0728dbd",
+    "title": "Digital Brain",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/digital-brain-e11ecabf.jpeg",
+    "preview": "assets/wallpapers/digital-brain-e11ecabf.jpeg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:54:55.1570076\u002B00:00",
+    "size": "571 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Digital Brain"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Red",
+      "Pink"
+    ]
   }
 ]
