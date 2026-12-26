@@ -12485,5 +12485,37 @@
       "Orange",
       "Pink"
     ]
+  },
+  {
+    "id": "f78758fc-4cbb-4bb8-ba9a-921a218a13c6",
+    "title": "Neon City in the Rain",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/neon-city-in-the-rain-f78758fc.png",
+    "preview": "assets/wallpapers/neon-city-in-the-rain-f78758fc.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:34:10.2990409\u002B00:00",
+    "size": "354 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Neon City in the Rain"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "Purple",
+      "Red"
+    ]
   }
 ]
