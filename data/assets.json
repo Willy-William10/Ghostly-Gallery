@@ -11983,5 +11983,37 @@
     "colors": [
       "Blue"
     ]
+  },
+  {
+    "id": "f7b0ba36-488e-479a-8ef8-be8dc0af65aa",
+    "title": "Chrome OS Fire 1",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Minimal",
+    "style": "Minimal",
+    "state": "static",
+    "file": "assets/wallpapers/chrome-os-fire-1-f7b0ba36.png",
+    "preview": "assets/wallpapers/chrome-os-fire-1-f7b0ba36.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:32:51.4689113\u002B00:00",
+    "size": "62 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Minimal",
+      "Static",
+      "Nord",
+      "Chrome OS Fire 1"
+    ],
+    "colors": [
+      "Red",
+      "Yellow",
+      "White",
+      "Orange"
+    ]
   }
 ]
