@@ -12677,5 +12677,37 @@
       "Red",
       "Silver"
     ]
+  },
+  {
+    "id": "5709bffe-a28b-451f-81a8-326d3f307b39",
+    "title": "Underwater",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/underwater-5709bffe.png",
+    "preview": "assets/wallpapers/underwater-5709bffe.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:34:47.1348307\u002B00:00",
+    "size": "132 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Underwater"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "Gray",
+      "Pink"
+    ]
   }
 ]
