@@ -10831,5 +10831,37 @@
     "colors": [
       "Blue"
     ]
+  },
+  {
+    "id": "45be91bf-f9bf-43e2-8151-72e85f0ca71a",
+    "title": "Pastel Landscape at Late Morning",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/pastel-landscape-at-late-morning-45be91bf.png",
+    "preview": "assets/wallpapers/pastel-landscape-at-late-morning-45be91bf.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:29:35.2141268\u002B00:00",
+    "size": "77 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Pastel Landscape at Late Morning"
+    ],
+    "colors": [
+      "Green",
+      "Cyan",
+      "Teal",
+      "Blue"
+    ]
   }
 ]
