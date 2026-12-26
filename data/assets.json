@@ -15343,5 +15343,37 @@
       "Cyan",
       "Red"
     ]
+  },
+  {
+    "id": "bc5fb1eb-94a4-4836-b0b4-3d7299f37032",
+    "title": "Glass City Tower",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/glass-city-tower-bc5fb1eb.png",
+    "preview": "assets/wallpapers/glass-city-tower-bc5fb1eb.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:44:22.4593851\u002B00:00",
+    "size": "1 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Glass City Tower"
+    ],
+    "colors": [
+      "Blue",
+      "White",
+      "Gray",
+      "Silver"
+    ]
   }
 ]
