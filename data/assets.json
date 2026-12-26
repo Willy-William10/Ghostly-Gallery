@@ -14685,5 +14685,34 @@
       "Gray",
       "Silver"
     ]
+  },
+  {
+    "id": "f91a1b13-555c-4004-8d7d-07c05caa820d",
+    "title": "Abstract Blue Waves",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Abstract",
+    "aesthetic": "Geometric",
+    "style": "Geometric",
+    "state": "static",
+    "file": "assets/wallpapers/abstract-blue-waves-f91a1b13.png",
+    "preview": "assets/wallpapers/abstract-blue-waves-f91a1b13.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:40:45.4187903\u002B00:00",
+    "size": "2.2 MB",
+    "tags": [
+      "Wallpaper",
+      "Abstract",
+      "Geometric",
+      "Static",
+      "Nord",
+      "Abstract Blue Waves"
+    ],
+    "colors": [
+      "Blue"
+    ]
   }
 ]
