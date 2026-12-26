@@ -7569,5 +7569,37 @@
       "Gray",
       "Pink"
     ]
+  },
+  {
+    "id": "5f1940f4-155d-42dd-9de7-2de96f3259bf",
+    "title": "Darth Vader Portrait",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/darth-vader-portrait-5f1940f4.png",
+    "preview": "assets/wallpapers/darth-vader-portrait-5f1940f4.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:18:35.8984815\u002B00:00",
+    "size": "190 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Darth Vader Portrait"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "Red",
+      "Purple"
+    ]
   }
 ]
