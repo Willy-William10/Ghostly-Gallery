@@ -1308,5 +1308,37 @@
       "Pink",
       "Cyan"
     ]
+  },
+  {
+    "id": "24b47bff-a5df-4308-b1ff-72d545358e39",
+    "title": "Color Brush Strokes",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Abstract",
+    "aesthetic": "Geometric",
+    "style": "Geometric",
+    "state": "static",
+    "file": "assets/wallpapers/color-brush-strokes-24b47bff.png",
+    "preview": "assets/wallpapers/color-brush-strokes-24b47bff.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:50:12.7439049\u002B00:00",
+    "size": "52 KB",
+    "tags": [
+      "Wallpaper",
+      "Abstract",
+      "Geometric",
+      "Static",
+      "One Dark",
+      "Color Brush Strokes"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Yellow",
+      "Red"
+    ]
   }
 ]
