@@ -2061,5 +2061,37 @@
       "Cyan",
       "Green"
     ]
+  },
+  {
+    "id": "683b4b29-9172-461c-92eb-9bc4ef3d9f1d",
+    "title": "Bash Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/bash-logo-683b4b29.png",
+    "preview": "assets/wallpapers/bash-logo-683b4b29.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:52:36.6760910\u002B00:00",
+    "size": "50 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "One Dark",
+      "Bash Logo"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Silver",
+      "White"
+    ]
   }
 ]
