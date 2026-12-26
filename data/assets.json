@@ -6354,5 +6354,36 @@
       "Pink",
       "Purple"
     ]
+  },
+  {
+    "id": "f740c7e4-50c8-4274-9554-9ac4e5ac7fb6",
+    "title": "Anime Duo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-duo-f740c7e4.png",
+    "preview": "assets/wallpapers/anime-duo-f740c7e4.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:15:40.0354618\u002B00:00",
+    "size": "796 KB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Nord",
+      "Anime Duo"
+    ],
+    "colors": [
+      "Red",
+      "Cyan",
+      "Gray",
+      "Blue"
+    ]
   }
 ]
