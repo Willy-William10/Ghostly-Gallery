@@ -9392,5 +9392,36 @@
       "Gray",
       "Silver"
     ]
+  },
+  {
+    "id": "3fbe3b20-37ff-4874-9823-925539d8dc92",
+    "title": "Archlinux",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/archlinux-3fbe3b20.png",
+    "preview": "assets/wallpapers/archlinux-3fbe3b20.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:25:17.5601637\u002B00:00",
+    "size": "180 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "Nord",
+      "Archlinux"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "Teal"
+    ]
   }
 ]
