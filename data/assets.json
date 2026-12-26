@@ -2949,5 +2949,37 @@
       "Black",
       "Cyan"
     ]
+  },
+  {
+    "id": "6e5b478f-942c-403e-a756-d70468234788",
+    "title": "Gargantua Black Hole",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Space",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/gargantua-black-hole-6e5b478f.png",
+    "preview": "assets/wallpapers/gargantua-black-hole-6e5b478f.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:54:35.8357837\u002B00:00",
+    "size": "94 KB",
+    "tags": [
+      "Wallpaper",
+      "Space",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Gargantua Black Hole"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Orange",
+      "Red"
+    ]
   }
 ]
