@@ -3235,5 +3235,37 @@
       "Gray",
       "Cyan"
     ]
+  },
+  {
+    "id": "2060815e-490d-41b9-b498-58e9f255d181",
+    "title": "Ocean Current",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/ocean-current-2060815e.png",
+    "preview": "assets/wallpapers/ocean-current-2060815e.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:55:24.3967717\u002B00:00",
+    "size": "5.7 MB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Ocean Current"
+    ],
+    "colors": [
+      "Cyan",
+      "Blue",
+      "Gray",
+      "Teal"
+    ]
   }
 ]
