@@ -4599,5 +4599,37 @@
       "Red",
       "Gray"
     ]
+  },
+  {
+    "id": "8973fa31-43a3-4ebe-8220-358baaae9de6",
+    "title": "Abstract Color Pattern 01",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Abstract",
+    "aesthetic": "Geometric",
+    "style": "Geometric",
+    "state": "static",
+    "file": "assets/wallpapers/abstract-color-pattern-01-8973fa31.png",
+    "preview": "assets/wallpapers/abstract-color-pattern-01-8973fa31.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:11:18.6483983\u002B00:00",
+    "size": "543 KB",
+    "tags": [
+      "Wallpaper",
+      "Abstract",
+      "Geometric",
+      "Static",
+      "Nord",
+      "Abstract Color Pattern 01"
+    ],
+    "colors": [
+      "Blue",
+      "White",
+      "Pink",
+      "Red"
+    ]
   }
 ]
