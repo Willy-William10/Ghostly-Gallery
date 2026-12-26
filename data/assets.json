@@ -12390,5 +12390,36 @@
       "Yellow",
       "Orange"
     ]
+  },
+  {
+    "id": "ea7de172-1bac-47f9-90ad-42aad93b80f4",
+    "title": "Firewatch Sunset 06",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/firewatch-sunset-06-ea7de172.png",
+    "preview": "assets/wallpapers/firewatch-sunset-06-ea7de172.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:33:55.6256663\u002B00:00",
+    "size": "76 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Firewatch Sunset 06"
+    ],
+    "colors": [
+      "Cyan",
+      "Blue",
+      "White"
+    ]
   }
 ]
