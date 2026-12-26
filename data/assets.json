@@ -13144,5 +13144,34 @@
       "Pink",
       "White"
     ]
+  },
+  {
+    "id": "3a28bebd-0675-4435-b218-4a4772184b12",
+    "title": "Nord space",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/nord-space-3a28bebd.png",
+    "preview": "assets/wallpapers/nord-space-3a28bebd.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:36:18.5291256\u002B00:00",
+    "size": "68 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Nord space"
+    ],
+    "colors": [
+      "Blue"
+    ]
   }
 ]
