@@ -4216,5 +4216,37 @@
       "Silver",
       "White"
     ]
+  },
+  {
+    "id": "0844d451-ced7-480a-8b20-0f32e7c00089",
+    "title": "BSPWM Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/bspwm-logo-0844d451.png",
+    "preview": "assets/wallpapers/bspwm-logo-0844d451.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:57:37.4917428\u002B00:00",
+    "size": "38 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "One Dark",
+      "BSPWM Logo"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Pink",
+      "Purple"
+    ]
   }
 ]
