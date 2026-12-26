@@ -3929,5 +3929,36 @@
       "Cyan",
       "Teal"
     ]
+  },
+  {
+    "id": "638d441e-eb1c-4867-b4e8-70880723af98",
+    "title": "NVIDIA Purple Protest Wallpaper",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Minimal",
+    "style": "Minimal",
+    "state": "static",
+    "file": "assets/wallpapers/nvidia-purple-protest-wallpaper-638d441e.png",
+    "preview": "assets/wallpapers/nvidia-purple-protest-wallpaper-638d441e.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:56:58.1771205\u002B00:00",
+    "size": "26 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Minimal",
+      "Static",
+      "One Dark",
+      "NVIDIA Purple Protest Wallpaper"
+    ],
+    "colors": [
+      "Blue",
+      "Purple",
+      "Cyan"
+    ]
   }
 ]
