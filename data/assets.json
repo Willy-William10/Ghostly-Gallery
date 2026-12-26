@@ -14999,5 +14999,37 @@
       "Pink",
       "Purple"
     ]
+  },
+  {
+    "id": "ccf99529-7641-48c1-8bdb-2340cbc974fa",
+    "title": "Bridge at Sunset",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/bridge-at-sunset-ccf99529.png",
+    "preview": "assets/wallpapers/bridge-at-sunset-ccf99529.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:42:25.3038977\u002B00:00",
+    "size": "5.3 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Bridge at Sunset"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "Red",
+      "Purple"
+    ]
   }
 ]
