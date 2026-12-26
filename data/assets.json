@@ -5698,5 +5698,34 @@
       "Pink",
       "Purple"
     ]
+  },
+  {
+    "id": "2806c1a6-3742-4784-a69f-7d6fcaf13778",
+    "title": "Kittyboard",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/kittyboard-2806c1a6.png",
+    "preview": "assets/wallpapers/kittyboard-2806c1a6.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:14:14.6155303\u002B00:00",
+    "size": "316 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Kittyboard"
+    ],
+    "colors": [
+      "Blue"
+    ]
   }
 ]
