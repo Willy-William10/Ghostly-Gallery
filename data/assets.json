@@ -10863,5 +10863,37 @@
       "Teal",
       "Blue"
     ]
+  },
+  {
+    "id": "8ab64bea-40a4-4597-ac42-f33e6295af2a",
+    "title": "Pastel Landscape at Midday",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/pastel-landscape-at-midday-8ab64bea.png",
+    "preview": "assets/wallpapers/pastel-landscape-at-midday-8ab64bea.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:29:39.1468632\u002B00:00",
+    "size": "66 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Pastel Landscape at Midday"
+    ],
+    "colors": [
+      "Cyan",
+      "Blue",
+      "White",
+      "Teal"
+    ]
   }
 ]
