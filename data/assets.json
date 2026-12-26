@@ -3778,5 +3778,35 @@
       "Red",
       "Black"
     ]
+  },
+  {
+    "id": "69044678-ad1b-4ad4-995b-dc5919101c2d",
+    "title": "Night Cafe",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/night-cafe-69044678.png",
+    "preview": "assets/wallpapers/night-cafe-69044678.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:56:38.4391237\u002B00:00",
+    "size": "1.5 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Night Cafe"
+    ],
+    "colors": [
+      "Blue",
+      "Gray"
+    ]
   }
 ]
