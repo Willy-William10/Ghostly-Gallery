@@ -8450,5 +8450,37 @@
       "Cyan",
       "Silver"
     ]
+  },
+  {
+    "id": "3fc1bcee-34ac-4472-a584-f1f37df0e104",
+    "title": "Desert Dome Dawn",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/desert-dome-dawn-3fc1bcee.png",
+    "preview": "assets/wallpapers/desert-dome-dawn-3fc1bcee.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:21:38.1774214\u002B00:00",
+    "size": "7.2 MB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Desert Dome Dawn"
+    ],
+    "colors": [
+      "Gray",
+      "Blue",
+      "Red",
+      "Pink"
+    ]
   }
 ]
