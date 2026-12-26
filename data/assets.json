@@ -17333,5 +17333,37 @@
       "Pink",
       "Gray"
     ]
+  },
+  {
+    "id": "6b9687f1-c600-4b21-8148-3bb31d12d8cf",
+    "title": "Person on a City Street",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/person-on-a-city-street-6b9687f1.png",
+    "preview": "assets/wallpapers/person-on-a-city-street-6b9687f1.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:56:54.9797102\u002B00:00",
+    "size": "1.8 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Person on a City Street"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "Purple",
+      "Gray"
+    ]
   }
 ]
