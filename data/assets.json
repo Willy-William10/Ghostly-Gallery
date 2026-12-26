@@ -2601,5 +2601,37 @@
       "Pink",
       "Purple"
     ]
+  },
+  {
+    "id": "7192706f-5fa8-4964-8904-148d7ca216e2",
+    "title": "Iron Man",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/iron-man-7192706f.png",
+    "preview": "assets/wallpapers/iron-man-7192706f.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:53:54.8179591\u002B00:00",
+    "size": "49 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Iron Man"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Red",
+      "Orange"
+    ]
   }
 ]
