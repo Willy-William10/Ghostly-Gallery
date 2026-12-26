@@ -12581,5 +12581,37 @@
       "Gray",
       "Purple"
     ]
+  },
+  {
+    "id": "6b32ee0c-c5c6-4172-a307-f9b1c66c2051",
+    "title": "Sun and Clouds",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/sun-and-clouds-6b32ee0c.png",
+    "preview": "assets/wallpapers/sun-and-clouds-6b32ee0c.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:34:30.1200937\u002B00:00",
+    "size": "2.1 MB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Sun and Clouds"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Orange",
+      "Pink"
+    ]
   }
 ]
