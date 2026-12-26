@@ -6290,5 +6290,37 @@
       "Blue",
       "Cyan"
     ]
+  },
+  {
+    "id": "e4434503-7539-47cf-a09f-296022037c39",
+    "title": "Anime City at Night 01",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/anime-city-at-night-01-e4434503.png",
+    "preview": "assets/wallpapers/anime-city-at-night-01-e4434503.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:15:30.6430185\u002B00:00",
+    "size": "1.6 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Anime City at Night 01"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "White",
+      "Cyan"
+    ]
   }
 ]
