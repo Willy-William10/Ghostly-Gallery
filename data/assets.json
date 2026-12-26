@@ -4343,5 +4343,37 @@
       "Pink",
       "Purple"
     ]
+  },
+  {
+    "id": "50e82af1-9864-44a6-9d9e-54cf1bd93fc1",
+    "title": "Hyprland Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/hyprland-logo-50e82af1.png",
+    "preview": "assets/wallpapers/hyprland-logo-50e82af1.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:57:51.8991860\u002B00:00",
+    "size": "93 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "One Dark",
+      "Hyprland Logo"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "Gray",
+      "Purple"
+    ]
   }
 ]
