@@ -1119,5 +1119,37 @@
       "Pink",
       "Purple"
     ]
+  },
+  {
+    "id": "b2f2b09d-ca38-440a-8e2c-41d24cc63193",
+    "title": "Ubuntu Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/ubuntu-logo-b2f2b09d.png",
+    "preview": "assets/wallpapers/ubuntu-logo-b2f2b09d.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:46:18.6408841\u002B00:00",
+    "size": "42 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "One Dark",
+      "Ubuntu Logo"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Orange",
+      "Pink"
+    ]
   }
 ]
