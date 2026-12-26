@@ -10802,5 +10802,34 @@
     "colors": [
       "Blue"
     ]
+  },
+  {
+    "id": "0f021bb6-7be3-451a-aa91-3b46e20bae07",
+    "title": "Opensuse",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/opensuse-0f021bb6.png",
+    "preview": "assets/wallpapers/opensuse-0f021bb6.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:29:30.5695835\u002B00:00",
+    "size": "35 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Opensuse"
+    ],
+    "colors": [
+      "Blue"
+    ]
   }
 ]
