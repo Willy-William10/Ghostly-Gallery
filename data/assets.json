@@ -2633,5 +2633,36 @@
       "Red",
       "Orange"
     ]
+  },
+  {
+    "id": "2f09b9cd-0340-4cef-9014-801a6ddb7120",
+    "title": "Iron Man Portrait 2",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/iron-man-portrait-2-2f09b9cd.png",
+    "preview": "assets/wallpapers/iron-man-portrait-2-2f09b9cd.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:53:58.5551588\u002B00:00",
+    "size": "41 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Iron Man Portrait 2"
+    ],
+    "colors": [
+      "Red",
+      "Orange",
+      "Yellow"
+    ]
   }
 ]
