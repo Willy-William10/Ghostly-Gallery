@@ -9010,5 +9010,37 @@
       "Pink",
       "Purple"
     ]
+  },
+  {
+    "id": "dddb0df2-4aa7-4549-b4aa-a4f86675a412",
+    "title": "Mount Fuji Sunrise",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/mount-fuji-sunrise-dddb0df2.png",
+    "preview": "assets/wallpapers/mount-fuji-sunrise-dddb0df2.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:23:42.7366538\u002B00:00",
+    "size": "94 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Mount Fuji Sunrise"
+    ],
+    "colors": [
+      "White",
+      "Blue",
+      "Cyan",
+      "Silver"
+    ]
   }
 ]
