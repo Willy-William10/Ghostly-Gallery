@@ -4024,5 +4024,37 @@
       "Cyan",
       "Red"
     ]
+  },
+  {
+    "id": "408c07a7-9e4c-4cd4-afaf-f34898a3d568",
+    "title": "Sunset Hills",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/sunset-hills-408c07a7.png",
+    "preview": "assets/wallpapers/sunset-hills-408c07a7.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:57:08.9980493\u002B00:00",
+    "size": "59 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Sunset Hills"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "Red",
+      "Gray"
+    ]
   }
 ]
