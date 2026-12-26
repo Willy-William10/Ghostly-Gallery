@@ -1778,5 +1778,37 @@
       "Purple",
       "Red"
     ]
+  },
+  {
+    "id": "b7f6ab07-21bd-4748-a0df-2d6e042d7fbf",
+    "title": "Clouds at Dusk",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/clouds-at-dusk-b7f6ab07.png",
+    "preview": "assets/wallpapers/clouds-at-dusk-b7f6ab07.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:51:31.5148718\u002B00:00",
+    "size": "271 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Clouds at Dusk"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Gray",
+      "Orange"
+    ]
   }
 ]
