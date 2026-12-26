@@ -1870,5 +1870,36 @@
     "colors": [
       "Blue"
     ]
+  },
+  {
+    "id": "f0d997dd-f080-417d-b99b-4fa8a1f7a332",
+    "title": "Forest Trail",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Nature",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/forest-trail-f0d997dd.jpg",
+    "preview": "assets/wallpapers/forest-trail-f0d997dd.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:51:59.5764393\u002B00:00",
+    "size": "796 KB",
+    "tags": [
+      "Wallpaper",
+      "Nature",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Forest Trail"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Cyan"
+    ]
   }
 ]
