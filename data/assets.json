@@ -902,5 +902,35 @@
       "Blue",
       "Green"
     ]
+  },
+  {
+    "id": "3b996320-47ec-4221-b3d8-1c9e6f4a6381",
+    "title": "NixOS Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/nixos-logo-3b996320.png",
+    "preview": "assets/wallpapers/nixos-logo-3b996320.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:45:51.6557562\u002B00:00",
+    "size": "43 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "One Dark",
+      "NixOS Logo"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan"
+    ]
   }
 ]
