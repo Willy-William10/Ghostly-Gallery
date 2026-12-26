@@ -14746,5 +14746,37 @@
       "Orange",
       "Gray"
     ]
+  },
+  {
+    "id": "59f5a2f3-be60-4179-9364-567457fe422d",
+    "title": "Abstract Shapes",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Abstract",
+    "aesthetic": "Geometric",
+    "style": "Geometric",
+    "state": "static",
+    "file": "assets/wallpapers/abstract-shapes-59f5a2f3.png",
+    "preview": "assets/wallpapers/abstract-shapes-59f5a2f3.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:40:54.3204674\u002B00:00",
+    "size": "98 KB",
+    "tags": [
+      "Wallpaper",
+      "Abstract",
+      "Geometric",
+      "Static",
+      "Nord",
+      "Abstract Shapes"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Cyan",
+      "Orange"
+    ]
   }
 ]
