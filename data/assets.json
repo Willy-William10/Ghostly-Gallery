@@ -10988,5 +10988,35 @@
       "Gray",
       "Silver"
     ]
+  },
+  {
+    "id": "2217f5bf-14b2-4045-b4de-ea2e4b09d13f",
+    "title": "Slackware",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/slackware-2217f5bf.png",
+    "preview": "assets/wallpapers/slackware-2217f5bf.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:29:55.7784938\u002B00:00",
+    "size": "43 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Slackware"
+    ],
+    "colors": [
+      "Blue",
+      "Gray"
+    ]
   }
 ]
