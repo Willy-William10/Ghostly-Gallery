@@ -13204,5 +13204,37 @@
       "Pink",
       "Purple"
     ]
+  },
+  {
+    "id": "79e0392e-d6d1-4793-9af0-e01001535fc1",
+    "title": "Rocket",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Space",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/rocket-79e0392e.png",
+    "preview": "assets/wallpapers/rocket-79e0392e.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:36:30.4338080\u002B00:00",
+    "size": "58 KB",
+    "tags": [
+      "Wallpaper",
+      "Space",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Rocket"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Green",
+      "Yellow"
+    ]
   }
 ]
