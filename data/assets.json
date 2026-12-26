@@ -8163,5 +8163,37 @@
       "Pink",
       "Cyan"
     ]
+  },
+  {
+    "id": "d0d73382-109a-45e4-8fe0-540fc5314ab7",
+    "title": "Rick Sanchez Portrait",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/rick-sanchez-portrait-d0d73382.png",
+    "preview": "assets/wallpapers/rick-sanchez-portrait-d0d73382.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:20:13.3164525\u002B00:00",
+    "size": "311 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Rick Sanchez Portrait"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Cyan",
+      "White"
+    ]
   }
 ]
