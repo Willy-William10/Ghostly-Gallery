@@ -11080,5 +11080,34 @@
       "Blue",
       "Cyan"
     ]
+  },
+  {
+    "id": "dd1bc7e3-4fed-47e1-adcc-f8e9351592e8",
+    "title": "Voidlinux",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/voidlinux-dd1bc7e3.png",
+    "preview": "assets/wallpapers/voidlinux-dd1bc7e3.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:30:14.9696393\u002B00:00",
+    "size": "4.4 MB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Voidlinux"
+    ],
+    "colors": [
+      "Blue"
+    ]
   }
 ]
