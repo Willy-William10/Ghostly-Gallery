@@ -3490,5 +3490,37 @@
       "Silver",
       "Green"
     ]
+  },
+  {
+    "id": "7ac03238-9d28-4f08-b2bb-c8b8319d7997",
+    "title": "Tetris Blocks",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Gaming",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/tetris-blocks-7ac03238.png",
+    "preview": "assets/wallpapers/tetris-blocks-7ac03238.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:55:57.8851680\u002B00:00",
+    "size": "34 KB",
+    "tags": [
+      "Wallpaper",
+      "Gaming",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Tetris Blocks"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Cyan",
+      "Purple"
+    ]
   }
 ]
