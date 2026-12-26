@@ -13806,5 +13806,37 @@
       "White",
       "Green"
     ]
+  },
+  {
+    "id": "bc228c31-65b2-4aed-9e04-a44f60255f6c",
+    "title": "Chrome OS Yellows 2",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Minimal",
+    "style": "Minimal",
+    "state": "static",
+    "file": "assets/wallpapers/chrome-os-yellows-2-bc228c31.png",
+    "preview": "assets/wallpapers/chrome-os-yellows-2-bc228c31.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:37:58.4697940\u002B00:00",
+    "size": "140 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Minimal",
+      "Static",
+      "Nord",
+      "Chrome OS Yellows 2"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Orange",
+      "Pink"
+    ]
   }
 ]
