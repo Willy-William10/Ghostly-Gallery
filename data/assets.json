@@ -8978,5 +8978,37 @@
     "colors": [
       "Blue"
     ]
+  },
+  {
+    "id": "fe71bbd2-43e6-4341-9921-e041b479ba12",
+    "title": "Mount Fuji at Night",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/mount-fuji-at-night-fe71bbd2.png",
+    "preview": "assets/wallpapers/mount-fuji-at-night-fe71bbd2.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:23:36.9345371\u002B00:00",
+    "size": "72 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Mount Fuji at Night"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Pink",
+      "Purple"
+    ]
   }
 ]
