@@ -17492,5 +17492,37 @@
       "Pink",
       "Blue"
     ]
+  },
+  {
+    "id": "b65d0499-5fa1-43ad-a99c-5124f6c6090b",
+    "title": "Tokyo Street at Night 02",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/tokyo-street-at-night-02-b65d0499.png",
+    "preview": "assets/wallpapers/tokyo-street-at-night-02-b65d0499.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:57:29.7799449\u002B00:00",
+    "size": "912 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Tokyo Street at Night 02"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Purple",
+      "Pink"
+    ]
   }
 ]
