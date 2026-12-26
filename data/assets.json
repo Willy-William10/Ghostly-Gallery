@@ -8607,5 +8607,37 @@
       "Gray",
       "Pink"
     ]
+  },
+  {
+    "id": "c646c0e6-d5e4-4d04-98d0-89b0764b0ac7",
+    "title": "Firewatch Sunset 01",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/firewatch-sunset-01-c646c0e6.png",
+    "preview": "assets/wallpapers/firewatch-sunset-01-c646c0e6.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:22:21.0838162\u002B00:00",
+    "size": "82 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Firewatch Sunset 01"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Orange",
+      "Gray"
+    ]
   }
 ]
