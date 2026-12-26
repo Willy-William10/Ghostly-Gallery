@@ -13454,5 +13454,37 @@
       "Pink",
       "Orange"
     ]
+  },
+  {
+    "id": "236139e4-e40d-4686-8336-ada530258340",
+    "title": "Chrome OS Fire 1",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Minimal",
+    "style": "Minimal",
+    "state": "static",
+    "file": "assets/wallpapers/chrome-os-fire-1-236139e4.png",
+    "preview": "assets/wallpapers/chrome-os-fire-1-236139e4.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:37:08.1135347\u002B00:00",
+    "size": "62 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Minimal",
+      "Static",
+      "Nord",
+      "Chrome OS Fire 1"
+    ],
+    "colors": [
+      "Red",
+      "Yellow",
+      "White",
+      "Orange"
+    ]
   }
 ]
