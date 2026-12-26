@@ -4695,5 +4695,37 @@
       "Silver",
       "Teal"
     ]
+  },
+  {
+    "id": "03da2cf4-d12b-4949-9716-f388202f386a",
+    "title": "Abstract Color Pattern 04",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Abstract",
+    "aesthetic": "Geometric",
+    "style": "Geometric",
+    "state": "static",
+    "file": "assets/wallpapers/abstract-color-pattern-04-03da2cf4.png",
+    "preview": "assets/wallpapers/abstract-color-pattern-04-03da2cf4.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:11:34.4701842\u002B00:00",
+    "size": "891 KB",
+    "tags": [
+      "Wallpaper",
+      "Abstract",
+      "Geometric",
+      "Static",
+      "Nord",
+      "Abstract Color Pattern 04"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "White",
+      "Gray"
+    ]
   }
 ]
