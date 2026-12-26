@@ -15247,5 +15247,37 @@
     "colors": [
       "Blue"
     ]
+  },
+  {
+    "id": "cf1f48b8-a30c-4832-be37-160443065f53",
+    "title": "Downtown at Night",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/downtown-at-night-cf1f48b8.png",
+    "preview": "assets/wallpapers/downtown-at-night-cf1f48b8.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:44:00.6587297\u002B00:00",
+    "size": "5.7 MB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Downtown at Night"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Cyan",
+      "Pink"
+    ]
   }
 ]
