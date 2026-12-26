@@ -17587,5 +17587,36 @@
       "Blue",
       "Black"
     ]
+  },
+  {
+    "id": "4afc4577-7be5-42d1-baeb-110ec1ac7dd1",
+    "title": "Gaming until Morning",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Gaming",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "animated",
+    "file": "assets/wallpapers/gaming-until-morning-4afc4577.gif",
+    "preview": "assets/wallpapers/gaming-until-morning-4afc4577.gif",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T14:38:48.5292844\u002B00:00",
+    "size": "651 KB",
+    "tags": [
+      "Wallpaper",
+      "Gaming",
+      "Illustration",
+      "Animated",
+      "Gaming until Morning"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "Purple",
+      "Cyan"
+    ]
   }
 ]
