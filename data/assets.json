@@ -14433,5 +14433,35 @@
       "Red",
       "Gray"
     ]
+  },
+  {
+    "id": "c47bbd38-8dea-4918-b951-15a20bac8bc4",
+    "title": "Formula Racing Car 01",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Sports",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/formula-racing-car-01-c47bbd38.png",
+    "preview": "assets/wallpapers/formula-racing-car-01-c47bbd38.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:40:04.1146354\u002B00:00",
+    "size": "342 KB",
+    "tags": [
+      "Wallpaper",
+      "Sports",
+      "Photography",
+      "Static",
+      "Nord",
+      "Formula Racing Car 01"
+    ],
+    "colors": [
+      "Blue",
+      "Gray"
+    ]
   }
 ]
