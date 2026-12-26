@@ -17524,5 +17524,37 @@
       "Purple",
       "Pink"
     ]
+  },
+  {
+    "id": "3e170da8-9feb-4d08-b3bc-986f42526b7b",
+    "title": "Arctic Iceberg",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/arctic-iceberg-3e170da8.png",
+    "preview": "assets/wallpapers/arctic-iceberg-3e170da8.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:57:58.9356572\u002B00:00",
+    "size": "11.2 MB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Arctic Iceberg"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "Gray",
+      "White"
+    ]
   }
 ]
