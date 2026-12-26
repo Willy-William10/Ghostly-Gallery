@@ -4535,5 +4535,37 @@
       "Orange",
       "Red"
     ]
+  },
+  {
+    "id": "d4b96f96-95bb-498a-81b1-aee642cbc3b8",
+    "title": "XFCE Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/xfce-logo-d4b96f96.png",
+    "preview": "assets/wallpapers/xfce-logo-d4b96f96.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:58:13.7587663\u002B00:00",
+    "size": "95 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "One Dark",
+      "XFCE Logo"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Pink",
+      "Purple"
+    ]
   }
 ]
