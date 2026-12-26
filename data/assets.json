@@ -562,5 +562,34 @@
       "Blue",
       "Gray"
     ]
+  },
+  {
+    "id": "1b540125-1318-4cb2-8ac7-25b14b12a8ca",
+    "title": "Arch Linux Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/arch-linux-logo-1b540125.png",
+    "preview": "assets/wallpapers/arch-linux-logo-1b540125.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:45:08.2809991\u002B00:00",
+    "size": "65 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "One Dark",
+      "Arch Linux Logo"
+    ],
+    "colors": [
+      "Blue"
+    ]
   }
 ]
