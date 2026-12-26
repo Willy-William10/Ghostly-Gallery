@@ -16222,5 +16222,37 @@
       "White",
       "Silver"
     ]
+  },
+  {
+    "id": "3a7c415f-eac9-4b09-8fc1-d0929b1ec275",
+    "title": "Palm Trees",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/palm-trees-3a7c415f.png",
+    "preview": "assets/wallpapers/palm-trees-3a7c415f.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:49:45.2704201\u002B00:00",
+    "size": "9.4 MB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Palm Trees"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "Gray",
+      "Pink"
+    ]
   }
 ]
