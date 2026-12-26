@@ -14809,5 +14809,36 @@
       "Silver",
       "Cyan"
     ]
+  },
+  {
+    "id": "83398ab3-ca7a-4aa0-8de7-bfa74d9f694a",
+    "title": "Anime Girl Poster",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-girl-poster-83398ab3.png",
+    "preview": "assets/wallpapers/anime-girl-poster-83398ab3.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:41:05.0855803\u002B00:00",
+    "size": "1.8 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Nord",
+      "Anime Girl Poster"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Pink",
+      "Orange"
+    ]
   }
 ]
