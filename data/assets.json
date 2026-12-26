@@ -1369,5 +1369,35 @@
     "colors": [
       "Blue"
     ]
+  },
+  {
+    "id": "ea3de474-3494-4e96-be3f-bb42273365e8",
+    "title": "Error Message Wallpaper",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/error-message-wallpaper-ea3de474.png",
+    "preview": "assets/wallpapers/error-message-wallpaper-ea3de474.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:50:20.8061696\u002B00:00",
+    "size": "39 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Error Message Wallpaper"
+    ],
+    "colors": [
+      "Blue",
+      "Gray"
+    ]
   }
 ]
