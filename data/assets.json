@@ -16730,5 +16730,37 @@
       "Blue",
       "Silver"
     ]
+  },
+  {
+    "id": "9669b66d-90d7-49ea-b478-bc011804ebd8",
+    "title": "Snowy Mountain Peak",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/snowy-mountain-peak-9669b66d.png",
+    "preview": "assets/wallpapers/snowy-mountain-peak-9669b66d.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:53:32.3556177\u002B00:00",
+    "size": "7.5 MB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Snowy Mountain Peak"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "Gray",
+      "Orange"
+    ]
   }
 ]
