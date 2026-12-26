@@ -6198,5 +6198,37 @@
       "Gray",
       "Silver"
     ]
+  },
+  {
+    "id": "fa1ddc54-6dc9-4362-a372-7eac27fccd9b",
+    "title": "Space kitty",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/space-kitty-fa1ddc54.png",
+    "preview": "assets/wallpapers/space-kitty-fa1ddc54.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:15:15.9716836\u002B00:00",
+    "size": "615 KB",
+    "tags": [
+      "Wallpaper",
+      "Animals",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Space kitty"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Orange",
+      "Red"
+    ]
   }
 ]
