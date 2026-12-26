@@ -3013,5 +3013,35 @@
       "Pink",
       "Red"
     ]
+  },
+  {
+    "id": "c6f47d8f-402b-4f41-8565-65e39f41d087",
+    "title": "Space Scene 01",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/space-scene-01-c6f47d8f.png",
+    "preview": "assets/wallpapers/space-scene-01-c6f47d8f.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:54:41.8339370\u002B00:00",
+    "size": "145 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Space Scene 01"
+    ],
+    "colors": [
+      "Blue",
+      "Silver"
+    ]
   }
 ]
