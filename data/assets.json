@@ -16382,5 +16382,37 @@
       "Pink",
       "Purple"
     ]
+  },
+  {
+    "id": "4af5eb31-1a07-4057-b0d2-81cd68428cde",
+    "title": "Record Player by a Window",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/record-player-by-a-window-4af5eb31.png",
+    "preview": "assets/wallpapers/record-player-by-a-window-4af5eb31.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:50:39.0021521\u002B00:00",
+    "size": "5.5 MB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Record Player by a Window"
+    ],
+    "colors": [
+      "Gray",
+      "Blue",
+      "Red",
+      "Pink"
+    ]
   }
 ]
