@@ -4791,5 +4791,37 @@
       "Gray",
       "Silver"
     ]
+  },
+  {
+    "id": "6d506cbc-0ca7-472c-8ffd-fa4acf583e4b",
+    "title": "Abstract Color Pattern 07",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Abstract",
+    "aesthetic": "Geometric",
+    "style": "Geometric",
+    "state": "static",
+    "file": "assets/wallpapers/abstract-color-pattern-07-6d506cbc.png",
+    "preview": "assets/wallpapers/abstract-color-pattern-07-6d506cbc.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:11:53.5016028\u002B00:00",
+    "size": "809 KB",
+    "tags": [
+      "Wallpaper",
+      "Abstract",
+      "Geometric",
+      "Static",
+      "Nord",
+      "Abstract Color Pattern 07"
+    ],
+    "colors": [
+      "Red",
+      "White",
+      "Orange",
+      "Yellow"
+    ]
   }
 ]
