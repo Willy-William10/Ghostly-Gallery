@@ -9423,5 +9423,36 @@
       "Cyan",
       "Teal"
     ]
+  },
+  {
+    "id": "d232abf3-b7b6-4089-9996-4f55e0474b41",
+    "title": "Artix nord",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/artix-nord-d232abf3.png",
+    "preview": "assets/wallpapers/artix-nord-d232abf3.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:25:24.7130831\u002B00:00",
+    "size": "104 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Artix nord"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "Teal"
+    ]
   }
 ]
