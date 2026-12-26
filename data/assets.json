@@ -17301,5 +17301,37 @@
       "Purple",
       "Red"
     ]
+  },
+  {
+    "id": "e983c4c3-9fb6-4e0e-b854-60534db754b2",
+    "title": "Nord buildings",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/nord-buildings-e983c4c3.png",
+    "preview": "assets/wallpapers/nord-buildings-e983c4c3.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:56:46.0413366\u002B00:00",
+    "size": "298 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Nord buildings"
+    ],
+    "colors": [
+      "Blue",
+      "Purple",
+      "Pink",
+      "Gray"
+    ]
   }
 ]
