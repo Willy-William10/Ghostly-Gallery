@@ -13236,5 +13236,37 @@
       "Green",
       "Yellow"
     ]
+  },
+  {
+    "id": "2c4c52fd-609f-44aa-b275-a7a9884c77b8",
+    "title": "Space kitty",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/space-kitty-2c4c52fd.png",
+    "preview": "assets/wallpapers/space-kitty-2c4c52fd.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:36:35.9637728\u002B00:00",
+    "size": "615 KB",
+    "tags": [
+      "Wallpaper",
+      "Animals",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Space kitty"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Orange",
+      "Red"
+    ]
   }
 ]
