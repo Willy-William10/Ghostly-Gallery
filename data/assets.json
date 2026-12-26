@@ -11171,5 +11171,37 @@
       "Blue",
       "Cyan"
     ]
+  },
+  {
+    "id": "cc985e0b-9d31-422a-a81c-93e99231d297",
+    "title": "Aura Color Wallpaper 01",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Abstract",
+    "aesthetic": "Geometric",
+    "style": "Geometric",
+    "state": "static",
+    "file": "assets/wallpapers/aura-color-wallpaper-01-cc985e0b.png",
+    "preview": "assets/wallpapers/aura-color-wallpaper-01-cc985e0b.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:30:26.2975871\u002B00:00",
+    "size": "6 KB",
+    "tags": [
+      "Wallpaper",
+      "Abstract",
+      "Geometric",
+      "Static",
+      "Nord",
+      "Aura Color Wallpaper 01"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "Red",
+      "Purple"
+    ]
   }
 ]
