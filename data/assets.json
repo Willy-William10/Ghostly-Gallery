@@ -3746,5 +3746,37 @@
       "Silver",
       "Orange"
     ]
+  },
+  {
+    "id": "2efc3d3e-cc35-4f4d-868f-8c519ed1e47f",
+    "title": "Linus Torvalds",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/linus-torvalds-2efc3d3e.png",
+    "preview": "assets/wallpapers/linus-torvalds-2efc3d3e.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:56:33.3503946\u002B00:00",
+    "size": "48 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Linus Torvalds"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Red",
+      "Black"
+    ]
   }
 ]
