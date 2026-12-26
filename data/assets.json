@@ -9042,5 +9042,37 @@
       "Cyan",
       "Silver"
     ]
+  },
+  {
+    "id": "73e77505-60c7-41df-9bd7-137cccc34cc3",
+    "title": "Painted Dunes 01",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/painted-dunes-01-73e77505.png",
+    "preview": "assets/wallpapers/painted-dunes-01-73e77505.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:23:54.6141944\u002B00:00",
+    "size": "3.7 MB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Painted Dunes 01"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Orange",
+      "Teal"
+    ]
   }
 ]
