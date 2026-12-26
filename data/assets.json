@@ -2981,5 +2981,37 @@
       "Orange",
       "Red"
     ]
+  },
+  {
+    "id": "4798e4fb-e940-4c07-b069-a6c668666893",
+    "title": "Planets in Space",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/planets-in-space-4798e4fb.png",
+    "preview": "assets/wallpapers/planets-in-space-4798e4fb.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:54:38.9652890\u002B00:00",
+    "size": "72 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Planets in Space"
+    ],
+    "colors": [
+      "Blue",
+      "Green",
+      "Pink",
+      "Red"
+    ]
   }
 ]
