@@ -16129,5 +16129,35 @@
       "Silver",
       "White"
     ]
+  },
+  {
+    "id": "c149040f-fa0f-4051-9f91-78a1b504d23e",
+    "title": "Nord Theme Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/nord-theme-logo-c149040f.png",
+    "preview": "assets/wallpapers/nord-theme-logo-c149040f.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:48:55.9792567\u002B00:00",
+    "size": "259 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "Nord",
+      "Nord Theme Logo"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan"
+    ]
   }
 ]
