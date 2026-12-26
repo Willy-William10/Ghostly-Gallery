@@ -16068,5 +16068,34 @@
       "Orange",
       "Pink"
     ]
+  },
+  {
+    "id": "d7132a0b-8e5f-4523-b512-f5a60f8219c1",
+    "title": "Nord Bird Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/nord-bird-logo-d7132a0b.png",
+    "preview": "assets/wallpapers/nord-bird-logo-d7132a0b.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:48:33.6647119\u002B00:00",
+    "size": "148 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "Nord",
+      "Nord Bird Logo"
+    ],
+    "colors": [
+      "Blue"
+    ]
   }
 ]
