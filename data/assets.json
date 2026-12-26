@@ -15279,5 +15279,37 @@
       "Cyan",
       "Pink"
     ]
+  },
+  {
+    "id": "406629c9-6796-4fe6-8a0a-1bc63b9a258a",
+    "title": "Forest Road at Night",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/forest-road-at-night-406629c9.png",
+    "preview": "assets/wallpapers/forest-road-at-night-406629c9.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:44:08.7478224\u002B00:00",
+    "size": "2.7 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Forest Road at Night"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Orange",
+      "Red"
+    ]
   }
 ]
