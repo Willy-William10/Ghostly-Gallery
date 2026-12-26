@@ -1430,5 +1430,37 @@
       "Cyan",
       "Gray"
     ]
+  },
+  {
+    "id": "4f8ffd6b-c2be-4b7d-8b3c-d8ae757c68db",
+    "title": "Geometric Pattern",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Abstract",
+    "aesthetic": "Geometric",
+    "style": "Geometric",
+    "state": "static",
+    "file": "assets/wallpapers/geometric-pattern-4f8ffd6b.png",
+    "preview": "assets/wallpapers/geometric-pattern-4f8ffd6b.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:50:28.0132792\u002B00:00",
+    "size": "33 KB",
+    "tags": [
+      "Wallpaper",
+      "Abstract",
+      "Geometric",
+      "Static",
+      "One Dark",
+      "Geometric Pattern"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Pink",
+      "Cyan"
+    ]
   }
 ]
