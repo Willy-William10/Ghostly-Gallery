@@ -1650,5 +1650,37 @@
       "Gray",
       "Orange"
     ]
+  },
+  {
+    "id": "badc0ee4-8dd2-4479-b5e2-63add075ded6",
+    "title": "Tetris Blocks",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Gaming",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/tetris-blocks-badc0ee4.png",
+    "preview": "assets/wallpapers/tetris-blocks-badc0ee4.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:51:00.0766083\u002B00:00",
+    "size": "34 KB",
+    "tags": [
+      "Wallpaper",
+      "Gaming",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Tetris Blocks"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Cyan",
+      "Purple"
+    ]
   }
 ]
