@@ -4375,5 +4375,37 @@
       "Gray",
       "Purple"
     ]
+  },
+  {
+    "id": "602b986f-55ff-4a3f-85d2-81cec22ca62f",
+    "title": "i3 Window Manager Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/i3-window-manager-logo-602b986f.png",
+    "preview": "assets/wallpapers/i3-window-manager-logo-602b986f.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:57:55.5108912\u002B00:00",
+    "size": "61 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "One Dark",
+      "i3 Window Manager Logo"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Pink",
+      "Purple"
+    ]
   }
 ]
