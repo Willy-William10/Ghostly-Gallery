@@ -2441,5 +2441,37 @@
       "Red",
       "Purple"
     ]
+  },
+  {
+    "id": "6114d28d-b4c1-41b8-857a-d1859b7e9639",
+    "title": "Balloon Figure",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/balloon-figure-6114d28d.png",
+    "preview": "assets/wallpapers/balloon-figure-6114d28d.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:53:27.8771783\u002B00:00",
+    "size": "383 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Balloon Figure"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Cyan",
+      "Red"
+    ]
   }
 ]
