@@ -1841,5 +1841,34 @@
       "Black",
       "Cyan"
     ]
+  },
+  {
+    "id": "b29fea24-a0e6-4f6b-9785-f90d42a96908",
+    "title": "Fern Leaves",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Nature",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/fern-leaves-b29fea24.jpg",
+    "preview": "assets/wallpapers/fern-leaves-b29fea24.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:51:51.5977372\u002B00:00",
+    "size": "1.9 MB",
+    "tags": [
+      "Wallpaper",
+      "Nature",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Fern Leaves"
+    ],
+    "colors": [
+      "Blue"
+    ]
   }
 ]
