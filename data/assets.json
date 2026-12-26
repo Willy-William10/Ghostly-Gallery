@@ -8482,5 +8482,37 @@
       "Red",
       "Pink"
     ]
+  },
+  {
+    "id": "137c4e31-db19-4c72-b493-bb0cd2d2601e",
+    "title": "Desert Dome Dusk",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/desert-dome-dusk-137c4e31.png",
+    "preview": "assets/wallpapers/desert-dome-dusk-137c4e31.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:21:56.9716658\u002B00:00",
+    "size": "4 MB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Desert Dome Dusk"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Pink",
+      "Gray"
+    ]
   }
 ]
