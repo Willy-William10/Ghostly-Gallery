@@ -16350,5 +16350,37 @@
       "Cyan",
       "Silver"
     ]
+  },
+  {
+    "id": "9b32329d-3657-45cf-b92f-78bd3e56f542",
+    "title": "Rainy City Alley",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/rainy-city-alley-9b32329d.png",
+    "preview": "assets/wallpapers/rainy-city-alley-9b32329d.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:50:24.8759317\u002B00:00",
+    "size": "5.3 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Rainy City Alley"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Pink",
+      "Purple"
+    ]
   }
 ]
