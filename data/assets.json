@@ -16984,5 +16984,35 @@
       "White",
       "Silver"
     ]
+  },
+  {
+    "id": "ffad2cff-e464-47e9-aa5a-9179e862cb6c",
+    "title": "Whale in the Deep",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/whale-in-the-deep-ffad2cff.png",
+    "preview": "assets/wallpapers/whale-in-the-deep-ffad2cff.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:55:30.4903538\u002B00:00",
+    "size": "250 KB",
+    "tags": [
+      "Wallpaper",
+      "Animals",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Whale in the Deep"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan"
+    ]
   }
 ]
