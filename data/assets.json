@@ -16159,5 +16159,36 @@
       "Blue",
       "Cyan"
     ]
+  },
+  {
+    "id": "f7238f72-d336-4738-a930-c0a5205e0d95",
+    "title": "Ocean Waves from Above",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/ocean-waves-from-above-f7238f72.png",
+    "preview": "assets/wallpapers/ocean-waves-from-above-f7238f72.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:49:10.4234967\u002B00:00",
+    "size": "5.6 MB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Ocean Waves from Above"
+    ],
+    "colors": [
+      "Gray",
+      "Blue",
+      "Cyan"
+    ]
   }
 ]
