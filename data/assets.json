@@ -7288,5 +7288,36 @@
       "Yellow",
       "Orange"
     ]
+  },
+  {
+    "id": "fa5ab1c8-183d-4123-b323-3d97e8db366c",
+    "title": "Nord naruto",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/nord-naruto-fa5ab1c8.png",
+    "preview": "assets/wallpapers/nord-naruto-fa5ab1c8.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:17:52.2682691\u002B00:00",
+    "size": "13 KB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Nord",
+      "Nord naruto"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Pink",
+      "Purple"
+    ]
   }
 ]
