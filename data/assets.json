@@ -12956,5 +12956,37 @@
       "Pink",
       "Orange"
     ]
+  },
+  {
+    "id": "a38dc987-7276-4474-a63e-b1c698a78dae",
+    "title": "Debian galaxy",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/debian-galaxy-a38dc987.png",
+    "preview": "assets/wallpapers/debian-galaxy-a38dc987.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:35:47.2110934\u002B00:00",
+    "size": "229 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "Nord",
+      "Debian galaxy"
+    ],
+    "colors": [
+      "Blue",
+      "Purple",
+      "Pink",
+      "Red"
+    ]
   }
 ]
