@@ -12860,5 +12860,37 @@
       "Pink",
       "Purple"
     ]
+  },
+  {
+    "id": "8a042d3c-372d-468c-aa9f-568fce0ec00d",
+    "title": "Astronaut over the Ocean",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Space",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/astronaut-over-the-ocean-8a042d3c.png",
+    "preview": "assets/wallpapers/astronaut-over-the-ocean-8a042d3c.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:35:32.3721973\u002B00:00",
+    "size": "5.5 MB",
+    "tags": [
+      "Wallpaper",
+      "Space",
+      "Photography",
+      "Static",
+      "Nord",
+      "Astronaut over the Ocean"
+    ],
+    "colors": [
+      "Cyan",
+      "Gray",
+      "Red",
+      "Blue"
+    ]
   }
 ]
