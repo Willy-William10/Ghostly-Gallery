@@ -9514,5 +9514,37 @@
     "colors": [
       "Blue"
     ]
+  },
+  {
+    "id": "cae659eb-2c1c-432b-9aab-864a06ab8488",
+    "title": "Chrome OS Earth 1",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Minimal",
+    "style": "Minimal",
+    "state": "static",
+    "file": "assets/wallpapers/chrome-os-earth-1-cae659eb.png",
+    "preview": "assets/wallpapers/chrome-os-earth-1-cae659eb.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:25:44.1246957\u002B00:00",
+    "size": "135 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Minimal",
+      "Static",
+      "Nord",
+      "Chrome OS Earth 1"
+    ],
+    "colors": [
+      "White",
+      "Yellow",
+      "Red",
+      "Orange"
+    ]
   }
 ]
