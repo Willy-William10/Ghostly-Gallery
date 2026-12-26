@@ -11141,5 +11141,35 @@
       "Silver",
       "White"
     ]
+  },
+  {
+    "id": "d53218bc-8a34-4c89-83fa-4f6d3a672efc",
+    "title": "Zorin OS Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/zorin-os-logo-d53218bc.png",
+    "preview": "assets/wallpapers/zorin-os-logo-d53218bc.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:30:22.7846677\u002B00:00",
+    "size": "79 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "Nord",
+      "Zorin OS Logo"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan"
+    ]
   }
 ]
