@@ -15940,5 +15940,37 @@
       "Cyan",
       "Silver"
     ]
+  },
+  {
+    "id": "1e2e2769-3e27-41b8-aec6-4b89ff8ff62d",
+    "title": "Neon City Signs",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/neon-city-signs-1e2e2769.png",
+    "preview": "assets/wallpapers/neon-city-signs-1e2e2769.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:48:09.0629363\u002B00:00",
+    "size": "1.9 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Neon City Signs"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Pink",
+      "Cyan"
+    ]
   }
 ]
