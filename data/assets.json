@@ -16190,5 +16190,37 @@
       "Blue",
       "Cyan"
     ]
+  },
+  {
+    "id": "39af1481-0b18-4df2-9a08-140191b8fc0f",
+    "title": "Open Basketball Court",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Sports",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/open-basketball-court-39af1481.png",
+    "preview": "assets/wallpapers/open-basketball-court-39af1481.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:49:23.7317349\u002B00:00",
+    "size": "5 MB",
+    "tags": [
+      "Wallpaper",
+      "Sports",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Open Basketball Court"
+    ],
+    "colors": [
+      "Cyan",
+      "Blue",
+      "White",
+      "Silver"
+    ]
   }
 ]
