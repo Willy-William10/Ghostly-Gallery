@@ -1214,5 +1214,37 @@
       "Green",
       "Red"
     ]
+  },
+  {
+    "id": "eb226d4d-f40f-4499-89e5-6df4bd19dd49",
+    "title": "Abstract One Dark Wallpaper",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Abstract",
+    "aesthetic": "Geometric",
+    "style": "Geometric",
+    "state": "static",
+    "file": "assets/wallpapers/abstract-one-dark-wallpaper-eb226d4d.png",
+    "preview": "assets/wallpapers/abstract-one-dark-wallpaper-eb226d4d.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:49:58.8990784\u002B00:00",
+    "size": "47 KB",
+    "tags": [
+      "Wallpaper",
+      "Abstract",
+      "Geometric",
+      "Static",
+      "One Dark",
+      "Abstract One Dark Wallpaper"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "Green",
+      "Red"
+    ]
   }
 ]
