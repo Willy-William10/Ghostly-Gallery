@@ -11585,5 +11585,37 @@
       "Pink",
       "Cyan"
     ]
+  },
+  {
+    "id": "84fa9bb0-2d4e-4775-909e-7b9fa710e1ed",
+    "title": "Mojave Desert Dynamic Wallpaper 12",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/mojave-desert-dynamic-wallpaper-12-84fa9bb0.jpeg",
+    "preview": "assets/wallpapers/mojave-desert-dynamic-wallpaper-12-84fa9bb0.jpeg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:31:39.1897048\u002B00:00",
+    "size": "636 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Mojave Desert Dynamic Wallpaper 12"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "Red",
+      "Purple"
+    ]
   }
 ]
