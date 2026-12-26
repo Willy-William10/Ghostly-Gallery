@@ -5041,5 +5041,37 @@
     "colors": [
       "Blue"
     ]
+  },
+  {
+    "id": "03759fd4-6e73-485b-b2e8-cf76dfaf5c45",
+    "title": "Layered Mountain Art 01",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/layered-mountain-art-01-03759fd4.png",
+    "preview": "assets/wallpapers/layered-mountain-art-01-03759fd4.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:12:37.7328616\u002B00:00",
+    "size": "216 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Layered Mountain Art 01"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Cyan",
+      "White"
+    ]
   }
 ]
