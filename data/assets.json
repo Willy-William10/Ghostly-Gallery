@@ -6385,5 +6385,36 @@
       "Gray",
       "Blue"
     ]
+  },
+  {
+    "id": "9ae08d18-9ce1-4543-b354-5f3104110eb1",
+    "title": "Anime Girl Portrait",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-girl-portrait-9ae08d18.png",
+    "preview": "assets/wallpapers/anime-girl-portrait-9ae08d18.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:15:44.8158967\u002B00:00",
+    "size": "931 KB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Nord",
+      "Anime Girl Portrait"
+    ],
+    "colors": [
+      "Blue",
+      "Orange",
+      "Gray",
+      "Pink"
+    ]
   }
 ]
