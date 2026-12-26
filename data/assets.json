@@ -13050,5 +13050,35 @@
       "Yellow",
       "Cyan"
     ]
+  },
+  {
+    "id": "baaf8089-9f20-4ab9-8b48-e2cb51c2647f",
+    "title": "High Tech Globe",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/high-tech-globe-baaf8089.png",
+    "preview": "assets/wallpapers/high-tech-globe-baaf8089.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:36:02.7497542\u002B00:00",
+    "size": "752 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Nord",
+      "High Tech Globe"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan"
+    ]
   }
 ]
