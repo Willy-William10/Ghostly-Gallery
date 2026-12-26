@@ -14589,5 +14589,37 @@
       "Yellow",
       "Cyan"
     ]
+  },
+  {
+    "id": "3e05acc9-1f26-4758-9795-59a11dc7b473",
+    "title": "Vintage Food Truck",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/vintage-food-truck-3e05acc9.png",
+    "preview": "assets/wallpapers/vintage-food-truck-3e05acc9.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:40:27.3383534\u002B00:00",
+    "size": "49 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Vintage Food Truck"
+    ],
+    "colors": [
+      "Yellow",
+      "White",
+      "Red",
+      "Orange"
+    ]
   }
 ]
