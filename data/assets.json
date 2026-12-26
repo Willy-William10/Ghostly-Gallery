@@ -15724,5 +15724,37 @@
       "White",
       "Cyan"
     ]
+  },
+  {
+    "id": "dfb24680-2395-47ac-9077-2c6eaf455dfd",
+    "title": "Moonlit Mountains",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/moonlit-mountains-dfb24680.png",
+    "preview": "assets/wallpapers/moonlit-mountains-dfb24680.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:46:38.2701535\u002B00:00",
+    "size": "4.6 MB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Moonlit Mountains"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Pink",
+      "Red"
+    ]
   }
 ]
