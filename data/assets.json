@@ -15031,5 +15031,37 @@
       "Red",
       "Purple"
     ]
+  },
+  {
+    "id": "dd3c2661-21aa-4a34-b2a4-b45c015ab764",
+    "title": "City Tower at Night",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/city-tower-at-night-dd3c2661.png",
+    "preview": "assets/wallpapers/city-tower-at-night-dd3c2661.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:42:36.8965610\u002B00:00",
+    "size": "4.7 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Nord",
+      "City Tower at Night"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Cyan",
+      "Pink"
+    ]
   }
 ]
