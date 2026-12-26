@@ -2125,5 +2125,37 @@
       "Gray",
       "Yellow"
     ]
+  },
+  {
+    "id": "c0e144d7-3d60-4bbf-a865-d35bddce1201",
+    "title": "Emacs Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/emacs-logo-c0e144d7.png",
+    "preview": "assets/wallpapers/emacs-logo-c0e144d7.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:52:46.5774099\u002B00:00",
+    "size": "91 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "One Dark",
+      "Emacs Logo"
+    ],
+    "colors": [
+      "Blue",
+      "Purple",
+      "Cyan",
+      "Silver"
+    ]
   }
 ]
