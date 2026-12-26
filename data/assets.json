@@ -11553,5 +11553,37 @@
       "Red",
       "White"
     ]
+  },
+  {
+    "id": "8f3c5b4c-d0a7-4035-98f3-8c708619b87b",
+    "title": "Mojave Desert Dynamic Wallpaper 11",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/mojave-desert-dynamic-wallpaper-11-8f3c5b4c.jpeg",
+    "preview": "assets/wallpapers/mojave-desert-dynamic-wallpaper-11-8f3c5b4c.jpeg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:31:33.3012174\u002B00:00",
+    "size": "771 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Mojave Desert Dynamic Wallpaper 11"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Pink",
+      "Cyan"
+    ]
   }
 ]
