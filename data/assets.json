@@ -8259,5 +8259,37 @@
       "Red",
       "Pink"
     ]
+  },
+  {
+    "id": "88a96219-1b6d-499b-8424-6fc5dc011ea1",
+    "title": "Artist Studio 02",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/artist-studio-02-88a96219.png",
+    "preview": "assets/wallpapers/artist-studio-02-88a96219.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:20:31.6795836\u002B00:00",
+    "size": "275 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Artist Studio 02"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Pink",
+      "Orange"
+    ]
   }
 ]
