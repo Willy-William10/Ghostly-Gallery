@@ -17269,5 +17269,37 @@
       "Pink",
       "Cyan"
     ]
+  },
+  {
+    "id": "20390b50-f936-476e-ae28-151629d1661a",
+    "title": "Neon City in the Rain",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/neon-city-in-the-rain-20390b50.png",
+    "preview": "assets/wallpapers/neon-city-in-the-rain-20390b50.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:56:38.6580465\u002B00:00",
+    "size": "354 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Neon City in the Rain"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "Purple",
+      "Red"
+    ]
   }
 ]
