@@ -15565,5 +15565,37 @@
       "Blue",
       "Gray"
     ]
+  },
+  {
+    "id": "d65fd2c6-28b3-431b-88fd-679ba97a3bac",
+    "title": "Lantern Lit Cafe Street",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/lantern-lit-cafe-street-d65fd2c6.png",
+    "preview": "assets/wallpapers/lantern-lit-cafe-street-d65fd2c6.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:45:46.3350012\u002B00:00",
+    "size": "7.7 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Lantern Lit Cafe Street"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Pink",
+      "Orange"
+    ]
   }
 ]
