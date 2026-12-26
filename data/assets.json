@@ -3714,5 +3714,37 @@
       "Cyan",
       "Green"
     ]
+  },
+  {
+    "id": "28bfa958-324e-4905-94fd-52b5a5ee50e1",
+    "title": "Forest Road",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/forest-road-28bfa958.jpg",
+    "preview": "assets/wallpapers/forest-road-28bfa958.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:56:30.0133578\u002B00:00",
+    "size": "725 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Forest Road"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Silver",
+      "Orange"
+    ]
   }
 ]
