@@ -2473,5 +2473,37 @@
       "Cyan",
       "Red"
     ]
+  },
+  {
+    "id": "5aee7140-9a51-40ef-b1bf-0422ca258848",
+    "title": "Chained Figure",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/chained-figure-5aee7140.png",
+    "preview": "assets/wallpapers/chained-figure-5aee7140.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:53:31.1817257\u002B00:00",
+    "size": "62 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Chained Figure"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Green",
+      "Cyan"
+    ]
   }
 ]
