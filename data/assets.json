@@ -13300,5 +13300,35 @@
       "Pink",
       "Purple"
     ]
+  },
+  {
+    "id": "b3575db0-a82d-4b6f-86da-7d3c40137e85",
+    "title": "Chemical nord",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/chemical-nord-b3575db0.png",
+    "preview": "assets/wallpapers/chemical-nord-b3575db0.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:36:45.7518600\u002B00:00",
+    "size": "455 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Chemical nord"
+    ],
+    "colors": [
+      "Blue",
+      "Purple"
+    ]
   }
 ]
