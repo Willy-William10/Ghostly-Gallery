@@ -4887,5 +4887,34 @@
       "Pink",
       "Purple"
     ]
+  },
+  {
+    "id": "294ca1f6-5b65-4fdf-b960-1f415ca57478",
+    "title": "Abstract Nord",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Abstract",
+    "aesthetic": "Geometric",
+    "style": "Geometric",
+    "state": "static",
+    "file": "assets/wallpapers/abstract-nord-294ca1f6.png",
+    "preview": "assets/wallpapers/abstract-nord-294ca1f6.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:12:08.5454007\u002B00:00",
+    "size": "136 KB",
+    "tags": [
+      "Wallpaper",
+      "Abstract",
+      "Geometric",
+      "Static",
+      "Nord",
+      "Abstract Nord"
+    ],
+    "colors": [
+      "Blue"
+    ]
   }
 ]
