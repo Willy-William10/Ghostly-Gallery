@@ -14967,5 +14967,37 @@
       "White",
       "Silver"
     ]
+  },
+  {
+    "id": "18251137-88ca-4d4e-912e-8f6421c1f4c1",
+    "title": "Breathe Among the Trees",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/breathe-among-the-trees-18251137.png",
+    "preview": "assets/wallpapers/breathe-among-the-trees-18251137.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:42:12.2170312\u002B00:00",
+    "size": "572 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Breathe Among the Trees"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Pink",
+      "Purple"
+    ]
   }
 ]
