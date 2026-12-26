@@ -14369,5 +14369,37 @@
       "White",
       "Red"
     ]
+  },
+  {
+    "id": "442c67ca-e081-432f-a354-2bcbe27fc562",
+    "title": "Driving through the City",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/driving-through-the-city-442c67ca.png",
+    "preview": "assets/wallpapers/driving-through-the-city-442c67ca.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:39:52.2963739\u002B00:00",
+    "size": "633 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Driving through the City"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Pink",
+      "Purple"
+    ]
   }
 ]
