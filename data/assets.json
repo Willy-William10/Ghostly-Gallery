@@ -13870,5 +13870,36 @@
       "Red",
       "Orange"
     ]
+  },
+  {
+    "id": "01e8f2b5-d657-411e-9d35-cfabddabc315",
+    "title": "CPU city",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Minimal",
+    "style": "Minimal",
+    "state": "static",
+    "file": "assets/wallpapers/cpu-city-01e8f2b5.png",
+    "preview": "assets/wallpapers/cpu-city-01e8f2b5.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:38:16.4642204\u002B00:00",
+    "size": "616 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Minimal",
+      "Static",
+      "Nord",
+      "CPU city"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "Gray"
+    ]
   }
 ]
