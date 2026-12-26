@@ -6509,5 +6509,36 @@
       "Gray",
       "Cyan"
     ]
+  },
+  {
+    "id": "0197bc98-ed31-4208-9fe7-c5af7a53d1d8",
+    "title": "Anime Girl with a Gun",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-girl-with-a-gun-0197bc98.png",
+    "preview": "assets/wallpapers/anime-girl-with-a-gun-0197bc98.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:16:03.0543065\u002B00:00",
+    "size": "515 KB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Nord",
+      "Anime Girl with a Gun"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "Gray",
+      "Red"
+    ]
   }
 ]
