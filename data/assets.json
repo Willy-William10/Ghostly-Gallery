@@ -5200,5 +5200,35 @@
       "White",
       "Silver"
     ]
+  },
+  {
+    "id": "70fec564-c532-4d40-be59-a9303674a538",
+    "title": "Nordic Heroin",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Abstract",
+    "aesthetic": "Geometric",
+    "style": "Geometric",
+    "state": "static",
+    "file": "assets/wallpapers/nordic-heroin-70fec564.png",
+    "preview": "assets/wallpapers/nordic-heroin-70fec564.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:13:01.6658032\u002B00:00",
+    "size": "59 KB",
+    "tags": [
+      "Wallpaper",
+      "Abstract",
+      "Geometric",
+      "Static",
+      "Nord",
+      "Nordic Heroin"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan"
+    ]
   }
 ]
