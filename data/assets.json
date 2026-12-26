@@ -12613,5 +12613,37 @@
       "Orange",
       "Pink"
     ]
+  },
+  {
+    "id": "5f561193-bdf3-41c8-8999-f0f2af2d3f4d",
+    "title": "Sunset",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/sunset-5f561193.png",
+    "preview": "assets/wallpapers/sunset-5f561193.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:34:34.4907043\u002B00:00",
+    "size": "248 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Sunset"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "Red",
+      "Purple"
+    ]
   }
 ]
