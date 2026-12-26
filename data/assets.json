@@ -2505,5 +2505,37 @@
       "Green",
       "Cyan"
     ]
+  },
+  {
+    "id": "18a35bef-386e-4a17-9cb2-c56b77866fa0",
+    "title": "Darth Revan",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/darth-revan-18a35bef.png",
+    "preview": "assets/wallpapers/darth-revan-18a35bef.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:53:41.6088071\u002B00:00",
+    "size": "1.1 MB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Darth Revan"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Red",
+      "Green"
+    ]
   }
 ]
