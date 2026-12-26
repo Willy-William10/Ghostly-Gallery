@@ -2537,5 +2537,37 @@
       "Red",
       "Green"
     ]
+  },
+  {
+    "id": "a3894815-05d5-4620-895a-ef9a36419a39",
+    "title": "F Society Hacker Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/f-society-hacker-logo-a3894815.png",
+    "preview": "assets/wallpapers/f-society-hacker-logo-a3894815.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:53:48.0308047\u002B00:00",
+    "size": "432 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "One Dark",
+      "F Society Hacker Logo"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Gray",
+      "Purple"
+    ]
   }
 ]
