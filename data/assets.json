@@ -14218,5 +14218,34 @@
       "Blue",
       "Cyan"
     ]
+  },
+  {
+    "id": "dbaaa472-a8d6-4f59-b3ee-4f174e069a49",
+    "title": "Keyboard",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Minimal",
+    "style": "Minimal",
+    "state": "static",
+    "file": "assets/wallpapers/keyboard-dbaaa472.png",
+    "preview": "assets/wallpapers/keyboard-dbaaa472.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:39:22.2338057\u002B00:00",
+    "size": "192 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Minimal",
+      "Static",
+      "Nord",
+      "Keyboard"
+    ],
+    "colors": [
+      "Blue"
+    ]
   }
 ]
