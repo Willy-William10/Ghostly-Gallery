@@ -15692,5 +15692,37 @@
       "Gray",
       "Silver"
     ]
+  },
+  {
+    "id": "f1b71101-972d-491d-9eb9-dbe9660682c5",
+    "title": "Modern Office Building",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/modern-office-building-f1b71101.png",
+    "preview": "assets/wallpapers/modern-office-building-f1b71101.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:46:22.9569207\u002B00:00",
+    "size": "5 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Modern Office Building"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "White",
+      "Cyan"
+    ]
   }
 ]
