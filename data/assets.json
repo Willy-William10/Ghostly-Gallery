@@ -16920,5 +16920,37 @@
       "Gray",
       "Blue"
     ]
+  },
+  {
+    "id": "79b0afde-1523-4fcd-841d-fe5bf43c4f43",
+    "title": "Torii Gate over the Sea",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/torii-gate-over-the-sea-79b0afde.png",
+    "preview": "assets/wallpapers/torii-gate-over-the-sea-79b0afde.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:55:08.7887741\u002B00:00",
+    "size": "5.5 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Torii Gate over the Sea"
+    ],
+    "colors": [
+      "Blue",
+      "Silver",
+      "Cyan",
+      "Pink"
+    ]
   }
 ]
