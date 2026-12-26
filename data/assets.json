@@ -4759,5 +4759,37 @@
       "Blue",
       "Gray"
     ]
+  },
+  {
+    "id": "07bf94c4-5190-40fe-b48a-1f026bc5ec3e",
+    "title": "Abstract Color Pattern 06",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Abstract",
+    "aesthetic": "Geometric",
+    "style": "Geometric",
+    "state": "static",
+    "file": "assets/wallpapers/abstract-color-pattern-06-07bf94c4.png",
+    "preview": "assets/wallpapers/abstract-color-pattern-06-07bf94c4.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:11:48.8615334\u002B00:00",
+    "size": "465 KB",
+    "tags": [
+      "Wallpaper",
+      "Abstract",
+      "Geometric",
+      "Static",
+      "Nord",
+      "Abstract Color Pattern 06"
+    ],
+    "colors": [
+      "Blue",
+      "White",
+      "Gray",
+      "Silver"
+    ]
   }
 ]
