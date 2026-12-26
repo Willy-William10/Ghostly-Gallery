@@ -15218,5 +15218,34 @@
       "Purple",
       "Red"
     ]
+  },
+  {
+    "id": "1de8fac0-64b7-49b7-8a75-21521d88bdfd",
+    "title": "Do Something Great",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/do-something-great-1de8fac0.png",
+    "preview": "assets/wallpapers/do-something-great-1de8fac0.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:43:44.9117775\u002B00:00",
+    "size": "322 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Do Something Great"
+    ],
+    "colors": [
+      "Blue"
+    ]
   }
 ]
