@@ -13173,5 +13173,36 @@
     "colors": [
       "Blue"
     ]
+  },
+  {
+    "id": "b8e7627a-e74e-44b9-962b-337f85f67b15",
+    "title": "Outer Space",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Space",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/outer-space-b8e7627a.png",
+    "preview": "assets/wallpapers/outer-space-b8e7627a.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:36:26.2132330\u002B00:00",
+    "size": "2.5 MB",
+    "tags": [
+      "Wallpaper",
+      "Space",
+      "Photography",
+      "Static",
+      "Nord",
+      "Outer Space"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "Purple"
+    ]
   }
 ]
