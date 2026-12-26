@@ -1587,5 +1587,37 @@
       "Blue",
       "Purple"
     ]
+  },
+  {
+    "id": "2887f881-0374-4b6f-8bad-5aef23254936",
+    "title": "Rice Bowl Icon",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/rice-bowl-icon-2887f881.png",
+    "preview": "assets/wallpapers/rice-bowl-icon-2887f881.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:50:52.5613302\u002B00:00",
+    "size": "21 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Rice Bowl Icon"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Silver",
+      "White"
+    ]
   }
 ]
