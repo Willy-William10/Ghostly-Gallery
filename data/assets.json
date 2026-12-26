@@ -16606,5 +16606,36 @@
       "Gray",
       "Orange"
     ]
+  },
+  {
+    "id": "effddfe0-de6b-4240-b58e-54020e866855",
+    "title": "Sea Rocks",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/sea-rocks-effddfe0.png",
+    "preview": "assets/wallpapers/sea-rocks-effddfe0.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:52:29.5628566\u002B00:00",
+    "size": "4 MB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Sea Rocks"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "Gray"
+    ]
   }
 ]
