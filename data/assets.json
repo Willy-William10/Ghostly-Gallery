@@ -2345,5 +2345,37 @@
       "Blue",
       "Purple"
     ]
+  },
+  {
+    "id": "9fb31136-a048-493c-9b95-d6c5b2687585",
+    "title": "Neovim Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/neovim-logo-9fb31136.png",
+    "preview": "assets/wallpapers/neovim-logo-9fb31136.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:53:15.5034538\u002B00:00",
+    "size": "47 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "One Dark",
+      "Neovim Logo"
+    ],
+    "colors": [
+      "Blue",
+      "Green",
+      "Cyan",
+      "Teal"
+    ]
   }
 ]
