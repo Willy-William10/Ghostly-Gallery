@@ -1182,5 +1182,37 @@
       "Cyan",
       "Gray"
     ]
+  },
+  {
+    "id": "88cd7be3-7f17-4160-9bce-cc9b70db4b50",
+    "title": "Windows Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/windows-logo-88cd7be3.png",
+    "preview": "assets/wallpapers/windows-logo-88cd7be3.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:46:27.2223643\u002B00:00",
+    "size": "41 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "One Dark",
+      "Windows Logo"
+    ],
+    "colors": [
+      "Blue",
+      "Orange",
+      "Green",
+      "Red"
+    ]
   }
 ]
