@@ -3171,5 +3171,37 @@
       "Orange",
       "Blue"
     ]
+  },
+  {
+    "id": "841203de-0af4-4cd5-be76-d3e78407f606",
+    "title": "Neon City",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/neon-city-841203de.png",
+    "preview": "assets/wallpapers/neon-city-841203de.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:55:06.8540082\u002B00:00",
+    "size": "2.3 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "One Dark",
+      "Neon City"
+    ],
+    "colors": [
+      "Black",
+      "Pink",
+      "Blue",
+      "Purple"
+    ]
   }
 ]
