@@ -10895,5 +10895,34 @@
       "White",
       "Teal"
     ]
+  },
+  {
+    "id": "560f5834-0256-46e5-b911-fa17bdad9ab9",
+    "title": "Pastel Landscape at Night",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/pastel-landscape-at-night-560f5834.png",
+    "preview": "assets/wallpapers/pastel-landscape-at-night-560f5834.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:29:44.0983682\u002B00:00",
+    "size": "1 MB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Nord",
+      "Pastel Landscape at Night"
+    ],
+    "colors": [
+      "Blue"
+    ]
   }
 ]
