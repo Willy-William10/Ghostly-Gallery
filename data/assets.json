@@ -4567,5 +4567,37 @@
       "Pink",
       "Purple"
     ]
+  },
+  {
+    "id": "50d9e441-d2cf-450e-8dd1-2687b37b284a",
+    "title": "XMonad Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/xmonad-logo-50d9e441.png",
+    "preview": "assets/wallpapers/xmonad-logo-50d9e441.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:58:17.3324177\u002B00:00",
+    "size": "65 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "One Dark",
+      "XMonad Logo"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "Red",
+      "Gray"
+    ]
   }
 ]
