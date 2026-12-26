@@ -4855,5 +4855,37 @@
       "Cyan",
       "Orange"
     ]
+  },
+  {
+    "id": "d4a0cfa3-d72e-4c2a-812b-261dd3a697b6",
+    "title": "Abstract Color Study",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Abstract",
+    "aesthetic": "Geometric",
+    "style": "Geometric",
+    "state": "static",
+    "file": "assets/wallpapers/abstract-color-study-d4a0cfa3.png",
+    "preview": "assets/wallpapers/abstract-color-study-d4a0cfa3.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:12:03.8802850\u002B00:00",
+    "size": "2.1 MB",
+    "tags": [
+      "Wallpaper",
+      "Abstract",
+      "Geometric",
+      "Static",
+      "Nord",
+      "Abstract Color Study"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Pink",
+      "Purple"
+    ]
   }
 ]
