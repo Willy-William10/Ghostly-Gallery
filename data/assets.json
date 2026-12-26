@@ -4948,5 +4948,37 @@
       "Green",
       "Blue"
     ]
+  },
+  {
+    "id": "85fbb101-75f0-493a-911a-7c4b474cbf4c",
+    "title": "Fluid Color Pattern 02",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Abstract",
+    "aesthetic": "Geometric",
+    "style": "Geometric",
+    "state": "static",
+    "file": "assets/wallpapers/fluid-color-pattern-02-85fbb101.png",
+    "preview": "assets/wallpapers/fluid-color-pattern-02-85fbb101.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:12:25.4711586\u002B00:00",
+    "size": "2.3 MB",
+    "tags": [
+      "Wallpaper",
+      "Abstract",
+      "Geometric",
+      "Static",
+      "Nord",
+      "Fluid Color Pattern 02"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Pink",
+      "Purple"
+    ]
   }
 ]
