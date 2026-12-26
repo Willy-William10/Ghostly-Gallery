@@ -17142,5 +17142,37 @@
       "Purple",
       "Gray"
     ]
+  },
+  {
+    "id": "bc6a2da9-f4f9-4c53-9cd9-73832fbb12e9",
+    "title": "City Street Crossing",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/city-street-crossing-bc6a2da9.png",
+    "preview": "assets/wallpapers/city-street-crossing-bc6a2da9.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T09:56:10.0298784\u002B00:00",
+    "size": "683 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Nord",
+      "City Street Crossing"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Cyan",
+      "White"
+    ]
   }
 ]
