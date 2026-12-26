@@ -4311,5 +4311,37 @@
       "Cyan",
       "Purple"
     ]
+  },
+  {
+    "id": "adb48d7e-4079-4f09-af6a-4bbf33902583",
+    "title": "GNOME Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/gnome-logo-adb48d7e.png",
+    "preview": "assets/wallpapers/gnome-logo-adb48d7e.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-26T08:57:47.8824720\u002B00:00",
+    "size": "83 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "One Dark",
+      "GNOME Logo"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Pink",
+      "Purple"
+    ]
   }
 ]
