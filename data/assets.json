@@ -30624,5 +30624,35 @@
       "Cyan",
       "Orange"
     ]
+  },
+  {
+    "id": "83b09bc7-df51-4dc4-934c-004932454bc3",
+    "title": "Anime Friends at a Concert 02",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-friends-at-a-concert-02-83b09bc7.png",
+    "preview": "assets/wallpapers/anime-friends-at-a-concert-02-83b09bc7.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:17:12.6768809\u002B00:00",
+    "size": "5 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Friends at a Concert 02"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "Gray",
+      "Red"
+    ]
   }
 ]
