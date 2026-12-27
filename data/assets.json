@@ -33292,5 +33292,35 @@
       "White",
       "Red"
     ]
+  },
+  {
+    "id": "01bc18c7-7208-4dec-a1ca-655651b2eea1",
+    "title": "Anime Girl with a Red Umbrella",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-girl-with-a-red-umbrella-01bc18c7.png",
+    "preview": "assets/wallpapers/anime-girl-with-a-red-umbrella-01bc18c7.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:33:17.2262701\u002B00:00",
+    "size": "3.6 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Girl with a Red Umbrella"
+    ],
+    "colors": [
+      "Orange",
+      "Gray",
+      "Cyan",
+      "Blue"
+    ]
   }
 ]
