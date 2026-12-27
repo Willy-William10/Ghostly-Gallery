@@ -24486,5 +24486,37 @@
       "Gray",
       "Silver"
     ]
+  },
+  {
+    "id": "40e67f0d-3acb-4d93-a2b3-286c2486ff27",
+    "title": "Abandoned Train Station",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/abandoned-train-station-40e67f0d.jpg",
+    "preview": "assets/wallpapers/abandoned-train-station-40e67f0d.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:49:31.9036575\u002B00:00",
+    "size": "1 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Abandoned Train Station"
+    ],
+    "colors": [
+      "Blue",
+      "Green",
+      "Gray",
+      "Cyan"
+    ]
   }
 ]
