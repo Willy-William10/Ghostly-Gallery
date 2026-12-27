@@ -30114,5 +30114,35 @@
       "Black",
       "Cyan"
     ]
+  },
+  {
+    "id": "ee01419d-343f-418c-9d8d-29bf3a8150dd",
+    "title": "Anime Cast Group Portrait",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-cast-group-portrait-ee01419d.png",
+    "preview": "assets/wallpapers/anime-cast-group-portrait-ee01419d.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:13:41.8138880\u002B00:00",
+    "size": "7.6 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Cast Group Portrait"
+    ],
+    "colors": [
+      "Orange",
+      "White",
+      "Red",
+      "Pink"
+    ]
   }
 ]
