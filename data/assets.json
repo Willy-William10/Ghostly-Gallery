@@ -21793,5 +21793,37 @@
       "White",
       "Purple"
     ]
+  },
+  {
+    "id": "41be9dbd-75a8-4b1f-b1bf-24e9679b5ca3",
+    "title": "Lantern Lit Street",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/lantern-lit-street-41be9dbd.png",
+    "preview": "assets/wallpapers/lantern-lit-street-41be9dbd.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:36:43.5510745\u002B00:00",
+    "size": "1.4 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Lantern Lit Street"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "Purple",
+      "Red"
+    ]
   }
 ]
