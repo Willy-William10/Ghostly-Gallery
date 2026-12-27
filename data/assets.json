@@ -28653,5 +28653,37 @@
       "Gray",
       "Purple"
     ]
+  },
+  {
+    "id": "e035258a-5501-41f5-8351-d13a3c9a89a4",
+    "title": "City harbor",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/city-harbor-e035258a.png",
+    "preview": "assets/wallpapers/city-harbor-e035258a.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:06:17.3221114\u002B00:00",
+    "size": "3.6 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "City harbor"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Purple",
+      "Pink"
+    ]
   }
 ]
