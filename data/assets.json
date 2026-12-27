@@ -31463,5 +31463,35 @@
       "Blue",
       "Cyan"
     ]
+  },
+  {
+    "id": "46b774b2-e530-423c-846b-609b2e713666",
+    "title": "Anime Friends Under the Stars",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-friends-under-the-stars-46b774b2.png",
+    "preview": "assets/wallpapers/anime-friends-under-the-stars-46b774b2.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:22:13.1853609\u002B00:00",
+    "size": "4.8 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Friends Under the Stars"
+    ],
+    "colors": [
+      "White",
+      "Blue",
+      "Gray",
+      "Purple"
+    ]
   }
 ]
