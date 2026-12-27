@@ -28907,5 +28907,37 @@
       "Black",
       "Silver"
     ]
+  },
+  {
+    "id": "3e77737b-c1d0-49f3-994d-be56fd4fbc1c",
+    "title": "Desolate city 2",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/desolate-city-2-3e77737b.jpg",
+    "preview": "assets/wallpapers/desolate-city-2-3e77737b.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:07:11.5397609\u002B00:00",
+    "size": "237 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Desolate city 2"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "White",
+      "Gray"
+    ]
   }
 ]
