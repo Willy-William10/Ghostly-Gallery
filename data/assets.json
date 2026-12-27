@@ -34073,5 +34073,35 @@
       "Orange",
       "Red"
     ]
+  },
+  {
+    "id": "b47bd450-e99e-4ec0-8ffc-7e6d2f702731",
+    "title": "Friends Sharing a Meal",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/friends-sharing-a-meal-b47bd450.png",
+    "preview": "assets/wallpapers/friends-sharing-a-meal-b47bd450.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:38:20.5941561\u002B00:00",
+    "size": "4 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Friends Sharing a Meal"
+    ],
+    "colors": [
+      "Orange",
+      "Gray",
+      "Blue",
+      "Yellow"
+    ]
   }
 ]
