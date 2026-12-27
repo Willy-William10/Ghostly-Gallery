@@ -34703,5 +34703,35 @@
       "Gray",
       "White"
     ]
+  },
+  {
+    "id": "e88aa659-0bce-4c0e-bed1-6fb199b1b686",
+    "title": "Two Anime Friends by the Sea",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/two-anime-friends-by-the-sea-e88aa659.png",
+    "preview": "assets/wallpapers/two-anime-friends-by-the-sea-e88aa659.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:43:27.6995814\u002B00:00",
+    "size": "4.4 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Two Anime Friends by the Sea"
+    ],
+    "colors": [
+      "Orange",
+      "Black",
+      "Red",
+      "Yellow"
+    ]
   }
 ]
