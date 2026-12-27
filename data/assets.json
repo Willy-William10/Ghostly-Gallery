@@ -29290,5 +29290,36 @@
       "Purple",
       "Red"
     ]
+  },
+  {
+    "id": "5c708c23-8b99-48a8-aa83-dd6d44d5649b",
+    "title": "Lighthouse",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/lighthouse-5c708c23.jpg",
+    "preview": "assets/wallpapers/lighthouse-5c708c23.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:08:23.1068409\u002B00:00",
+    "size": "1.9 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Lighthouse"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "White"
+    ]
   }
 ]
