@@ -27479,5 +27479,37 @@
       "Cyan",
       "Teal"
     ]
+  },
+  {
+    "id": "f722ca25-b515-4ba2-b93a-29ab96905f8c",
+    "title": "Pompeii Ruins",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/pompeii-ruins-f722ca25.png",
+    "preview": "assets/wallpapers/pompeii-ruins-f722ca25.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:00:50.3951896\u002B00:00",
+    "size": "12.5 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Pompeii Ruins"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "Purple",
+      "Red"
+    ]
   }
 ]
