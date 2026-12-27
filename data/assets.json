@@ -18720,5 +18720,37 @@
       "White",
       "Gray"
     ]
+  },
+  {
+    "id": "46f98a4a-5ff2-4258-bc1a-6ee153e08f08",
+    "title": "Fishing",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/fishing-46f98a4a.jpg",
+    "preview": "assets/wallpapers/fishing-46f98a4a.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:21:07.5495488\u002B00:00",
+    "size": "207 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Fishing"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Orange",
+      "Silver"
+    ]
   }
 ]
