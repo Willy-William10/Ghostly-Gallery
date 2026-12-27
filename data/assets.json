@@ -20112,5 +20112,37 @@
       "Red",
       "Gray"
     ]
+  },
+  {
+    "id": "4ee25e81-8803-43ff-b093-5aadd4de348d",
+    "title": "Samurai Illustration",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Fantasy",
+    "style": "Fantasy",
+    "state": "static",
+    "file": "assets/wallpapers/samurai-illustration-4ee25e81.jpg",
+    "preview": "assets/wallpapers/samurai-illustration-4ee25e81.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:26:13.4661414\u002B00:00",
+    "size": "686 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Fantasy",
+      "Static",
+      "Catppuccin",
+      "Samurai Illustration"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Yellow",
+      "Silver"
+    ]
   }
 ]
