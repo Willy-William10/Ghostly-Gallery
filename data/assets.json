@@ -31733,5 +31733,35 @@
       "Blue",
       "Silver"
     ]
+  },
+  {
+    "id": "e1b021d9-6281-487f-b61a-42df15e78779",
+    "title": "Anime Girl by a Window",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-girl-by-a-window-e1b021d9.png",
+    "preview": "assets/wallpapers/anime-girl-by-a-window-e1b021d9.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:23:53.8707668\u002B00:00",
+    "size": "3 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Girl by a Window"
+    ],
+    "colors": [
+      "White",
+      "Pink",
+      "Purple",
+      "Gray"
+    ]
   }
 ]
