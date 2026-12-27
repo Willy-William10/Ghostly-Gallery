@@ -20713,5 +20713,37 @@
       "Blue",
       "Gray"
     ]
+  },
+  {
+    "id": "665b788a-37d6-4244-812c-502a09803350",
+    "title": "Santa Cruz Lighthouse",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/santa-cruz-lighthouse-665b788a.webp",
+    "preview": "assets/wallpapers/santa-cruz-lighthouse-665b788a.webp",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:32:14.9809193\u002B00:00",
+    "size": "684 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Santa Cruz Lighthouse"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Gray",
+      "Silver"
+    ]
   }
 ]
