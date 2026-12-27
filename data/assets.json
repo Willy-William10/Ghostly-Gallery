@@ -30264,5 +30264,35 @@
       "Gray",
       "Purple"
     ]
+  },
+  {
+    "id": "fcd9c3c5-4d3a-44d1-9652-2d1328d36f9d",
+    "title": "Anime Character in a City",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-character-in-a-city-fcd9c3c5.png",
+    "preview": "assets/wallpapers/anime-character-in-a-city-fcd9c3c5.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:14:39.9732482\u002B00:00",
+    "size": "3.8 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Character in a City"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "White",
+      "Purple"
+    ]
   }
 ]
