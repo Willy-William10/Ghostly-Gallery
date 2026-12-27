@@ -18023,5 +18023,36 @@
       "Gray",
       "Silver"
     ]
+  },
+  {
+    "id": "d96e3389-589f-4876-bffe-6b99abd42c81",
+    "title": "Galaxy waves",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Space",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/galaxy-waves-d96e3389.jpg",
+    "preview": "assets/wallpapers/galaxy-waves-d96e3389.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:18:33.9315448\u002B00:00",
+    "size": "838 KB",
+    "tags": [
+      "Wallpaper",
+      "Space",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Galaxy waves"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Cyan"
+    ]
   }
 ]
