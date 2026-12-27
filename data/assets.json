@@ -26168,5 +26168,37 @@
       "Black",
       "Blue"
     ]
+  },
+  {
+    "id": "12638085-0a1b-4e96-81b6-ec6b3f435004",
+    "title": "Fantasy Battle Scene 15",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Fantasy",
+    "style": "Fantasy",
+    "state": "static",
+    "file": "assets/wallpapers/fantasy-battle-scene-15-12638085.jpg",
+    "preview": "assets/wallpapers/fantasy-battle-scene-15-12638085.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:56:21.0714215\u002B00:00",
+    "size": "190 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Fantasy",
+      "Static",
+      "Catppuccin",
+      "Fantasy Battle Scene 15"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Pink",
+      "Red"
+    ]
   }
 ]
