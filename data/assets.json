@@ -33592,5 +33592,35 @@
       "Green",
       "Olive"
     ]
+  },
+  {
+    "id": "3479ac1b-84cc-4519-9219-4e3fafb5bdce",
+    "title": "Anime Shrine in the Rain",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-shrine-in-the-rain-3479ac1b.png",
+    "preview": "assets/wallpapers/anime-shrine-in-the-rain-3479ac1b.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:35:03.7795631\u002B00:00",
+    "size": "5.1 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Shrine in the Rain"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Purple",
+      "Pink"
+    ]
   }
 ]
