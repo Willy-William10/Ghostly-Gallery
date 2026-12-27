@@ -32033,5 +32033,35 @@
       "White",
       "Cyan"
     ]
+  },
+  {
+    "id": "9c245abd-df16-4f7a-8ea0-45bab1c4f923",
+    "title": "Anime Girl in a Blue Room",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-girl-in-a-blue-room-9c245abd.png",
+    "preview": "assets/wallpapers/anime-girl-in-a-blue-room-9c245abd.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:25:35.6888233\u002B00:00",
+    "size": "2.9 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Girl in a Blue Room"
+    ],
+    "colors": [
+      "Orange",
+      "Red",
+      "Gray",
+      "Yellow"
+    ]
   }
 ]
