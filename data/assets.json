@@ -20588,5 +20588,37 @@
       "Black",
       "Gray"
     ]
+  },
+  {
+    "id": "89c455a8-b9b9-4188-b928-34377eab97fe",
+    "title": "Knights Radiant Battle",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Fantasy",
+    "style": "Fantasy",
+    "state": "static",
+    "file": "assets/wallpapers/knights-radiant-battle-89c455a8.jpg",
+    "preview": "assets/wallpapers/knights-radiant-battle-89c455a8.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:31:24.5321760\u002B00:00",
+    "size": "250 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Fantasy",
+      "Static",
+      "Catppuccin",
+      "Knights Radiant Battle"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Black",
+      "Silver"
+    ]
   }
 ]
