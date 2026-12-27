@@ -22522,5 +22522,37 @@
       "Black",
       "Gray"
     ]
+  },
+  {
+    "id": "9b13704e-4aac-445b-8798-b455a1b6180f",
+    "title": "Snowflakes",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/snowflakes-9b13704e.jpg",
+    "preview": "assets/wallpapers/snowflakes-9b13704e.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:39:58.3099813\u002B00:00",
+    "size": "857 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Snowflakes"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "White",
+      "Gray"
+    ]
   }
 ]
