@@ -24359,5 +24359,37 @@
     "colors": [
       "Blue"
     ]
+  },
+  {
+    "id": "bd87dc81-0975-49d2-b6f8-6d7e716c7595",
+    "title": "Old computer",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Minimal",
+    "style": "Minimal",
+    "state": "static",
+    "file": "assets/wallpapers/old-computer-bd87dc81.png",
+    "preview": "assets/wallpapers/old-computer-bd87dc81.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:49:09.3940842\u002B00:00",
+    "size": "10 MB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Minimal",
+      "Static",
+      "Catppuccin",
+      "Old computer"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "Black",
+      "Purple"
+    ]
   }
 ]
