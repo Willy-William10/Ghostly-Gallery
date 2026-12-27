@@ -24391,5 +24391,37 @@
       "Black",
       "Purple"
     ]
+  },
+  {
+    "id": "b37f7246-c28b-48ce-9856-80590996a5fa",
+    "title": "Retro 2 Theme",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Abstract",
+    "aesthetic": "Geometric",
+    "style": "Geometric",
+    "state": "animated",
+    "file": "assets/wallpapers/retro-2-theme-b37f7246.gif",
+    "preview": "assets/wallpapers/retro-2-theme-b37f7246.gif",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:49:13.8946627\u002B00:00",
+    "size": "89 KB",
+    "tags": [
+      "Wallpaper",
+      "Abstract",
+      "Geometric",
+      "Animated",
+      "Catppuccin",
+      "Retro 2 Theme"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "Purple",
+      "Pink"
+    ]
   }
 ]
