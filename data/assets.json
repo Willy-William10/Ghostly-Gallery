@@ -33142,5 +33142,35 @@
       "Orange",
       "Yellow"
     ]
+  },
+  {
+    "id": "6f0c2a82-fadc-42dd-b0bb-c379ae8b93ec",
+    "title": "Anime Girl with a Broom",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-girl-with-a-broom-6f0c2a82.png",
+    "preview": "assets/wallpapers/anime-girl-with-a-broom-6f0c2a82.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:32:24.8805887\u002B00:00",
+    "size": "2.7 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Girl with a Broom"
+    ],
+    "colors": [
+      "Orange",
+      "Yellow",
+      "Gray",
+      "White"
+    ]
   }
 ]
