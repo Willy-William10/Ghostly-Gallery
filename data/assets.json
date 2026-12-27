@@ -28971,5 +28971,37 @@
       "Cyan",
       "Purple"
     ]
+  },
+  {
+    "id": "c8a67a28-7cee-4554-91cd-81594d641517",
+    "title": "Fantasy city",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/fantasy-city-c8a67a28.jpg",
+    "preview": "assets/wallpapers/fantasy-city-c8a67a28.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:07:21.1160061\u002B00:00",
+    "size": "1 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Fantasy city"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Purple",
+      "Pink"
+    ]
   }
 ]
