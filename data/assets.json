@@ -22775,5 +22775,37 @@
       "Gray",
       "White"
     ]
+  },
+  {
+    "id": "cf078800-5d48-46db-9451-53f9037c3c03",
+    "title": "Tree Stump",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Nature",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/tree-stump-cf078800.jpg",
+    "preview": "assets/wallpapers/tree-stump-cf078800.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:41:04.9448267\u002B00:00",
+    "size": "397 KB",
+    "tags": [
+      "Wallpaper",
+      "Nature",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Tree Stump"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Gray",
+      "White"
+    ]
   }
 ]
