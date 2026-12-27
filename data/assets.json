@@ -22111,5 +22111,35 @@
       "Gray",
       "Cyan"
     ]
+  },
+  {
+    "id": "a5030299-cda8-4b0b-9bd3-7d7b98216014",
+    "title": "Night forest path",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Nature",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/night-forest-path-a5030299.png",
+    "preview": "assets/wallpapers/night-forest-path-a5030299.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:38:05.4625032\u002B00:00",
+    "size": "771 KB",
+    "tags": [
+      "Wallpaper",
+      "Nature",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Night forest path"
+    ],
+    "colors": [
+      "Blue",
+      "Black"
+    ]
   }
 ]
