@@ -34733,5 +34733,35 @@
       "Red",
       "Yellow"
     ]
+  },
+  {
+    "id": "4cc0b1b0-ca39-4566-a4fb-ac8b607c22b3",
+    "title": "Two Anime Girls in Moonlight",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/two-anime-girls-in-moonlight-4cc0b1b0.png",
+    "preview": "assets/wallpapers/two-anime-girls-in-moonlight-4cc0b1b0.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:43:40.2150234\u002B00:00",
+    "size": "3.6 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Two Anime Girls in Moonlight"
+    ],
+    "colors": [
+      "Black",
+      "Orange",
+      "Red",
+      "Blue"
+    ]
   }
 ]
