@@ -22616,5 +22616,37 @@
       "Blue",
       "Black"
     ]
+  },
+  {
+    "id": "74e5f563-6bba-4c46-8ee4-5f1a8e1d35ab",
+    "title": "Sunset Clouds 02",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/sunset-clouds-02-74e5f563.png",
+    "preview": "assets/wallpapers/sunset-clouds-02-74e5f563.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:40:14.9915587\u002B00:00",
+    "size": "1.7 MB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Sunset Clouds 02"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Gray",
+      "Pink"
+    ]
   }
 ]
