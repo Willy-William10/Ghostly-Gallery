@@ -23665,5 +23665,37 @@
       "Purple",
       "Pink"
     ]
+  },
+  {
+    "id": "b4627e28-ca54-49fb-a016-92983579ddb2",
+    "title": "Astronaut in Space",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Space",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/astronaut-in-space-b4627e28.png",
+    "preview": "assets/wallpapers/astronaut-in-space-b4627e28.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:45:01.2993018\u002B00:00",
+    "size": "5.8 MB",
+    "tags": [
+      "Wallpaper",
+      "Space",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Astronaut in Space"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Pink",
+      "Gray"
+    ]
   }
 ]
