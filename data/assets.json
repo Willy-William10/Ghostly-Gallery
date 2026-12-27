@@ -30804,5 +30804,35 @@
       "Purple",
       "Red"
     ]
+  },
+  {
+    "id": "9d89e44b-826c-455a-908e-fd3591cc4434",
+    "title": "Anime Friends at Night 02",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-friends-at-night-02-9d89e44b.png",
+    "preview": "assets/wallpapers/anime-friends-at-night-02-9d89e44b.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:18:16.5336171\u002B00:00",
+    "size": "2.6 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Friends at Night 02"
+    ],
+    "colors": [
+      "Red",
+      "Purple",
+      "Blue",
+      "White"
+    ]
   }
 ]
