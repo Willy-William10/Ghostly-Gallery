@@ -28589,5 +28589,37 @@
       "Gray",
       "White"
     ]
+  },
+  {
+    "id": "2e6d017c-017e-445b-8c51-1445cbbca790",
+    "title": "City",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/city-2e6d017c.png",
+    "preview": "assets/wallpapers/city-2e6d017c.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:05:57.7762965\u002B00:00",
+    "size": "13.8 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "City"
+    ],
+    "colors": [
+      "Gray",
+      "White",
+      "Blue",
+      "Silver"
+    ]
   }
 ]
