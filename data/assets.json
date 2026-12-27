@@ -19446,5 +19446,37 @@
       "Gray",
       "Orange"
     ]
+  },
+  {
+    "id": "b885fe09-7b94-42f9-a587-a51bd19805d3",
+    "title": "Pixel alley",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Pixel Art",
+    "style": "Pixel Art",
+    "state": "static",
+    "file": "assets/wallpapers/pixel-alley-b885fe09.png",
+    "preview": "assets/wallpapers/pixel-alley-b885fe09.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:23:29.4297173\u002B00:00",
+    "size": "1.5 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Pixel Art",
+      "Static",
+      "Catppuccin",
+      "Pixel alley"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Silver",
+      "White"
+    ]
   }
 ]
