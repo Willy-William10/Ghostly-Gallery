@@ -23761,5 +23761,37 @@
       "Cyan",
       "Gray"
     ]
+  },
+  {
+    "id": "50869075-4208-46ca-9b81-94bd63fc9d32",
+    "title": "Comets over the Clouds",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/comets-over-the-clouds-50869075.jpg",
+    "preview": "assets/wallpapers/comets-over-the-clouds-50869075.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:45:29.3196427\u002B00:00",
+    "size": "653 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Comets over the Clouds"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Red",
+      "Gray"
+    ]
   }
 ]
