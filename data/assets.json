@@ -28939,5 +28939,37 @@
       "White",
       "Gray"
     ]
+  },
+  {
+    "id": "ae18ce18-e876-4642-b45a-d7975c2cdb13",
+    "title": "Diner lonely road",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/diner-lonely-road-ae18ce18.jpg",
+    "preview": "assets/wallpapers/diner-lonely-road-ae18ce18.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:07:16.4683745\u002B00:00",
+    "size": "842 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Diner lonely road"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Cyan",
+      "Purple"
+    ]
   }
 ]
