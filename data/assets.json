@@ -22712,5 +22712,37 @@
       "Pink",
       "Gray"
     ]
+  },
+  {
+    "id": "7cd2cdd3-7418-4fd2-a717-f7e7d3a01748",
+    "title": "Sunset over the Water",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/sunset-over-the-water-7cd2cdd3.jpg",
+    "preview": "assets/wallpapers/sunset-over-the-water-7cd2cdd3.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:40:52.3238610\u002B00:00",
+    "size": "309 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Sunset over the Water"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Red",
+      "Gray"
+    ]
   }
 ]
