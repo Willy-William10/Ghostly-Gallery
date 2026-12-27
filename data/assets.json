@@ -33893,5 +33893,35 @@
       "Red",
       "Purple"
     ]
+  },
+  {
+    "id": "753ce312-41d2-4d29-bae3-49c78043b555",
+    "title": "Confused Anime Girl",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/confused-anime-girl-753ce312.png",
+    "preview": "assets/wallpapers/confused-anime-girl-753ce312.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:37:08.8527970\u002B00:00",
+    "size": "4.1 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Confused Anime Girl"
+    ],
+    "colors": [
+      "White",
+      "Olive",
+      "Green",
+      "Orange"
+    ]
   }
 ]
