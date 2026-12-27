@@ -17708,5 +17708,36 @@
       "Blue",
       "Green"
     ]
+  },
+  {
+    "id": "8cfc7183-f0aa-40f3-8bd3-ce00a89edbf7",
+    "title": "Samurai Illustration",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Fantasy",
+    "style": "Fantasy",
+    "state": "static",
+    "file": "assets/wallpapers/samurai-illustration-8cfc7183.jpg",
+    "preview": "assets/wallpapers/samurai-illustration-8cfc7183.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:17:12.9068409\u002B00:00",
+    "size": "567 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Fantasy",
+      "Static",
+      "Samurai Illustration"
+    ],
+    "colors": [
+      "Teal",
+      "Orange",
+      "Red",
+      "Green"
+    ]
   }
 ]
