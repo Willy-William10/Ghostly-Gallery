@@ -17647,5 +17647,36 @@
       "Black",
       "Blue"
     ]
+  },
+  {
+    "id": "223039ad-e2c4-47e4-8718-25c575f9742f",
+    "title": "Minimal Pokemon Illustration",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Gaming",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/minimal-pokemon-illustration-223039ad.png",
+    "preview": "assets/wallpapers/minimal-pokemon-illustration-223039ad.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:16:58.9678229\u002B00:00",
+    "size": "21 KB",
+    "tags": [
+      "Wallpaper",
+      "Gaming",
+      "Illustration",
+      "Static",
+      "Minimal Pokemon Illustration"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "Gray",
+      "Yellow"
+    ]
   }
 ]
