@@ -18784,5 +18784,37 @@
       "Gray",
       "Pink"
     ]
+  },
+  {
+    "id": "4690c1ec-7f67-4900-8897-e20496781daf",
+    "title": "Jellyfish",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/jellyfish-4690c1ec.jpg",
+    "preview": "assets/wallpapers/jellyfish-4690c1ec.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:21:16.1823292\u002B00:00",
+    "size": "228 KB",
+    "tags": [
+      "Wallpaper",
+      "Animals",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Jellyfish"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "Gray",
+      "Pink"
+    ]
   }
 ]
