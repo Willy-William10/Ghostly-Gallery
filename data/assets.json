@@ -21825,5 +21825,37 @@
       "Purple",
       "Red"
     ]
+  },
+  {
+    "id": "819deaff-6d87-4da4-b1e1-df3d838fc0b2",
+    "title": "Light over the Sky",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/light-over-the-sky-819deaff.png",
+    "preview": "assets/wallpapers/light-over-the-sky-819deaff.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:36:50.1386319\u002B00:00",
+    "size": "2.1 MB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Light over the Sky"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "Pink",
+      "Purple"
+    ]
   }
 ]
