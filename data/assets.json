@@ -25027,5 +25027,36 @@
       "White",
       "Silver"
     ]
+  },
+  {
+    "id": "446dd393-8b12-4f0a-b9de-e27ce1c3fa3e",
+    "title": "Rocket schematics",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Space",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/rocket-schematics-446dd393.jpg",
+    "preview": "assets/wallpapers/rocket-schematics-446dd393.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:52:00.6209294\u002B00:00",
+    "size": "263 KB",
+    "tags": [
+      "Wallpaper",
+      "Space",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Rocket schematics"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "Gray"
+    ]
   }
 ]
