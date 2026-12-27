@@ -31373,5 +31373,35 @@
       "White",
       "Blue"
     ]
+  },
+  {
+    "id": "07d8defb-97f7-492f-86fc-73c4e327bfab",
+    "title": "Anime Friends Sleeping",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-friends-sleeping-07d8defb.png",
+    "preview": "assets/wallpapers/anime-friends-sleeping-07d8defb.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:21:38.9311141\u002B00:00",
+    "size": "2.5 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Friends Sleeping"
+    ],
+    "colors": [
+      "Pink",
+      "Red",
+      "Gray",
+      "Purple"
+    ]
   }
 ]
