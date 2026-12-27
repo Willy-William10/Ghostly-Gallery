@@ -18278,5 +18278,36 @@
       "Gray",
       "Purple"
     ]
+  },
+  {
+    "id": "abcca97e-2fc2-4ff8-86a7-6821f3c6a9bd",
+    "title": "Trippy purple",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/trippy-purple-abcca97e.png",
+    "preview": "assets/wallpapers/trippy-purple-abcca97e.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:19:37.1695050\u002B00:00",
+    "size": "3.3 MB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Trippy purple"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "Purple"
+    ]
   }
 ]
