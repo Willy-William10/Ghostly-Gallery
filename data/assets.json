@@ -26136,5 +26136,37 @@
       "Red",
       "Pink"
     ]
+  },
+  {
+    "id": "29862614-4a51-4ea9-bd37-26cbd2a6f93e",
+    "title": "Fantasy Battle Scene 14",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Fantasy",
+    "style": "Fantasy",
+    "state": "static",
+    "file": "assets/wallpapers/fantasy-battle-scene-14-29862614.jpg",
+    "preview": "assets/wallpapers/fantasy-battle-scene-14-29862614.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:56:14.9235640\u002B00:00",
+    "size": "189 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Fantasy",
+      "Static",
+      "Catppuccin",
+      "Fantasy Battle Scene 14"
+    ],
+    "colors": [
+      "Yellow",
+      "Orange",
+      "Black",
+      "Blue"
+    ]
   }
 ]
