@@ -27095,5 +27095,37 @@
       "Gray",
       "Purple"
     ]
+  },
+  {
+    "id": "878a61b8-fb30-46df-95f1-6e061e0282d3",
+    "title": "Military Tank",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/military-tank-878a61b8.jpg",
+    "preview": "assets/wallpapers/military-tank-878a61b8.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:59:25.9051345\u002B00:00",
+    "size": "446 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Military Tank"
+    ],
+    "colors": [
+      "Blue",
+      "Silver",
+      "Gray",
+      "White"
+    ]
   }
 ]
