@@ -34194,5 +34194,35 @@
       "Blue",
       "Pink"
     ]
+  },
+  {
+    "id": "d6ab532e-fbe5-4e5a-a68d-dd1ad353d3c4",
+    "title": "Glowing Pink Charm",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/glowing-pink-charm-d6ab532e.png",
+    "preview": "assets/wallpapers/glowing-pink-charm-d6ab532e.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:39:36.5288794\u002B00:00",
+    "size": "3.5 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Glowing Pink Charm"
+    ],
+    "colors": [
+      "White",
+      "Red",
+      "Pink",
+      "Gray"
+    ]
   }
 ]
