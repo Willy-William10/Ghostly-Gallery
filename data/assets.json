@@ -23984,5 +23984,37 @@
       "Gray",
       "Silver"
     ]
+  },
+  {
+    "id": "9554765c-0256-4fa6-9c27-b7b2dcb53366",
+    "title": "Minimalist black hole",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Space",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/minimalist-black-hole-9554765c.png",
+    "preview": "assets/wallpapers/minimalist-black-hole-9554765c.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:46:20.1538339\u002B00:00",
+    "size": "249 KB",
+    "tags": [
+      "Wallpaper",
+      "Space",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Minimalist black hole"
+    ],
+    "colors": [
+      "Black",
+      "Gray",
+      "Red",
+      "Pink"
+    ]
   }
 ]
