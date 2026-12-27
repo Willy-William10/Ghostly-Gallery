@@ -26328,5 +26328,37 @@
       "Black",
       "Silver"
     ]
+  },
+  {
+    "id": "3fbbe287-c957-4ced-963c-f54b1a2c0752",
+    "title": "Fantasy Battle Scene 20",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Fantasy",
+    "style": "Fantasy",
+    "state": "static",
+    "file": "assets/wallpapers/fantasy-battle-scene-20-3fbbe287.jpg",
+    "preview": "assets/wallpapers/fantasy-battle-scene-20-3fbbe287.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:56:46.0961690\u002B00:00",
+    "size": "176 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Fantasy",
+      "Static",
+      "Catppuccin",
+      "Fantasy Battle Scene 20"
+    ],
+    "colors": [
+      "Red",
+      "Blue",
+      "Pink",
+      "Orange"
+    ]
   }
 ]
