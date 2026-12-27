@@ -21319,5 +21319,37 @@
       "Red",
       "Gray"
     ]
+  },
+  {
+    "id": "6a626cd5-9354-4f51-9dd3-e9643dc51469",
+    "title": "Cottages by a River",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/cottages-by-a-river-6a626cd5.png",
+    "preview": "assets/wallpapers/cottages-by-a-river-6a626cd5.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:34:27.0899071\u002B00:00",
+    "size": "6.8 MB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Cottages by a River"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Purple",
+      "Pink"
+    ]
   }
 ]
