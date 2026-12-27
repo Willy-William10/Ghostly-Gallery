@@ -20336,5 +20336,37 @@
       "Pink",
       "Purple"
     ]
+  },
+  {
+    "id": "89eaf11c-e1db-47df-8947-7f21d63d1952",
+    "title": "Dragon Illustration",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Fantasy",
+    "style": "Fantasy",
+    "state": "static",
+    "file": "assets/wallpapers/dragon-illustration-89eaf11c.jpg",
+    "preview": "assets/wallpapers/dragon-illustration-89eaf11c.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:27:23.0898397\u002B00:00",
+    "size": "1.3 MB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Fantasy",
+      "Static",
+      "Catppuccin",
+      "Dragon Illustration"
+    ],
+    "colors": [
+      "Blue",
+      "Silver",
+      "White",
+      "Gray"
+    ]
   }
 ]
