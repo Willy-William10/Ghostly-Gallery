@@ -19323,5 +19323,35 @@
       "White",
       "Gray"
     ]
+  },
+  {
+    "id": "d6b3d048-9da0-4c3e-9e95-4405de82a098",
+    "title": "Link click 1",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/link-click-1-d6b3d048.png",
+    "preview": "assets/wallpapers/link-click-1-d6b3d048.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:23:07.6958624\u002B00:00",
+    "size": "1.1 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Catppuccin",
+      "Link click 1"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Purple"
+    ]
   }
 ]
