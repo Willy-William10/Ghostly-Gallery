@@ -24173,5 +24173,36 @@
       "Pink",
       "Purple"
     ]
+  },
+  {
+    "id": "d8846e05-468a-4da9-89ec-2a58d28f70fc",
+    "title": "Satellite in Space",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Space",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/satellite-in-space-d8846e05.png",
+    "preview": "assets/wallpapers/satellite-in-space-d8846e05.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:47:51.8988027\u002B00:00",
+    "size": "550 KB",
+    "tags": [
+      "Wallpaper",
+      "Space",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Satellite in Space"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "Gray"
+    ]
   }
 ]
