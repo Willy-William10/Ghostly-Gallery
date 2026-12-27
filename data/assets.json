@@ -19292,5 +19292,36 @@
       "Cyan",
       "Teal"
     ]
+  },
+  {
+    "id": "61200e99-386e-4e08-be99-b47b7ff87558",
+    "title": "Kusuriya",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/kusuriya-61200e99.png",
+    "preview": "assets/wallpapers/kusuriya-61200e99.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:23:02.5070158\u002B00:00",
+    "size": "2.1 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Catppuccin",
+      "Kusuriya"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "White",
+      "Gray"
+    ]
   }
 ]
