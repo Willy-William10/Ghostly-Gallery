@@ -29163,5 +29163,37 @@
       "Black",
       "Silver"
     ]
+  },
+  {
+    "id": "29a99361-ec65-453b-af69-16d44a703fe3",
+    "title": "Haunted house",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/haunted-house-29a99361.jpg",
+    "preview": "assets/wallpapers/haunted-house-29a99361.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:07:49.4550233\u002B00:00",
+    "size": "283 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Haunted house"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "Pink",
+      "Purple"
+    ]
   }
 ]
