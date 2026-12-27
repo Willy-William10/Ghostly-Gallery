@@ -20683,5 +20683,35 @@
       "Black",
       "Cyan"
     ]
+  },
+  {
+    "id": "f0395e9f-450c-4914-ae53-a4c28c6aa8a7",
+    "title": "Resting Knight",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Fantasy",
+    "style": "Fantasy",
+    "state": "static",
+    "file": "assets/wallpapers/resting-knight-f0395e9f.png",
+    "preview": "assets/wallpapers/resting-knight-f0395e9f.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:32:09.8920815\u002B00:00",
+    "size": "70 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Fantasy",
+      "Static",
+      "Catppuccin",
+      "Resting Knight"
+    ],
+    "colors": [
+      "Blue",
+      "Gray"
+    ]
   }
 ]
