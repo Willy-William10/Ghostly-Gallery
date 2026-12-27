@@ -26584,5 +26584,37 @@
       "Silver",
       "Black"
     ]
+  },
+  {
+    "id": "b95e4c0a-29f6-4a62-8af6-d8d86a71456a",
+    "title": "Floating Mountain City",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/floating-mountain-city-b95e4c0a.jpg",
+    "preview": "assets/wallpapers/floating-mountain-city-b95e4c0a.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:57:31.3035795\u002B00:00",
+    "size": "540 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Floating Mountain City"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Cyan",
+      "Teal"
+    ]
   }
 ]
