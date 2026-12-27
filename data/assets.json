@@ -20016,5 +20016,37 @@
       "Black",
       "Silver"
     ]
+  },
+  {
+    "id": "b0ca091c-7101-4c8f-9476-89b6e71bf125",
+    "title": "Painting standing",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/painting-standing-b0ca091c.jpg",
+    "preview": "assets/wallpapers/painting-standing-b0ca091c.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:25:57.8907055\u002B00:00",
+    "size": "587 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Painting standing"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Cyan",
+      "White"
+    ]
   }
 ]
