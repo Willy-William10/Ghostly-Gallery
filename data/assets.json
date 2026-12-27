@@ -27987,5 +27987,37 @@
       "Gray",
       "Purple"
     ]
+  },
+  {
+    "id": "39662d9b-a29a-4c78-b6b8-ef0cba7cadec",
+    "title": "Sunlit Ancient Ruins",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/sunlit-ancient-ruins-39662d9b.png",
+    "preview": "assets/wallpapers/sunlit-ancient-ruins-39662d9b.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:02:46.3988666\u002B00:00",
+    "size": "5.4 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Sunlit Ancient Ruins"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Silver",
+      "White"
+    ]
   }
 ]
