@@ -22395,5 +22395,37 @@
       "Black",
       "White"
     ]
+  },
+  {
+    "id": "e74a35ba-7681-4a6f-9ee7-3a150038a318",
+    "title": "Sakura at Dusk",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Nature",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/sakura-at-dusk-e74a35ba.jpg",
+    "preview": "assets/wallpapers/sakura-at-dusk-e74a35ba.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:39:35.5787830\u002B00:00",
+    "size": "96 KB",
+    "tags": [
+      "Wallpaper",
+      "Nature",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Sakura at Dusk"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Pink",
+      "White"
+    ]
   }
 ]
