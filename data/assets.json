@@ -18560,5 +18560,37 @@
       "Blue",
       "Black"
     ]
+  },
+  {
+    "id": "25962259-4281-40e5-a8c9-b17a532dcf9d",
+    "title": "Chicago Skyline",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/chicago-skyline-25962259.webp",
+    "preview": "assets/wallpapers/chicago-skyline-25962259.webp",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:20:43.0874265\u002B00:00",
+    "size": "762 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Chicago Skyline"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "Purple",
+      "Red"
+    ]
   }
 ]
