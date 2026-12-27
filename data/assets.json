@@ -24867,5 +24867,37 @@
       "Gray",
       "Silver"
     ]
+  },
+  {
+    "id": "5af0a589-4e84-4514-afc1-c7c008c35ffd",
+    "title": "Railroad 2",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/railroad-2-5af0a589.jpg",
+    "preview": "assets/wallpapers/railroad-2-5af0a589.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:51:07.3865629\u002B00:00",
+    "size": "339 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Railroad 2"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "Red",
+      "Gray"
+    ]
   }
 ]
