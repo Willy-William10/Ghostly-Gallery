@@ -17992,5 +17992,36 @@
       "Gray",
       "Red"
     ]
+  },
+  {
+    "id": "75dfdc73-e88e-43a0-9c4e-9ccae0029b48",
+    "title": "Droplets",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/droplets-75dfdc73.png",
+    "preview": "assets/wallpapers/droplets-75dfdc73.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:18:27.5744380\u002B00:00",
+    "size": "2 MB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Droplets"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Silver"
+    ]
   }
 ]
