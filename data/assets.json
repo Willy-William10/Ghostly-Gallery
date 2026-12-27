@@ -24330,5 +24330,34 @@
       "Purple",
       "Gray"
     ]
+  },
+  {
+    "id": "caab6a07-365c-4599-ae82-3d0a5e64d83e",
+    "title": "Keyboard 2",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Minimal",
+    "style": "Minimal",
+    "state": "static",
+    "file": "assets/wallpapers/keyboard-2-caab6a07.png",
+    "preview": "assets/wallpapers/keyboard-2-caab6a07.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:48:43.6690384\u002B00:00",
+    "size": "10.5 MB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Minimal",
+      "Static",
+      "Catppuccin",
+      "Keyboard 2"
+    ],
+    "colors": [
+      "Blue"
+    ]
   }
 ]
