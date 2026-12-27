@@ -19384,5 +19384,36 @@
       "Silver",
       "White"
     ]
+  },
+  {
+    "id": "e0066e0d-d526-485f-9fcf-a6940a291ecc",
+    "title": "Mushishi",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/mushishi-e0066e0d.jpg",
+    "preview": "assets/wallpapers/mushishi-e0066e0d.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:23:18.5894243\u002B00:00",
+    "size": "344 KB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Catppuccin",
+      "Mushishi"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Black",
+      "White"
+    ]
   }
 ]
