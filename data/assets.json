@@ -30924,5 +30924,35 @@
       "Gray",
       "Cyan"
     ]
+  },
+  {
+    "id": "ab340a81-3b7d-422f-8413-b35ab64f9842",
+    "title": "Anime Friends by the Water",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-friends-by-the-water-ab340a81.png",
+    "preview": "assets/wallpapers/anime-friends-by-the-water-ab340a81.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:19:05.1616096\u002B00:00",
+    "size": "3.7 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Friends by the Water"
+    ],
+    "colors": [
+      "White",
+      "Orange",
+      "Purple",
+      "Gray"
+    ]
   }
 ]
