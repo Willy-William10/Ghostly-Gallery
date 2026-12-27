@@ -29705,5 +29705,37 @@
       "Gray",
       "Silver"
     ]
+  },
+  {
+    "id": "86a68da5-4744-4b29-9f24-01f6ea39d33f",
+    "title": "Square city",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/square-city-86a68da5.jpg",
+    "preview": "assets/wallpapers/square-city-86a68da5.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:10:21.1425287\u002B00:00",
+    "size": "207 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Square city"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "Purple",
+      "Gray"
+    ]
   }
 ]
