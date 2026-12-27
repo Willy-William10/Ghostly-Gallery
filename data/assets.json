@@ -23378,5 +23378,37 @@
       "Red",
       "Pink"
     ]
+  },
+  {
+    "id": "471a9cfe-3e57-4768-93be-76f30c8d4a41",
+    "title": "Snowflakes",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/snowflakes-471a9cfe.jpg",
+    "preview": "assets/wallpapers/snowflakes-471a9cfe.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:43:45.1531087\u002B00:00",
+    "size": "857 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Snowflakes"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "White",
+      "Gray"
+    ]
   }
 ]
