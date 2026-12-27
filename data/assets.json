@@ -20208,5 +20208,37 @@
       "Gray",
       "Purple"
     ]
+  },
+  {
+    "id": "07717f18-9c38-47af-9e75-b9f6ab786972",
+    "title": "Kitchen Interior",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/kitchen-interior-07717f18.png",
+    "preview": "assets/wallpapers/kitchen-interior-07717f18.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:26:31.0758691\u002B00:00",
+    "size": "1.2 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Kitchen Interior"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "Purple",
+      "Gray"
+    ]
   }
 ]
