@@ -31074,5 +31074,35 @@
       "Green",
       "Orange"
     ]
+  },
+  {
+    "id": "83af1d64-e37e-4769-9366-fa5e728f7b8f",
+    "title": "Anime Friends in a Blue Sky",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-friends-in-a-blue-sky-83af1d64.png",
+    "preview": "assets/wallpapers/anime-friends-in-a-blue-sky-83af1d64.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:19:53.2059960\u002B00:00",
+    "size": "1.5 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Friends in a Blue Sky"
+    ],
+    "colors": [
+      "Blue",
+      "White",
+      "Cyan",
+      "Pink"
+    ]
   }
 ]
