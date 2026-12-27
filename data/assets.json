@@ -34013,5 +34013,35 @@
       "Teal",
       "Blue"
     ]
+  },
+  {
+    "id": "95a6c8e7-c437-4433-a2be-a49b4ae9e834",
+    "title": "Friends Holding Hands at Sunset",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/friends-holding-hands-at-sunset-95a6c8e7.png",
+    "preview": "assets/wallpapers/friends-holding-hands-at-sunset-95a6c8e7.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:37:51.8965479\u002B00:00",
+    "size": "3.3 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Friends Holding Hands at Sunset"
+    ],
+    "colors": [
+      "Orange",
+      "Red",
+      "Yellow",
+      "White"
+    ]
   }
 ]
