@@ -22839,5 +22839,37 @@
       "Purple",
       "Gray"
     ]
+  },
+  {
+    "id": "5b8b4f2d-317f-43ee-80d1-076e4b047849",
+    "title": "Pixel alley",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Pixel Art",
+    "style": "Pixel Art",
+    "state": "static",
+    "file": "assets/wallpapers/pixel-alley-5b8b4f2d.png",
+    "preview": "assets/wallpapers/pixel-alley-5b8b4f2d.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:41:23.2379218\u002B00:00",
+    "size": "1.5 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Pixel Art",
+      "Static",
+      "Catppuccin",
+      "Pixel alley"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Silver",
+      "White"
+    ]
   }
 ]
