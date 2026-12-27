@@ -25944,5 +25944,37 @@
       "Pink",
       "Red"
     ]
+  },
+  {
+    "id": "0a435b12-08be-4582-99ce-a8a097659acb",
+    "title": "Fantasy Battle Scene 08",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Fantasy",
+    "style": "Fantasy",
+    "state": "static",
+    "file": "assets/wallpapers/fantasy-battle-scene-08-0a435b12.jpg",
+    "preview": "assets/wallpapers/fantasy-battle-scene-08-0a435b12.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:55:42.9817692\u002B00:00",
+    "size": "322 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Fantasy",
+      "Static",
+      "Catppuccin",
+      "Fantasy Battle Scene 08"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "White",
+      "Yellow"
+    ]
   }
 ]
