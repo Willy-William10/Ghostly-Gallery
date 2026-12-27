@@ -20144,5 +20144,37 @@
       "Yellow",
       "Silver"
     ]
+  },
+  {
+    "id": "044c0b2b-fc1e-4887-8fd6-c3543ff1cc3a",
+    "title": "Coffee Shop Interior",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/coffee-shop-interior-044c0b2b.png",
+    "preview": "assets/wallpapers/coffee-shop-interior-044c0b2b.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:26:20.8712144\u002B00:00",
+    "size": "957 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Coffee Shop Interior"
+    ],
+    "colors": [
+      "Blue",
+      "Purple",
+      "Gray",
+      "Silver"
+    ]
   }
 ]
