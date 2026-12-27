@@ -26360,5 +26360,37 @@
       "Pink",
       "Orange"
     ]
+  },
+  {
+    "id": "e3b21f9c-0546-4058-9700-3370012a7103",
+    "title": "Fantasy Battle Scene 21",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Fantasy",
+    "style": "Fantasy",
+    "state": "static",
+    "file": "assets/wallpapers/fantasy-battle-scene-21-e3b21f9c.jpg",
+    "preview": "assets/wallpapers/fantasy-battle-scene-21-e3b21f9c.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:56:51.4307553\u002B00:00",
+    "size": "511 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Fantasy",
+      "Static",
+      "Catppuccin",
+      "Fantasy Battle Scene 21"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Gray",
+      "Red"
+    ]
   }
 ]
