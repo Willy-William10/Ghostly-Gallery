@@ -29417,5 +29417,37 @@
       "Purple",
       "Gray"
     ]
+  },
+  {
+    "id": "096e0637-feb5-4ee7-8c11-bd87736128a7",
+    "title": "Nature Valley 01",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Nature",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/nature-valley-01-096e0637.jpg",
+    "preview": "assets/wallpapers/nature-valley-01-096e0637.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:08:54.7989488\u002B00:00",
+    "size": "1.4 MB",
+    "tags": [
+      "Wallpaper",
+      "Nature",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Nature Valley 01"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Black",
+      "Cyan"
+    ]
   }
 ]
