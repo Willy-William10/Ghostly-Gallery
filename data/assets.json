@@ -24236,5 +24236,35 @@
       "Purple",
       "Pink"
     ]
+  },
+  {
+    "id": "aa3dc33d-9e9d-45e4-baa9-f3f0d7f77520",
+    "title": "Blueprint",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/blueprint-aa3dc33d.png",
+    "preview": "assets/wallpapers/blueprint-aa3dc33d.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:48:04.7058656\u002B00:00",
+    "size": "2.7 MB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Blueprint"
+    ],
+    "colors": [
+      "Blue",
+      "Gray"
+    ]
   }
 ]
