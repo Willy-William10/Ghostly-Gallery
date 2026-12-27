@@ -19007,5 +19007,37 @@
       "Gray",
       "Silver"
     ]
+  },
+  {
+    "id": "59717328-41ba-412f-af57-3a3e5c22fd8c",
+    "title": "Railroad cat",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/railroad-cat-59717328.png",
+    "preview": "assets/wallpapers/railroad-cat-59717328.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:22:10.2348370\u002B00:00",
+    "size": "5.8 MB",
+    "tags": [
+      "Wallpaper",
+      "Animals",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Railroad cat"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Silver",
+      "White"
+    ]
   }
 ]
