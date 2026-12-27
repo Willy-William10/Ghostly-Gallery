@@ -28811,5 +28811,37 @@
       "Gray",
       "Silver"
     ]
+  },
+  {
+    "id": "047002f4-ca7a-42a3-a2a0-7a9269e4554f",
+    "title": "Cold alley",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/cold-alley-047002f4.png",
+    "preview": "assets/wallpapers/cold-alley-047002f4.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:06:44.3506494\u002B00:00",
+    "size": "1.7 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Cold alley"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Gray",
+      "Silver"
+    ]
   }
 ]
