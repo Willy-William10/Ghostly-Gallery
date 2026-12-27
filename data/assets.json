@@ -25248,5 +25248,37 @@
       "Gray",
       "Red"
     ]
+  },
+  {
+    "id": "18ad0fe0-db03-47c8-bfea-11981edbd3d3",
+    "title": "Train Station",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/train-station-18ad0fe0.jpg",
+    "preview": "assets/wallpapers/train-station-18ad0fe0.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:52:59.3764826\u002B00:00",
+    "size": "911 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Train Station"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Purple",
+      "Pink"
+    ]
   }
 ]
