@@ -26104,5 +26104,37 @@
       "Pink",
       "Orange"
     ]
+  },
+  {
+    "id": "02c3f93a-6615-40a9-874b-d6971cb3f643",
+    "title": "Fantasy Battle Scene 13",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Fantasy",
+    "style": "Fantasy",
+    "state": "static",
+    "file": "assets/wallpapers/fantasy-battle-scene-13-02c3f93a.jpg",
+    "preview": "assets/wallpapers/fantasy-battle-scene-13-02c3f93a.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:56:09.7459975\u002B00:00",
+    "size": "445 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Fantasy",
+      "Static",
+      "Catppuccin",
+      "Fantasy Battle Scene 13"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Red",
+      "Pink"
+    ]
   }
 ]
