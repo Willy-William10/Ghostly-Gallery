@@ -27861,5 +27861,37 @@
       "Purple",
       "Cyan"
     ]
+  },
+  {
+    "id": "d7953dc1-3dd1-460c-89ce-3b8d4c77c65e",
+    "title": "Snowy Castle Gate",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/snowy-castle-gate-d7953dc1.jpg",
+    "preview": "assets/wallpapers/snowy-castle-gate-d7953dc1.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:02:17.9607408\u002B00:00",
+    "size": "508 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Snowy Castle Gate"
+    ],
+    "colors": [
+      "White",
+      "Gray",
+      "Blue",
+      "Silver"
+    ]
   }
 ]
