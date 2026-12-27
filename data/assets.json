@@ -32183,5 +32183,35 @@
       "Orange",
       "Red"
     ]
+  },
+  {
+    "id": "9e10b013-c3fa-4975-a76e-76461acf17bb",
+    "title": "Anime Girl in a Meadow",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-girl-in-a-meadow-9e10b013.jpg",
+    "preview": "assets/wallpapers/anime-girl-in-a-meadow-9e10b013.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:26:26.4231959\u002B00:00",
+    "size": "2.8 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Girl in a Meadow"
+    ],
+    "colors": [
+      "Orange",
+      "Red",
+      "Cyan",
+      "White"
+    ]
   }
 ]
