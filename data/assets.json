@@ -24518,5 +24518,37 @@
       "Gray",
       "Cyan"
     ]
+  },
+  {
+    "id": "e53d42d1-cbcf-47b5-ad39-ec32034e548e",
+    "title": "Boat in the Mist",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/boat-in-the-mist-e53d42d1.jpg",
+    "preview": "assets/wallpapers/boat-in-the-mist-e53d42d1.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:49:37.0719920\u002B00:00",
+    "size": "1.5 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Boat in the Mist"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Gray",
+      "White"
+    ]
   }
 ]
