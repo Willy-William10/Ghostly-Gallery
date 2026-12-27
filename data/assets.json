@@ -18435,5 +18435,36 @@
       "Green",
       "Cyan"
     ]
+  },
+  {
+    "id": "bf6ce998-f626-496f-89d9-9b4e1aada8ba",
+    "title": "Cat leaves",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/cat-leaves-bf6ce998.png",
+    "preview": "assets/wallpapers/cat-leaves-bf6ce998.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:20:23.5421072\u002B00:00",
+    "size": "1.3 MB",
+    "tags": [
+      "Wallpaper",
+      "Animals",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Cat leaves"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Purple"
+    ]
   }
 ]
