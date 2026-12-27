@@ -19198,5 +19198,37 @@
       "Gray",
       "Teal"
     ]
+  },
+  {
+    "id": "41e908c5-bc14-4bc4-9ccb-a8f8e7d574bb",
+    "title": "Hollow knight",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Gaming",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/hollow-knight-41e908c5.jpg",
+    "preview": "assets/wallpapers/hollow-knight-41e908c5.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:22:44.7518293\u002B00:00",
+    "size": "479 KB",
+    "tags": [
+      "Wallpaper",
+      "Gaming",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Hollow knight"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "White",
+      "Gray"
+    ]
   }
 ]
