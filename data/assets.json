@@ -33562,5 +33562,35 @@
       "Silver",
       "Red"
     ]
+  },
+  {
+    "id": "fd62e3e2-dbb7-4ccb-8e55-8a0712ccc995",
+    "title": "Anime Series Title Card",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-series-title-card-fd62e3e2.png",
+    "preview": "assets/wallpapers/anime-series-title-card-fd62e3e2.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:34:49.6225454\u002B00:00",
+    "size": "2.5 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Series Title Card"
+    ],
+    "colors": [
+      "Yellow",
+      "Orange",
+      "Green",
+      "Olive"
+    ]
   }
 ]
