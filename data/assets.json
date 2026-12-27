@@ -27923,5 +27923,37 @@
       "Blue",
       "Black"
     ]
+  },
+  {
+    "id": "94399a6e-d9ce-45d2-b313-43cd030dc103",
+    "title": "Stormy Ocean",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/stormy-ocean-94399a6e.jpg",
+    "preview": "assets/wallpapers/stormy-ocean-94399a6e.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:02:27.4532019\u002B00:00",
+    "size": "476 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Stormy Ocean"
+    ],
+    "colors": [
+      "Blue",
+      "Silver",
+      "Gray",
+      "White"
+    ]
   }
 ]
