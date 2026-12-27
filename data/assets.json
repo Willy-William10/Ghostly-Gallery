@@ -25312,5 +25312,37 @@
       "Gray",
       "Purple"
     ]
+  },
+  {
+    "id": "64ccb73f-9ee0-45c3-afdb-a4e792bbc540",
+    "title": "Van chilling",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/van-chilling-64ccb73f.png",
+    "preview": "assets/wallpapers/van-chilling-64ccb73f.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:53:52.9758548\u002B00:00",
+    "size": "22.4 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Van chilling"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Red",
+      "Pink"
+    ]
   }
 ]
