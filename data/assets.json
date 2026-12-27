@@ -24141,5 +24141,37 @@
       "Blue",
       "Black"
     ]
+  },
+  {
+    "id": "7b243dbf-a265-488e-9c92-26ae80c87363",
+    "title": "Puffy Stars",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/puffy-stars-7b243dbf.jpg",
+    "preview": "assets/wallpapers/puffy-stars-7b243dbf.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:47:46.6678052\u002B00:00",
+    "size": "551 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Puffy Stars"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Pink",
+      "Purple"
+    ]
   }
 ]
