@@ -19574,5 +19574,37 @@
       "Silver",
       "Purple"
     ]
+  },
+  {
+    "id": "f4474781-d749-4fcd-9b27-267aa2254b78",
+    "title": "Pixel galaxy",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Space",
+    "aesthetic": "Pixel Art",
+    "style": "Pixel Art",
+    "state": "static",
+    "file": "assets/wallpapers/pixel-galaxy-f4474781.png",
+    "preview": "assets/wallpapers/pixel-galaxy-f4474781.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:24:30.8826422\u002B00:00",
+    "size": "7.5 MB",
+    "tags": [
+      "Wallpaper",
+      "Space",
+      "Pixel Art",
+      "Static",
+      "Catppuccin",
+      "Pixel galaxy"
+    ],
+    "colors": [
+      "Blue",
+      "Purple",
+      "Gray",
+      "White"
+    ]
   }
 ]
