@@ -34973,5 +34973,35 @@
       "Orange",
       "Silver"
     ]
+  },
+  {
+    "id": "209c5d07-1351-4016-897a-244b9d0cabb8",
+    "title": "Watercolor Friends in a Garden",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/watercolor-friends-in-a-garden-209c5d07.png",
+    "preview": "assets/wallpapers/watercolor-friends-in-a-garden-209c5d07.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:45:21.2379535\u002B00:00",
+    "size": "2.8 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Watercolor Friends in a Garden"
+    ],
+    "colors": [
+      "White",
+      "Orange",
+      "Yellow",
+      "Olive"
+    ]
   }
 ]
