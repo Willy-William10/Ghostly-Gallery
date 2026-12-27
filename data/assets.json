@@ -23729,5 +23729,37 @@
       "Gray",
       "Purple"
     ]
+  },
+  {
+    "id": "f86fd349-a815-4684-9eab-8ed38b3056d9",
+    "title": "Colorful Galaxy",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Space",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/colorful-galaxy-f86fd349.png",
+    "preview": "assets/wallpapers/colorful-galaxy-f86fd349.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:45:19.1457747\u002B00:00",
+    "size": "1.6 MB",
+    "tags": [
+      "Wallpaper",
+      "Space",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Colorful Galaxy"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "Cyan",
+      "Gray"
+    ]
   }
 ]
