@@ -28337,5 +28337,35 @@
       "Black",
       "Silver"
     ]
+  },
+  {
+    "id": "a47e3d5a-2edb-43fe-9f5a-9ebdccebac52",
+    "title": "Cabin",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/cabin-a47e3d5a.png",
+    "preview": "assets/wallpapers/cabin-a47e3d5a.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:04:16.1283200\u002B00:00",
+    "size": "2.3 MB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Cabin"
+    ],
+    "colors": [
+      "Blue",
+      "Black"
+    ]
   }
 ]
