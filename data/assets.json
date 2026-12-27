@@ -18498,5 +18498,37 @@
       "Orange",
       "Purple"
     ]
+  },
+  {
+    "id": "58648f7d-9908-4da8-91cd-a3e487257551",
+    "title": "Cat street",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/cat-street-58648f7d.jpg",
+    "preview": "assets/wallpapers/cat-street-58648f7d.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:20:33.6104890\u002B00:00",
+    "size": "42 KB",
+    "tags": [
+      "Wallpaper",
+      "Animals",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Cat street"
+    ],
+    "colors": [
+      "Blue",
+      "Silver",
+      "White",
+      "Gray"
+    ]
   }
 ]
