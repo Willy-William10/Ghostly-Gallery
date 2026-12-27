@@ -20777,5 +20777,37 @@
       "Black",
       "Purple"
     ]
+  },
+  {
+    "id": "e27735b8-829c-401a-88e8-5039e17ab2bb",
+    "title": "Coffee Shop Interior",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/coffee-shop-interior-e27735b8.png",
+    "preview": "assets/wallpapers/coffee-shop-interior-e27735b8.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:32:29.7320303\u002B00:00",
+    "size": "957 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Coffee Shop Interior"
+    ],
+    "colors": [
+      "Blue",
+      "Purple",
+      "Gray",
+      "Silver"
+    ]
   }
 ]
