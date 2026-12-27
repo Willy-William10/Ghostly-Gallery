@@ -22744,5 +22744,36 @@
       "Red",
       "Gray"
     ]
+  },
+  {
+    "id": "9ff1974c-d45e-40f1-9b10-ae0fe35c16bf",
+    "title": "Touhou lake",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/touhou-lake-9ff1974c.jpg",
+    "preview": "assets/wallpapers/touhou-lake-9ff1974c.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:40:59.4259664\u002B00:00",
+    "size": "1 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Catppuccin",
+      "Touhou lake"
+    ],
+    "colors": [
+      "Blue",
+      "Silver",
+      "Gray",
+      "White"
+    ]
   }
 ]
