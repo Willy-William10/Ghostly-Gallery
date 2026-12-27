@@ -29769,5 +29769,37 @@
       "White",
       "Gray"
     ]
+  },
+  {
+    "id": "357df9a2-2743-460f-8ec3-e350b01726c8",
+    "title": "Temple",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/temple-357df9a2.jpg",
+    "preview": "assets/wallpapers/temple-357df9a2.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:10:46.0183810\u002B00:00",
+    "size": "666 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Temple"
+    ],
+    "colors": [
+      "Blue",
+      "White",
+      "Gray",
+      "Silver"
+    ]
   }
 ]
