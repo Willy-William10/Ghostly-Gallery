@@ -27797,5 +27797,37 @@
       "Purple",
       "Pink"
     ]
+  },
+  {
+    "id": "5d19eac4-1ee4-4c70-9e0c-624ce25163e9",
+    "title": "Sci Fi Spaceship",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Space",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/sci-fi-spaceship-5d19eac4.jpg",
+    "preview": "assets/wallpapers/sci-fi-spaceship-5d19eac4.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:02:07.5753580\u002B00:00",
+    "size": "827 KB",
+    "tags": [
+      "Wallpaper",
+      "Space",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Sci Fi Spaceship"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Black",
+      "Pink"
+    ]
   }
 ]
