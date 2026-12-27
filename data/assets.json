@@ -30174,5 +30174,35 @@
       "White",
       "Gray"
     ]
+  },
+  {
+    "id": "202f5708-ab4e-4348-99f5-ef0edb85951a",
+    "title": "Anime Character by the Window",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-character-by-the-window-202f5708.png",
+    "preview": "assets/wallpapers/anime-character-by-the-window-202f5708.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:14:03.2505490\u002B00:00",
+    "size": "4.7 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Character by the Window"
+    ],
+    "colors": [
+      "Red",
+      "Orange",
+      "Gray",
+      "Black"
+    ]
   }
 ]
