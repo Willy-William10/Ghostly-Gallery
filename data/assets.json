@@ -23093,5 +23093,37 @@
       "Gray",
       "White"
     ]
+  },
+  {
+    "id": "5b7e1c86-40c9-43c7-ad1b-9ffa686b9a82",
+    "title": "Pixel reading",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Pixel Art",
+    "style": "Pixel Art",
+    "state": "static",
+    "file": "assets/wallpapers/pixel-reading-5b7e1c86.png",
+    "preview": "assets/wallpapers/pixel-reading-5b7e1c86.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:42:51.6780548\u002B00:00",
+    "size": "102 KB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Pixel Art",
+      "Static",
+      "Catppuccin",
+      "Pixel reading"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Red",
+      "Gray"
+    ]
   }
 ]
