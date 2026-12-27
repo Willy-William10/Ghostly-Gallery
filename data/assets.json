@@ -27064,5 +27064,36 @@
       "White",
       "Gray"
     ]
+  },
+  {
+    "id": "a58c8dde-05c9-48a8-80c2-403aab74bef7",
+    "title": "Math Equations",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Minimal",
+    "style": "Minimal",
+    "state": "static",
+    "file": "assets/wallpapers/math-equations-a58c8dde.png",
+    "preview": "assets/wallpapers/math-equations-a58c8dde.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:59:20.8512374\u002B00:00",
+    "size": "391 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Minimal",
+      "Static",
+      "Catppuccin",
+      "Math Equations"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Purple"
+    ]
   }
 ]
