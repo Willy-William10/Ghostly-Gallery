@@ -21729,5 +21729,37 @@
       "Gray",
       "Teal"
     ]
+  },
+  {
+    "id": "5f809ae9-1c92-49f9-86ab-004b5082992f",
+    "title": "Genshin landscape",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Gaming",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/genshin-landscape-5f809ae9.png",
+    "preview": "assets/wallpapers/genshin-landscape-5f809ae9.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:36:31.5187895\u002B00:00",
+    "size": "2.5 MB",
+    "tags": [
+      "Wallpaper",
+      "Gaming",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Genshin landscape"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "Gray",
+      "Teal"
+    ]
   }
 ]
