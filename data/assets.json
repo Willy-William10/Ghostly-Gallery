@@ -29227,5 +29227,36 @@
       "Silver",
       "Purple"
     ]
+  },
+  {
+    "id": "37666135-489d-4838-9640-86772898e140",
+    "title": "Knight before a Castle",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/knight-before-a-castle-37666135.png",
+    "preview": "assets/wallpapers/knight-before-a-castle-37666135.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:08:09.6997221\u002B00:00",
+    "size": "4.5 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Knight before a Castle"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Gray"
+    ]
   }
 ]
