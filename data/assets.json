@@ -17618,5 +17618,34 @@
       "Purple",
       "Gray"
     ]
+  },
+  {
+    "id": "588e2221-6b9d-4244-90e0-b9acaaddc2f5",
+    "title": "Hello World Terminal Screen",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Minimal",
+    "style": "Minimal",
+    "state": "static",
+    "file": "assets/wallpapers/hello-world-terminal-screen-588e2221.jpg",
+    "preview": "assets/wallpapers/hello-world-terminal-screen-588e2221.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:16:54.1353719\u002B00:00",
+    "size": "281 KB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Minimal",
+      "Static",
+      "Hello World Terminal Screen"
+    ],
+    "colors": [
+      "Black",
+      "Blue"
+    ]
   }
 ]
