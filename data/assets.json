@@ -35063,5 +35063,35 @@
       "Orange",
       "Gray"
     ]
+  },
+  {
+    "id": "cae1c949-bdb4-4a67-ae1d-74db6ca14a17",
+    "title": "Watercolor Girls in Sunlight",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/watercolor-girls-in-sunlight-cae1c949.png",
+    "preview": "assets/wallpapers/watercolor-girls-in-sunlight-cae1c949.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:45:57.4707060\u002B00:00",
+    "size": "3 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Watercolor Girls in Sunlight"
+    ],
+    "colors": [
+      "White",
+      "Yellow",
+      "Orange",
+      "Olive"
+    ]
   }
 ]
