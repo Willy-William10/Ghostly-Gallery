@@ -21001,5 +21001,35 @@
       "Black",
       "Gray"
     ]
+  },
+  {
+    "id": "ef587b5b-b9d9-4dba-9f36-2f87d0952244",
+    "title": "Blue Flowers",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/blue-flowers-ef587b5b.jpg",
+    "preview": "assets/wallpapers/blue-flowers-ef587b5b.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:33:04.7448576\u002B00:00",
+    "size": "918 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Blue Flowers"
+    ],
+    "colors": [
+      "Blue",
+      "Black"
+    ]
   }
 ]
