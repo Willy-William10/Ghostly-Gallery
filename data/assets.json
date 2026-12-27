@@ -20969,5 +20969,37 @@
       "Silver",
       "White"
     ]
+  },
+  {
+    "id": "130d8958-16b7-40a7-892b-a668143d1813",
+    "title": "Beach Path",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/beach-path-130d8958.jpg",
+    "preview": "assets/wallpapers/beach-path-130d8958.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:32:59.5841309\u002B00:00",
+    "size": "406 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Beach Path"
+    ],
+    "colors": [
+      "Blue",
+      "Green",
+      "Black",
+      "Gray"
+    ]
   }
 ]
