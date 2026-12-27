@@ -18848,5 +18848,37 @@
       "Pink",
       "Black"
     ]
+  },
+  {
+    "id": "2ec86c11-a7d0-4a51-805d-16442b0585e7",
+    "title": "Kitty",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/kitty-2ec86c11.jpg",
+    "preview": "assets/wallpapers/kitty-2ec86c11.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:21:32.7912169\u002B00:00",
+    "size": "274 KB",
+    "tags": [
+      "Wallpaper",
+      "Animals",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Kitty"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "White",
+      "Silver"
+    ]
   }
 ]
