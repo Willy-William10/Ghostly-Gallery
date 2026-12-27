@@ -17802,5 +17802,37 @@
       "Purple",
       "Gray"
     ]
+  },
+  {
+    "id": "6a13072a-d903-4d27-8924-29288bf6268c",
+    "title": "Aesthetic",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/aesthetic-6a13072a.jpg",
+    "preview": "assets/wallpapers/aesthetic-6a13072a.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:17:28.3736855\u002B00:00",
+    "size": "227 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Aesthetic"
+    ],
+    "colors": [
+      "Blue",
+      "Purple",
+      "White",
+      "Gray"
+    ]
   }
 ]
