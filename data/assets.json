@@ -21223,5 +21223,37 @@
       "Purple",
       "Red"
     ]
+  },
+  {
+    "id": "5bf1a94f-0ca6-44ee-a372-04324b73f899",
+    "title": "Cliffside Path",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/cliffside-path-5bf1a94f.jpg",
+    "preview": "assets/wallpapers/cliffside-path-5bf1a94f.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:33:52.9815024\u002B00:00",
+    "size": "272 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Cliffside Path"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "White",
+      "Silver"
+    ]
   }
 ]
