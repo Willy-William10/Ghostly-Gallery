@@ -26904,5 +26904,37 @@
       "Pink",
       "Red"
     ]
+  },
+  {
+    "id": "fb199c7e-caa6-47f7-a6df-bd0c657361b0",
+    "title": "Japanese Riverside House",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/japanese-riverside-house-fb199c7e.jpg",
+    "preview": "assets/wallpapers/japanese-riverside-house-fb199c7e.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:58:50.3595891\u002B00:00",
+    "size": "567 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Japanese Riverside House"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Cyan",
+      "White"
+    ]
   }
 ]
