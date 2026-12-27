@@ -19888,5 +19888,37 @@
       "Purple",
       "Pink"
     ]
+  },
+  {
+    "id": "e63ab941-ee5a-4ee5-8ffd-b5c0be2fb416",
+    "title": "Degirled",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/degirled-e63ab941.png",
+    "preview": "assets/wallpapers/degirled-e63ab941.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:25:27.6662829\u002B00:00",
+    "size": "4.2 MB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Degirled"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Silver",
+      "Black"
+    ]
   }
 ]
