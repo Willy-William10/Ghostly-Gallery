@@ -21255,5 +21255,37 @@
       "White",
       "Silver"
     ]
+  },
+  {
+    "id": "5021251a-86d9-4e5d-adf4-02a212898610",
+    "title": "Clouds over the Sea",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/clouds-over-the-sea-5021251a.png",
+    "preview": "assets/wallpapers/clouds-over-the-sea-5021251a.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:34:05.8020085\u002B00:00",
+    "size": "4.8 MB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Clouds over the Sea"
+    ],
+    "colors": [
+      "Blue",
+      "White",
+      "Gray",
+      "Silver"
+    ]
   }
 ]
