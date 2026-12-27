@@ -21572,5 +21572,37 @@
       "Gray",
       "Pink"
     ]
+  },
+  {
+    "id": "be5bd475-1673-4499-8636-f3dfafa8054c",
+    "title": "Flower Field 02",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Nature",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/flower-field-02-be5bd475.png",
+    "preview": "assets/wallpapers/flower-field-02-be5bd475.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:35:41.4248745\u002B00:00",
+    "size": "1.7 MB",
+    "tags": [
+      "Wallpaper",
+      "Nature",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Flower Field 02"
+    ],
+    "colors": [
+      "Blue",
+      "White",
+      "Silver",
+      "Gray"
+    ]
   }
 ]
