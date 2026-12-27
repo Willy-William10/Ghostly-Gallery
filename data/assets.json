@@ -27159,5 +27159,37 @@
       "Cyan",
       "Gray"
     ]
+  },
+  {
+    "id": "4438f5cd-d039-4ab3-96cd-f52f0dc582e1",
+    "title": "Moonlit Car",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/moonlit-car-4438f5cd.jpg",
+    "preview": "assets/wallpapers/moonlit-car-4438f5cd.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:59:36.4898374\u002B00:00",
+    "size": "405 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Moonlit Car"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "White",
+      "Gray"
+    ]
   }
 ]
