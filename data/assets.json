@@ -18403,5 +18403,37 @@
       "Gray",
       "Cyan"
     ]
+  },
+  {
+    "id": "78ba114e-d34c-4fb4-884e-b6a5bf468e4d",
+    "title": "Cat in clouds",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/cat-in-clouds-78ba114e.png",
+    "preview": "assets/wallpapers/cat-in-clouds-78ba114e.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:20:18.1132375\u002B00:00",
+    "size": "140 KB",
+    "tags": [
+      "Wallpaper",
+      "Animals",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Cat in clouds"
+    ],
+    "colors": [
+      "Blue",
+      "White",
+      "Green",
+      "Cyan"
+    ]
   }
 ]
