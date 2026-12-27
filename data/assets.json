@@ -17866,5 +17866,37 @@
       "Silver",
       "White"
     ]
+  },
+  {
+    "id": "acb427b2-0be8-4d5e-a0f1-c26936ba85a8",
+    "title": "Bars",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Abstract",
+    "aesthetic": "Geometric",
+    "style": "Geometric",
+    "state": "static",
+    "file": "assets/wallpapers/bars-acb427b2.jpg",
+    "preview": "assets/wallpapers/bars-acb427b2.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:17:37.8886781\u002B00:00",
+    "size": "72 KB",
+    "tags": [
+      "Wallpaper",
+      "Abstract",
+      "Geometric",
+      "Static",
+      "Catppuccin",
+      "Bars"
+    ],
+    "colors": [
+      "Pink",
+      "Blue",
+      "Black",
+      "Red"
+    ]
   }
 ]
