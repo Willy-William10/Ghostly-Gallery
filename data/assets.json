@@ -21351,5 +21351,37 @@
       "Purple",
       "Pink"
     ]
+  },
+  {
+    "id": "4742b697-270b-434d-b239-72b28e587db7",
+    "title": "Cyclists at Sunset",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Sports",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/cyclists-at-sunset-4742b697.jpg",
+    "preview": "assets/wallpapers/cyclists-at-sunset-4742b697.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:34:34.7647580\u002B00:00",
+    "size": "1.6 MB",
+    "tags": [
+      "Wallpaper",
+      "Sports",
+      "Photography",
+      "Static",
+      "Catppuccin",
+      "Cyclists at Sunset"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Purple",
+      "Pink"
+    ]
   }
 ]
