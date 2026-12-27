@@ -18530,5 +18530,35 @@
       "White",
       "Gray"
     ]
+  },
+  {
+    "id": "6fbc692c-ebf4-4f4b-b21b-ec9a71e6055f",
+    "title": "Cat vibin",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/cat-vibin-6fbc692c.png",
+    "preview": "assets/wallpapers/cat-vibin-6fbc692c.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:20:38.1555964\u002B00:00",
+    "size": "163 KB",
+    "tags": [
+      "Wallpaper",
+      "Animals",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Cat vibin"
+    ],
+    "colors": [
+      "Blue",
+      "Black"
+    ]
   }
 ]
