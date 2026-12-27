@@ -34793,5 +34793,35 @@
       "Cyan",
       "Gray"
     ]
+  },
+  {
+    "id": "5cb90c94-23af-4dd2-accb-21d0b2f97fd4",
+    "title": "Two Friends on a Balcony",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/two-friends-on-a-balcony-5cb90c94.png",
+    "preview": "assets/wallpapers/two-friends-on-a-balcony-5cb90c94.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:44:01.2004896\u002B00:00",
+    "size": "1.3 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Two Friends on a Balcony"
+    ],
+    "colors": [
+      "Blue",
+      "White",
+      "Gray",
+      "Orange"
+    ]
   }
 ]
