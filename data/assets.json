@@ -35033,5 +35033,35 @@
       "Yellow",
       "Gray"
     ]
+  },
+  {
+    "id": "081c9f00-2b04-48ec-b4c0-91a3128b199e",
+    "title": "Watercolor Girl in a Bright Room",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/watercolor-girl-in-a-bright-room-081c9f00.png",
+    "preview": "assets/wallpapers/watercolor-girl-in-a-bright-room-081c9f00.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:45:47.3962625\u002B00:00",
+    "size": "2.6 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Watercolor Girl in a Bright Room"
+    ],
+    "colors": [
+      "White",
+      "Yellow",
+      "Orange",
+      "Gray"
+    ]
   }
 ]
