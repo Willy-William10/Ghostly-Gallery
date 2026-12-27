@@ -24773,5 +24773,37 @@
       "Silver",
       "Orange"
     ]
+  },
+  {
+    "id": "f2c2b2bd-7ae0-47ce-9946-46727fa228fa",
+    "title": "Pixel car",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Pixel Art",
+    "style": "Pixel Art",
+    "state": "static",
+    "file": "assets/wallpapers/pixel-car-f2c2b2bd.png",
+    "preview": "assets/wallpapers/pixel-car-f2c2b2bd.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:50:52.7260511\u002B00:00",
+    "size": "3.3 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Pixel Art",
+      "Static",
+      "Catppuccin",
+      "Pixel car"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Purple",
+      "Black"
+    ]
   }
 ]
