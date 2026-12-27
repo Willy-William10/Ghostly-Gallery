@@ -22205,5 +22205,35 @@
       "Red",
       "Purple"
     ]
+  },
+  {
+    "id": "1d0dd120-3fc6-4aa7-8882-6c4be7c86116",
+    "title": "Pine Forest",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Nature",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/pine-forest-1d0dd120.jpg",
+    "preview": "assets/wallpapers/pine-forest-1d0dd120.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:38:41.5791798\u002B00:00",
+    "size": "241 KB",
+    "tags": [
+      "Wallpaper",
+      "Nature",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Pine Forest"
+    ],
+    "colors": [
+      "Blue",
+      "Black"
+    ]
   }
 ]
