@@ -22459,5 +22459,37 @@
       "Gray",
       "Purple"
     ]
+  },
+  {
+    "id": "19039c23-faef-49bd-840c-57d98f684e7a",
+    "title": "Sakura Trees over a River",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Nature",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/sakura-trees-over-a-river-19039c23.jpg",
+    "preview": "assets/wallpapers/sakura-trees-over-a-river-19039c23.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:39:46.5820113\u002B00:00",
+    "size": "551 KB",
+    "tags": [
+      "Wallpaper",
+      "Nature",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Sakura Trees over a River"
+    ],
+    "colors": [
+      "White",
+      "Pink",
+      "Blue",
+      "Red"
+    ]
   }
 ]
