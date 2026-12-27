@@ -28557,5 +28557,37 @@
       "White",
       "Gray"
     ]
+  },
+  {
+    "id": "42fede6c-2815-4669-a12f-1457f5570c93",
+    "title": "Chess gate",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/chess-gate-42fede6c.jpeg",
+    "preview": "assets/wallpapers/chess-gate-42fede6c.jpeg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:05:23.2787616\u002B00:00",
+    "size": "253 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Chess gate"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "Gray",
+      "White"
+    ]
   }
 ]
