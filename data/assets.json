@@ -23569,5 +23569,37 @@
       "Gray",
       "Black"
     ]
+  },
+  {
+    "id": "db8a2a1c-40c9-4d6e-aad5-23b82cb34945",
+    "title": "Summer Valley",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Nature",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/summer-valley-db8a2a1c.jpg",
+    "preview": "assets/wallpapers/summer-valley-db8a2a1c.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:44:23.8453314\u002B00:00",
+    "size": "241 KB",
+    "tags": [
+      "Wallpaper",
+      "Nature",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Summer Valley"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "Teal",
+      "Purple"
+    ]
   }
 ]
