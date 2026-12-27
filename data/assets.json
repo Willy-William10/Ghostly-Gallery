@@ -21508,5 +21508,37 @@
       "Blue",
       "Black"
     ]
+  },
+  {
+    "id": "b47d735d-3f0a-453d-bcae-3e6b54a2a830",
+    "title": "Figures at Sunset",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/figures-at-sunset-b47d735d.png",
+    "preview": "assets/wallpapers/figures-at-sunset-b47d735d.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:35:28.5288914\u002B00:00",
+    "size": "10.5 MB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Figures at Sunset"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Gray",
+      "Red"
+    ]
   }
 ]
