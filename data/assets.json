@@ -18341,5 +18341,35 @@
       "Pink",
       "Orange"
     ]
+  },
+  {
+    "id": "457b0135-5e39-4701-87b8-7d0fb932e531",
+    "title": "Animal Wallpaper",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/animal-wallpaper-457b0135.webp",
+    "preview": "assets/wallpapers/animal-wallpaper-457b0135.webp",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:20:05.2710847\u002B00:00",
+    "size": "1.1 MB",
+    "tags": [
+      "Wallpaper",
+      "Animals",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Animal Wallpaper"
+    ],
+    "colors": [
+      "Blue",
+      "White"
+    ]
   }
 ]
