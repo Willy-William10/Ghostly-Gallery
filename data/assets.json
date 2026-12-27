@@ -17678,5 +17678,35 @@
       "Gray",
       "Yellow"
     ]
+  },
+  {
+    "id": "d62501a8-912f-4491-b1c3-9de9d42e2dfd",
+    "title": "Mountain Lake at Sunset",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/mountain-lake-at-sunset-d62501a8.jpg",
+    "preview": "assets/wallpapers/mountain-lake-at-sunset-d62501a8.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:17:05.6866013\u002B00:00",
+    "size": "198 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Mountain Lake at Sunset"
+    ],
+    "colors": [
+      "Cyan",
+      "Blue",
+      "Green"
+    ]
   }
 ]
