@@ -18816,5 +18816,37 @@
       "Gray",
       "Pink"
     ]
+  },
+  {
+    "id": "866d7eee-7752-4e1d-aa8d-b3742a2ea98c",
+    "title": "Kaiju",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/kaiju-866d7eee.png",
+    "preview": "assets/wallpapers/kaiju-866d7eee.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:21:27.2124239\u002B00:00",
+    "size": "4.2 MB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Kaiju"
+    ],
+    "colors": [
+      "Blue",
+      "Purple",
+      "Pink",
+      "Black"
+    ]
   }
 ]
