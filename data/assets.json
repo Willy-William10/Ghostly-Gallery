@@ -24111,5 +24111,35 @@
       "Gray",
       "White"
     ]
+  },
+  {
+    "id": "6bda51aa-1624-4814-b15c-e504e0427456",
+    "title": "Pixel planet",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Space",
+    "aesthetic": "Pixel Art",
+    "style": "Pixel Art",
+    "state": "static",
+    "file": "assets/wallpapers/pixel-planet-6bda51aa.png",
+    "preview": "assets/wallpapers/pixel-planet-6bda51aa.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:47:40.3901603\u002B00:00",
+    "size": "264 KB",
+    "tags": [
+      "Wallpaper",
+      "Space",
+      "Pixel Art",
+      "Static",
+      "Catppuccin",
+      "Pixel planet"
+    ],
+    "colors": [
+      "Blue",
+      "Black"
+    ]
   }
 ]
