@@ -31163,5 +31163,35 @@
       "Gray",
       "Red"
     ]
+  },
+  {
+    "id": "848cf3c4-cdb5-4516-bb30-fb3d9aae0e77",
+    "title": "Anime Friends in a Garden 02",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-friends-in-a-garden-02-848cf3c4.png",
+    "preview": "assets/wallpapers/anime-friends-in-a-garden-02-848cf3c4.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:20:22.9468549\u002B00:00",
+    "size": "2.9 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Friends in a Garden 02"
+    ],
+    "colors": [
+      "Blue",
+      "White",
+      "Cyan",
+      "Gray"
+    ]
   }
 ]
