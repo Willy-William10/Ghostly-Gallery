@@ -26264,5 +26264,37 @@
       "Gray",
       "Orange"
     ]
+  },
+  {
+    "id": "66bb33c7-4abc-4fac-80d7-d8a6c09b6ee4",
+    "title": "Fantasy Battle Scene 18",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Fantasy",
+    "style": "Fantasy",
+    "state": "static",
+    "file": "assets/wallpapers/fantasy-battle-scene-18-66bb33c7.png",
+    "preview": "assets/wallpapers/fantasy-battle-scene-18-66bb33c7.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:56:36.4514575\u002B00:00",
+    "size": "1.3 MB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Fantasy",
+      "Static",
+      "Catppuccin",
+      "Fantasy Battle Scene 18"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Black",
+      "Pink"
+    ]
   }
 ]
