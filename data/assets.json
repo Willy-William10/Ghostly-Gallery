@@ -26968,5 +26968,37 @@
       "Purple",
       "Pink"
     ]
+  },
+  {
+    "id": "ac668022-0038-4718-97d9-92723e17ba0b",
+    "title": "Light Bulb Study",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/light-bulb-study-ac668022.jpg",
+    "preview": "assets/wallpapers/light-bulb-study-ac668022.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:59:04.8546456\u002B00:00",
+    "size": "115 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Light Bulb Study"
+    ],
+    "colors": [
+      "Blue",
+      "Orange",
+      "Gray",
+      "White"
+    ]
   }
 ]
