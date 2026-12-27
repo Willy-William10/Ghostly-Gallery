@@ -22141,5 +22141,37 @@
       "Blue",
       "Black"
     ]
+  },
+  {
+    "id": "7ff6c420-16bb-4009-b580-5a8b3143bc9b",
+    "title": "Pastel Beach",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/pastel-beach-7ff6c420.jpg",
+    "preview": "assets/wallpapers/pastel-beach-7ff6c420.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:38:09.5876951\u002B00:00",
+    "size": "420 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Pastel Beach"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "White",
+      "Silver"
+    ]
   }
 ]
