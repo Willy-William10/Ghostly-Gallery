@@ -24835,5 +24835,37 @@
       "Blue",
       "Black"
     ]
+  },
+  {
+    "id": "7a4eb3cb-9647-420c-bcf9-54230950c1ec",
+    "title": "Plane purple",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/plane-purple-7a4eb3cb.png",
+    "preview": "assets/wallpapers/plane-purple-7a4eb3cb.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:51:02.8742037\u002B00:00",
+    "size": "679 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Plane purple"
+    ],
+    "colors": [
+      "Blue",
+      "White",
+      "Gray",
+      "Silver"
+    ]
   }
 ]
