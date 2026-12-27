@@ -18371,5 +18371,37 @@
       "Blue",
       "White"
     ]
+  },
+  {
+    "id": "303e3213-0964-46f0-87d1-6f650cd520be",
+    "title": "Blue kaiju",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/blue-kaiju-303e3213.png",
+    "preview": "assets/wallpapers/blue-kaiju-303e3213.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:20:12.9689929\u002B00:00",
+    "size": "1.8 MB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Blue kaiju"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Gray",
+      "Cyan"
+    ]
   }
 ]
