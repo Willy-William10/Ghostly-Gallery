@@ -29673,5 +29673,37 @@
       "Gray",
       "Purple"
     ]
+  },
+  {
+    "id": "d5843f8e-dafe-49f6-9448-2fcc9a955a5c",
+    "title": "Salty suburban",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/salty-suburban-d5843f8e.jpg",
+    "preview": "assets/wallpapers/salty-suburban-d5843f8e.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:10:15.4960288\u002B00:00",
+    "size": "204 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Salty suburban"
+    ],
+    "colors": [
+      "Blue",
+      "White",
+      "Gray",
+      "Silver"
+    ]
   }
 ]
