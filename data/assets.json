@@ -18880,5 +18880,37 @@
       "White",
       "Silver"
     ]
+  },
+  {
+    "id": "5879374b-5677-431f-802c-889992fa39d4",
+    "title": "Koi",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/koi-5879374b.jpg",
+    "preview": "assets/wallpapers/koi-5879374b.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:21:38.3083289\u002B00:00",
+    "size": "941 KB",
+    "tags": [
+      "Wallpaper",
+      "Animals",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Koi"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Purple",
+      "Cyan"
+    ]
   }
 ]
