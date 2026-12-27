@@ -23346,5 +23346,37 @@
       "Gray",
       "Teal"
     ]
+  },
+  {
+    "id": "50aadff7-d544-4a4f-bb26-52340bc3f975",
+    "title": "Rainy Window",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/rainy-window-50aadff7.jpeg",
+    "preview": "assets/wallpapers/rainy-window-50aadff7.jpeg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:43:39.0828807\u002B00:00",
+    "size": "219 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Rainy Window"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Red",
+      "Pink"
+    ]
   }
 ]
