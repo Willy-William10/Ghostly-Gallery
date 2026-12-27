@@ -26456,5 +26456,37 @@
       "Black",
       "Cyan"
     ]
+  },
+  {
+    "id": "7972213b-29eb-4558-b5f5-34daca03f04b",
+    "title": "Fantasy Battle Scene 24",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Fantasy",
+    "style": "Fantasy",
+    "state": "static",
+    "file": "assets/wallpapers/fantasy-battle-scene-24-7972213b.jpg",
+    "preview": "assets/wallpapers/fantasy-battle-scene-24-7972213b.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:57:08.2786696\u002B00:00",
+    "size": "869 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Fantasy",
+      "Static",
+      "Catppuccin",
+      "Fantasy Battle Scene 24"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Pink",
+      "Purple"
+    ]
   }
 ]
