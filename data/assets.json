@@ -26680,5 +26680,37 @@
       "Gray",
       "White"
     ]
+  },
+  {
+    "id": "4d214d40-8082-4285-8cfd-46cdd494efba",
+    "title": "Forest Shrine",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Nature",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/forest-shrine-4d214d40.jpg",
+    "preview": "assets/wallpapers/forest-shrine-4d214d40.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:58:02.7225516\u002B00:00",
+    "size": "444 KB",
+    "tags": [
+      "Wallpaper",
+      "Nature",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Forest Shrine"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Black",
+      "Orange"
+    ]
   }
 ]
