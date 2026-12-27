@@ -27351,5 +27351,37 @@
       "Pink",
       "Gray"
     ]
+  },
+  {
+    "id": "5e928ed2-e607-40c8-b773-de979d1eb8a2",
+    "title": "Night City Rooftop",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/night-city-rooftop-5e928ed2.jpg",
+    "preview": "assets/wallpapers/night-city-rooftop-5e928ed2.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:00:06.5950300\u002B00:00",
+    "size": "201 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Night City Rooftop"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Gray",
+      "Cyan"
+    ]
   }
 ]
