@@ -25659,5 +25659,37 @@
       "Pink",
       "Purple"
     ]
+  },
+  {
+    "id": "07bfbf4d-23c8-4949-8eb7-f055912b1796",
+    "title": "Dark Forest Guardian",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/dark-forest-guardian-07bfbf4d.jpg",
+    "preview": "assets/wallpapers/dark-forest-guardian-07bfbf4d.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:54:55.1662892\u002B00:00",
+    "size": "396 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Dark Forest Guardian"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Black",
+      "Orange"
+    ]
   }
 ]
