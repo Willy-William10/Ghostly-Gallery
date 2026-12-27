@@ -18592,5 +18592,37 @@
       "Purple",
       "Red"
     ]
+  },
+  {
+    "id": "c353dcfa-8a26-4499-a58d-fb679d0216fe",
+    "title": "Corals fish underwater",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/corals-fish-underwater-c353dcfa.jpg",
+    "preview": "assets/wallpapers/corals-fish-underwater-c353dcfa.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:20:48.2265865\u002B00:00",
+    "size": "739 KB",
+    "tags": [
+      "Wallpaper",
+      "Animals",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Corals fish underwater"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "White",
+      "Gray"
+    ]
   }
 ]
