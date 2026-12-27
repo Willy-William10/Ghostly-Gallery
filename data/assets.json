@@ -29099,5 +29099,37 @@
       "Gray",
       "Cyan"
     ]
+  },
+  {
+    "id": "497575de-ab89-4431-9166-1497b4307f22",
+    "title": "Harbor",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/harbor-497575de.jpg",
+    "preview": "assets/wallpapers/harbor-497575de.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:07:40.7173536\u002B00:00",
+    "size": "229 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Harbor"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "White",
+      "Gray"
+    ]
   }
 ]
