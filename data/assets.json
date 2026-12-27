@@ -26936,5 +26936,37 @@
       "Cyan",
       "White"
     ]
+  },
+  {
+    "id": "1a5deaba-554a-46c1-ad6e-87650ed89105",
+    "title": "Kurzgesagt Galaxies",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Space",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/kurzgesagt-galaxies-1a5deaba.png",
+    "preview": "assets/wallpapers/kurzgesagt-galaxies-1a5deaba.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:58:59.0374667\u002B00:00",
+    "size": "2.6 MB",
+    "tags": [
+      "Wallpaper",
+      "Space",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Kurzgesagt Galaxies"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "Purple",
+      "Pink"
+    ]
   }
 ]
