@@ -21889,5 +21889,37 @@
       "Pink",
       "Red"
     ]
+  },
+  {
+    "id": "16b681a7-4b7e-4d87-8dc4-230a6ce1770e",
+    "title": "Main street",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/main-street-16b681a7.png",
+    "preview": "assets/wallpapers/main-street-16b681a7.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:37:04.3007720\u002B00:00",
+    "size": "3.9 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Main street"
+    ],
+    "colors": [
+      "Blue",
+      "Purple",
+      "Pink",
+      "Gray"
+    ]
   }
 ]
