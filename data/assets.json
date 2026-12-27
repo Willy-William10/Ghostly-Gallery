@@ -26040,5 +26040,37 @@
       "Gray",
       "Silver"
     ]
+  },
+  {
+    "id": "e7737332-feeb-44a5-8853-b83de94afbad",
+    "title": "Fantasy Battle Scene 11",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Fantasy",
+    "style": "Fantasy",
+    "state": "static",
+    "file": "assets/wallpapers/fantasy-battle-scene-11-e7737332.jpg",
+    "preview": "assets/wallpapers/fantasy-battle-scene-11-e7737332.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:55:58.7988289\u002B00:00",
+    "size": "203 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Fantasy",
+      "Static",
+      "Catppuccin",
+      "Fantasy Battle Scene 11"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Cyan",
+      "Gray"
+    ]
   }
 ]
