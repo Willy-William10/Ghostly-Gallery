@@ -26488,5 +26488,37 @@
       "Pink",
       "Purple"
     ]
+  },
+  {
+    "id": "faa2d526-4791-467b-a8e8-632ab9f0a7b2",
+    "title": "Fantasy Battle Scene 25",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Fantasy",
+    "style": "Fantasy",
+    "state": "static",
+    "file": "assets/wallpapers/fantasy-battle-scene-25-faa2d526.jpg",
+    "preview": "assets/wallpapers/fantasy-battle-scene-25-faa2d526.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:57:13.1223492\u002B00:00",
+    "size": "448 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Fantasy",
+      "Static",
+      "Catppuccin",
+      "Fantasy Battle Scene 25"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Red",
+      "Pink"
+    ]
   }
 ]
