@@ -29385,5 +29385,37 @@
       "Pink",
       "Gray"
     ]
+  },
+  {
+    "id": "dfa9fd0c-4ae7-4f00-8017-5a27b4037541",
+    "title": "Monochrome Voxel Houses",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Pixel Art",
+    "style": "Pixel Art",
+    "state": "static",
+    "file": "assets/wallpapers/monochrome-voxel-houses-dfa9fd0c.png",
+    "preview": "assets/wallpapers/monochrome-voxel-houses-dfa9fd0c.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:08:48.8981775\u002B00:00",
+    "size": "3.6 MB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Pixel Art",
+      "Static",
+      "Catppuccin",
+      "Monochrome Voxel Houses"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Purple",
+      "Gray"
+    ]
   }
 ]
