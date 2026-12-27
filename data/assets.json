@@ -21921,5 +21921,37 @@
       "Pink",
       "Gray"
     ]
+  },
+  {
+    "id": "93277bb2-1191-4af2-a58f-fe7bd5f17a3a",
+    "title": "Moonlit Beach",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Space",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/moonlit-beach-93277bb2.png",
+    "preview": "assets/wallpapers/moonlit-beach-93277bb2.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:37:29.6465928\u002B00:00",
+    "size": "10.9 MB",
+    "tags": [
+      "Wallpaper",
+      "Space",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Moonlit Beach"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "White",
+      "Gray"
+    ]
   }
 ]
