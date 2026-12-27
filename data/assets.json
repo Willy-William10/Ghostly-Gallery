@@ -27383,5 +27383,37 @@
       "Gray",
       "Cyan"
     ]
+  },
+  {
+    "id": "99b0eb41-d4b5-4546-b421-fe7b269fb07d",
+    "title": "Old City Rooftops",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/old-city-rooftops-99b0eb41.jpg",
+    "preview": "assets/wallpapers/old-city-rooftops-99b0eb41.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:00:11.6842519\u002B00:00",
+    "size": "1 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Old City Rooftops"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Purple",
+      "Silver"
+    ]
   }
 ]
