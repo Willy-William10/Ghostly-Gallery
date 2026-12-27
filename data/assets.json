@@ -28429,5 +28429,37 @@
       "Blue",
       "Gray"
     ]
+  },
+  {
+    "id": "406fb3a1-b1e5-4b92-a932-a01eaf76a397",
+    "title": "Cabin 4",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/cabin-4-406fb3a1.png",
+    "preview": "assets/wallpapers/cabin-4-406fb3a1.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:04:37.0427298\u002B00:00",
+    "size": "2 MB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Cabin 4"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "Purple",
+      "Red"
+    ]
   }
 ]
