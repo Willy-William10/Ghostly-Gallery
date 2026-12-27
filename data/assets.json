@@ -33412,5 +33412,35 @@
       "Blue",
       "White"
     ]
+  },
+  {
+    "id": "03a8ee8b-2675-4870-82aa-15658e940419",
+    "title": "Anime Girl with Headphones",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-girl-with-headphones-03a8ee8b.png",
+    "preview": "assets/wallpapers/anime-girl-with-headphones-03a8ee8b.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:34:00.5526821\u002B00:00",
+    "size": "2.8 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Girl with Headphones"
+    ],
+    "colors": [
+      "Cyan",
+      "White",
+      "Gray",
+      "Teal"
+    ]
   }
 ]
