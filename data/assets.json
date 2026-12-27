@@ -25533,5 +25533,37 @@
       "Gray",
       "Red"
     ]
+  },
+  {
+    "id": "64e52312-31e9-49d6-9ef2-8a318742a726",
+    "title": "Blue Hour Mountains",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/blue-hour-mountains-64e52312.jpg",
+    "preview": "assets/wallpapers/blue-hour-mountains-64e52312.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:54:33.4141644\u002B00:00",
+    "size": "258 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Blue Hour Mountains"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Pink",
+      "Purple"
+    ]
   }
 ]
