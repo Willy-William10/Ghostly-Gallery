@@ -27541,5 +27541,37 @@
       "Black",
       "Blue"
     ]
+  },
+  {
+    "id": "9da72049-8ee9-48a0-ba33-9a5dd5fd2a40",
+    "title": "Quiet Mountain Lake",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/quiet-mountain-lake-9da72049.jpg",
+    "preview": "assets/wallpapers/quiet-mountain-lake-9da72049.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:01:00.9831604\u002B00:00",
+    "size": "204 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Quiet Mountain Lake"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Purple",
+      "Pink"
+    ]
   }
 ]
