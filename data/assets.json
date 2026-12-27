@@ -21761,5 +21761,37 @@
       "Gray",
       "Teal"
     ]
+  },
+  {
+    "id": "72ddcc9d-905b-49bb-9c92-69ecfd39109c",
+    "title": "Grandfather Tree",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Nature",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/grandfather-tree-72ddcc9d.jpg",
+    "preview": "assets/wallpapers/grandfather-tree-72ddcc9d.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:36:37.0269284\u002B00:00",
+    "size": "871 KB",
+    "tags": [
+      "Wallpaper",
+      "Nature",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Grandfather Tree"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "White",
+      "Purple"
+    ]
   }
 ]
