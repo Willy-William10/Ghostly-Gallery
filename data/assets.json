@@ -31313,5 +31313,35 @@
       "Red",
       "Gray"
     ]
+  },
+  {
+    "id": "a23076c8-d8f7-4b1d-9f42-5cb61548c70f",
+    "title": "Anime Friends on a Summer Day",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-friends-on-a-summer-day-a23076c8.png",
+    "preview": "assets/wallpapers/anime-friends-on-a-summer-day-a23076c8.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:21:15.2373629\u002B00:00",
+    "size": "4.1 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Friends on a Summer Day"
+    ],
+    "colors": [
+      "Orange",
+      "White",
+      "Yellow",
+      "Gray"
+    ]
   }
 ]
