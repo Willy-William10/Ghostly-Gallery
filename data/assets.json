@@ -21857,5 +21857,37 @@
       "Pink",
       "Purple"
     ]
+  },
+  {
+    "id": "7f42bec8-1808-43f9-8a83-28ad699c393c",
+    "title": "Lone Tree",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Nature",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/lone-tree-7f42bec8.jpg",
+    "preview": "assets/wallpapers/lone-tree-7f42bec8.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:36:54.4748986\u002B00:00",
+    "size": "276 KB",
+    "tags": [
+      "Wallpaper",
+      "Nature",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Lone Tree"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Pink",
+      "Red"
+    ]
   }
 ]
