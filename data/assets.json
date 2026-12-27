@@ -29003,5 +29003,37 @@
       "Purple",
       "Pink"
     ]
+  },
+  {
+    "id": "f9f087ba-5be6-4464-b339-79ad8c26b207",
+    "title": "Foggy city",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/foggy-city-f9f087ba.jpg",
+    "preview": "assets/wallpapers/foggy-city-f9f087ba.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:07:25.8230551\u002B00:00",
+    "size": "465 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Foggy city"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Purple",
+      "Pink"
+    ]
   }
 ]
