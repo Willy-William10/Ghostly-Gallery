@@ -25216,5 +25216,37 @@
       "Purple",
       "Pink"
     ]
+  },
+  {
+    "id": "ebd7f952-cf44-4e9f-83de-cfe16581e442",
+    "title": "Train by the Mountains",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/train-by-the-mountains-ebd7f952.png",
+    "preview": "assets/wallpapers/train-by-the-mountains-ebd7f952.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:52:51.9794172\u002B00:00",
+    "size": "5.7 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Train by the Mountains"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Gray",
+      "Red"
+    ]
   }
 ]
