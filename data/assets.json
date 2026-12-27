@@ -26296,5 +26296,37 @@
       "Black",
       "Pink"
     ]
+  },
+  {
+    "id": "828f3a48-bb9f-44c6-885b-68a59596786d",
+    "title": "Fantasy Battle Scene 19",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Fantasy",
+    "style": "Fantasy",
+    "state": "static",
+    "file": "assets/wallpapers/fantasy-battle-scene-19-828f3a48.jpg",
+    "preview": "assets/wallpapers/fantasy-battle-scene-19-828f3a48.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:56:41.4875545\u002B00:00",
+    "size": "228 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Fantasy",
+      "Static",
+      "Catppuccin",
+      "Fantasy Battle Scene 19"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Black",
+      "Silver"
+    ]
   }
 ]
