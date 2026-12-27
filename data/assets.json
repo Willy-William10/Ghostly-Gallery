@@ -27319,5 +27319,37 @@
       "Purple",
       "Gray"
     ]
+  },
+  {
+    "id": "a1ea42d5-79da-4393-bc45-b7f7d500e6a3",
+    "title": "Neon Star",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/neon-star-a1ea42d5.jpg",
+    "preview": "assets/wallpapers/neon-star-a1ea42d5.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:00:01.3037645\u002B00:00",
+    "size": "285 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Neon Star"
+    ],
+    "colors": [
+      "Blue",
+      "Purple",
+      "Pink",
+      "Gray"
+    ]
   }
 ]
