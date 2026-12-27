@@ -21636,5 +21636,34 @@
       "Orange",
       "Gray"
     ]
+  },
+  {
+    "id": "d81ae603-aded-41b6-ab0e-f256a0eb1a61",
+    "title": "Flowers in the Rain",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Nature",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/flowers-in-the-rain-d81ae603.png",
+    "preview": "assets/wallpapers/flowers-in-the-rain-d81ae603.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:36:11.5807951\u002B00:00",
+    "size": "3.3 MB",
+    "tags": [
+      "Wallpaper",
+      "Nature",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Flowers in the Rain"
+    ],
+    "colors": [
+      "Blue"
+    ]
   }
 ]
