@@ -34673,5 +34673,35 @@
       "Red",
       "Orange"
     ]
+  },
+  {
+    "id": "b48a8583-fdaf-40db-b6b0-147bdc6ddd22",
+    "title": "Two Anime Friends at Sunset",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/two-anime-friends-at-sunset-b48a8583.png",
+    "preview": "assets/wallpapers/two-anime-friends-at-sunset-b48a8583.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:43:14.4935798\u002B00:00",
+    "size": "3.2 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Two Anime Friends at Sunset"
+    ],
+    "colors": [
+      "Blue",
+      "Silver",
+      "Gray",
+      "White"
+    ]
   }
 ]
