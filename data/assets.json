@@ -25976,5 +25976,37 @@
       "White",
       "Yellow"
     ]
+  },
+  {
+    "id": "d2c298ce-9dc1-44d2-8a17-d309ad87ee3a",
+    "title": "Fantasy Battle Scene 09",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Fantasy",
+    "style": "Fantasy",
+    "state": "static",
+    "file": "assets/wallpapers/fantasy-battle-scene-09-d2c298ce.jpg",
+    "preview": "assets/wallpapers/fantasy-battle-scene-09-d2c298ce.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:55:47.5340677\u002B00:00",
+    "size": "169 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Fantasy",
+      "Static",
+      "Catppuccin",
+      "Fantasy Battle Scene 09"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "Red",
+      "Orange"
+    ]
   }
 ]
