@@ -25439,5 +25439,36 @@
       "Cyan",
       "Gray"
     ]
+  },
+  {
+    "id": "52f66f8a-5128-436a-9095-af38a41ed69c",
+    "title": "Anime Character Portrait",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-character-portrait-52f66f8a.jpg",
+    "preview": "assets/wallpapers/anime-character-portrait-52f66f8a.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:54:16.5962910\u002B00:00",
+    "size": "2.1 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Catppuccin",
+      "Anime Character Portrait"
+    ],
+    "colors": [
+      "Blue",
+      "Purple",
+      "Pink",
+      "Gray"
+    ]
   }
 ]
