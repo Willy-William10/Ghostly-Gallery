@@ -31343,5 +31343,35 @@
       "Yellow",
       "Gray"
     ]
+  },
+  {
+    "id": "637d2b68-ac7c-4928-a9aa-d8cda636eb80",
+    "title": "Anime Friends Performing",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-friends-performing-637d2b68.png",
+    "preview": "assets/wallpapers/anime-friends-performing-637d2b68.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:21:30.3773108\u002B00:00",
+    "size": "5.3 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Friends Performing"
+    ],
+    "colors": [
+      "Red",
+      "Cyan",
+      "White",
+      "Blue"
+    ]
   }
 ]
