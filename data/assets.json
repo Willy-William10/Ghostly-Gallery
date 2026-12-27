@@ -19920,5 +19920,37 @@
       "Silver",
       "Black"
     ]
+  },
+  {
+    "id": "127d263e-f5dd-42b5-931d-a54465640086",
+    "title": "Fight",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/fight-127d263e.jpg",
+    "preview": "assets/wallpapers/fight-127d263e.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:25:32.7440227\u002B00:00",
+    "size": "309 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Fight"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "White",
+      "Silver"
+    ]
   }
 ]
