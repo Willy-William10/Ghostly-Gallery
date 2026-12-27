@@ -34254,5 +34254,35 @@
       "Yellow",
       "Orange"
     ]
+  },
+  {
+    "id": "ba652577-8438-4455-bac2-6e4dc8f4d546",
+    "title": "Hand Drawn Anime Friends",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/hand-drawn-anime-friends-ba652577.png",
+    "preview": "assets/wallpapers/hand-drawn-anime-friends-ba652577.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:39:58.2669022\u002B00:00",
+    "size": "2.9 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Hand Drawn Anime Friends"
+    ],
+    "colors": [
+      "Yellow",
+      "Pink",
+      "Orange",
+      "Red"
+    ]
   }
 ]
