@@ -22047,5 +22047,37 @@
       "Gray",
       "Orange"
     ]
+  },
+  {
+    "id": "1ccf7e61-6bd6-4829-8177-db179c58b22d",
+    "title": "Nature Valley 01",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Nature",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/nature-valley-01-1ccf7e61.jpg",
+    "preview": "assets/wallpapers/nature-valley-01-1ccf7e61.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:37:54.7079450\u002B00:00",
+    "size": "1.4 MB",
+    "tags": [
+      "Wallpaper",
+      "Nature",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Nature Valley 01"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Black",
+      "Cyan"
+    ]
   }
 ]
