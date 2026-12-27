@@ -19103,5 +19103,37 @@
       "Gray",
       "Silver"
     ]
+  },
+  {
+    "id": "fbeec23d-bb10-4f6f-bac9-f5ff89e6b067",
+    "title": "Whale",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/whale-fbeec23d.jpg",
+    "preview": "assets/wallpapers/whale-fbeec23d.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:22:26.6240191\u002B00:00",
+    "size": "187 KB",
+    "tags": [
+      "Wallpaper",
+      "Animals",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Whale"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Gray",
+      "Pink"
+    ]
   }
 ]
