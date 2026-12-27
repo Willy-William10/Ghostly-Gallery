@@ -17556,5 +17556,36 @@
       "Gray",
       "White"
     ]
+  },
+  {
+    "id": "fde67d3a-3ef7-4c83-8d07-fc22c5b65517",
+    "title": "Camper by a Forest Stream",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Nature",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/camper-by-a-forest-stream-fde67d3a.jpg",
+    "preview": "assets/wallpapers/camper-by-a-forest-stream-fde67d3a.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:16:42.3288430\u002B00:00",
+    "size": "182 KB",
+    "tags": [
+      "Wallpaper",
+      "Nature",
+      "Illustration",
+      "Static",
+      "Camper by a Forest Stream"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "Cyan",
+      "Orange"
+    ]
   }
 ]
