@@ -26424,5 +26424,37 @@
       "Black",
       "Red"
     ]
+  },
+  {
+    "id": "bb92c0cc-d432-45fd-a5e3-650996240f28",
+    "title": "Fantasy Battle Scene 23",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Fantasy",
+    "style": "Fantasy",
+    "state": "static",
+    "file": "assets/wallpapers/fantasy-battle-scene-23-bb92c0cc.jpg",
+    "preview": "assets/wallpapers/fantasy-battle-scene-23-bb92c0cc.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:57:02.8149720\u002B00:00",
+    "size": "821 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Fantasy",
+      "Static",
+      "Catppuccin",
+      "Fantasy Battle Scene 23"
+    ],
+    "colors": [
+      "Blue",
+      "White",
+      "Black",
+      "Cyan"
+    ]
   }
 ]
