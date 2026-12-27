@@ -28493,5 +28493,37 @@
       "Silver",
       "White"
     ]
+  },
+  {
+    "id": "95f4fbfe-7357-4c30-97fe-bbbbe374306b",
+    "title": "Castle",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/castle-95f4fbfe.png",
+    "preview": "assets/wallpapers/castle-95f4fbfe.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:05:11.9668147\u002B00:00",
+    "size": "2.4 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Castle"
+    ],
+    "colors": [
+      "Red",
+      "Blue",
+      "Pink",
+      "Purple"
+    ]
   }
 ]
