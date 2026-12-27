@@ -29035,5 +29035,37 @@
       "Purple",
       "Pink"
     ]
+  },
+  {
+    "id": "7db38575-0018-4b8e-b152-02e7f260aaa2",
+    "title": "Gingerbread house",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/gingerbread-house-7db38575.jpg",
+    "preview": "assets/wallpapers/gingerbread-house-7db38575.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:07:31.3116010\u002B00:00",
+    "size": "1.1 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Gingerbread house"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Red",
+      "Orange"
+    ]
   }
 ]
