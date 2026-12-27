@@ -28273,5 +28273,37 @@
       "Gray",
       "Cyan"
     ]
+  },
+  {
+    "id": "8a53d5b2-9935-4eb0-95e4-27dca440463e",
+    "title": "Artificial valley",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/artificial-valley-8a53d5b2.jpg",
+    "preview": "assets/wallpapers/artificial-valley-8a53d5b2.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:03:48.9660333\u002B00:00",
+    "size": "249 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Artificial valley"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Silver",
+      "White"
+    ]
   }
 ]
