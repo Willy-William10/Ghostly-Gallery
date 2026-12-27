@@ -23856,5 +23856,37 @@
       "Black",
       "Cyan"
     ]
+  },
+  {
+    "id": "835d4b36-b263-4d5b-ac41-e9ea9c45e10c",
+    "title": "Girl beneath the Stars",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/girl-beneath-the-stars-835d4b36.png",
+    "preview": "assets/wallpapers/girl-beneath-the-stars-835d4b36.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:45:53.6834224\u002B00:00",
+    "size": "5.3 MB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Girl beneath the Stars"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Black",
+      "Silver"
+    ]
   }
 ]
