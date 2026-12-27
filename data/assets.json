@@ -21414,5 +21414,37 @@
       "Black",
       "Cyan"
     ]
+  },
+  {
+    "id": "b45a204f-4a80-4f56-a518-8f6d457efd1c",
+    "title": "Distant Horizon",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/distant-horizon-b45a204f.jpg",
+    "preview": "assets/wallpapers/distant-horizon-b45a204f.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:34:45.9798545\u002B00:00",
+    "size": "239 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Distant Horizon"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "Purple",
+      "Gray"
+    ]
   }
 ]
