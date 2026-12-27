@@ -35303,5 +35303,35 @@
       "Blue",
       "Purple"
     ]
+  },
+  {
+    "id": "18cdaff2-5d60-474f-953d-a93e71964e13",
+    "title": "Wings",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/wings-18cdaff2.png",
+    "preview": "assets/wallpapers/wings-18cdaff2.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:47:25.8687580\u002B00:00",
+    "size": "2.9 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Wings"
+    ],
+    "colors": [
+      "Orange",
+      "Gray",
+      "Black",
+      "Red"
+    ]
   }
 ]
