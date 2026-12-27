@@ -30744,5 +30744,35 @@
       "Red",
       "Pink"
     ]
+  },
+  {
+    "id": "4d77c72b-2f67-4b46-9d6a-42ff37e64642",
+    "title": "Anime Friends at Home",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-friends-at-home-4d77c72b.png",
+    "preview": "assets/wallpapers/anime-friends-at-home-4d77c72b.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:17:56.9338129\u002B00:00",
+    "size": "2.2 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Friends at Home"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Cyan",
+      "Gray"
+    ]
   }
 ]
