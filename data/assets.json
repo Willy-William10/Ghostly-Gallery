@@ -23952,5 +23952,37 @@
       "Silver",
       "White"
     ]
+  },
+  {
+    "id": "6a5a7925-fca4-47b0-9356-3f45cacd9c59",
+    "title": "Lone Figure in Space",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/lone-figure-in-space-6a5a7925.png",
+    "preview": "assets/wallpapers/lone-figure-in-space-6a5a7925.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:46:15.5227020\u002B00:00",
+    "size": "1.7 MB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Lone Figure in Space"
+    ],
+    "colors": [
+      "Blue",
+      "White",
+      "Gray",
+      "Silver"
+    ]
   }
 ]
