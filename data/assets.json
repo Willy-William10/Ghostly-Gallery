@@ -23537,5 +23537,37 @@
       "Black",
       "Purple"
     ]
+  },
+  {
+    "id": "69a0af51-abc9-4025-9bd8-cff7e59e97bc",
+    "title": "Stormy Coast",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Nature",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/stormy-coast-69a0af51.jpg",
+    "preview": "assets/wallpapers/stormy-coast-69a0af51.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:44:18.6308976\u002B00:00",
+    "size": "534 KB",
+    "tags": [
+      "Wallpaper",
+      "Nature",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Stormy Coast"
+    ],
+    "colors": [
+      "Blue",
+      "Silver",
+      "Gray",
+      "Black"
+    ]
   }
 ]
