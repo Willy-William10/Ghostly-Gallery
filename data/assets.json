@@ -24204,5 +24204,37 @@
       "Blue",
       "Gray"
     ]
+  },
+  {
+    "id": "8cd6fb34-ac0d-4d0a-99c4-10463850f121",
+    "title": "Solar Eclipse",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Space",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/solar-eclipse-8cd6fb34.jpg",
+    "preview": "assets/wallpapers/solar-eclipse-8cd6fb34.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:47:56.5419781\u002B00:00",
+    "size": "189 KB",
+    "tags": [
+      "Wallpaper",
+      "Space",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Solar Eclipse"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Purple",
+      "Pink"
+    ]
   }
 ]
