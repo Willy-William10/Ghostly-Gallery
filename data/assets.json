@@ -33712,5 +33712,35 @@
       "Gray",
       "Pink"
     ]
+  },
+  {
+    "id": "fc79878d-1a30-497e-be15-68dc257cf365",
+    "title": "Anime Singer Portrait",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-singer-portrait-fc79878d.png",
+    "preview": "assets/wallpapers/anime-singer-portrait-fc79878d.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:35:50.2589665\u002B00:00",
+    "size": "2.7 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Singer Portrait"
+    ],
+    "colors": [
+      "Cyan",
+      "Blue",
+      "Gray",
+      "Green"
+    ]
   }
 ]
