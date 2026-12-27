@@ -30864,5 +30864,35 @@
       "Red",
       "Pink"
     ]
+  },
+  {
+    "id": "4c306190-777d-497f-bc35-43287161132e",
+    "title": "Anime Friends by a Seaside Window",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-friends-by-a-seaside-window-4c306190.png",
+    "preview": "assets/wallpapers/anime-friends-by-a-seaside-window-4c306190.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:18:43.1791706\u002B00:00",
+    "size": "6.4 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Friends by a Seaside Window"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "Silver",
+      "White"
+    ]
   }
 ]
