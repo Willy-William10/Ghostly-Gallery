@@ -20745,5 +20745,37 @@
       "Gray",
       "Silver"
     ]
+  },
+  {
+    "id": "c23fd734-83f8-4219-b11e-b7c2fe90243a",
+    "title": "Stormlight Archive",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/stormlight-archive-c23fd734.png",
+    "preview": "assets/wallpapers/stormlight-archive-c23fd734.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:32:23.4795447\u002B00:00",
+    "size": "2.6 MB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Stormlight Archive"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Black",
+      "Purple"
+    ]
   }
 ]
