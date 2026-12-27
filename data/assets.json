@@ -17770,5 +17770,37 @@
       "White",
       "Orange"
     ]
+  },
+  {
+    "id": "f02b4d15-4730-4d21-bffa-8a0e27f92feb",
+    "title": "Abstract swirls",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Abstract",
+    "aesthetic": "Geometric",
+    "style": "Geometric",
+    "state": "static",
+    "file": "assets/wallpapers/abstract-swirls-f02b4d15.jpg",
+    "preview": "assets/wallpapers/abstract-swirls-f02b4d15.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:17:22.7221896\u002B00:00",
+    "size": "408 KB",
+    "tags": [
+      "Wallpaper",
+      "Abstract",
+      "Geometric",
+      "Static",
+      "Catppuccin",
+      "Abstract swirls"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "Purple",
+      "Gray"
+    ]
   }
 ]
