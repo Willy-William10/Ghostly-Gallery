@@ -35243,5 +35243,35 @@
       "White",
       "Yellow"
     ]
+  },
+  {
+    "id": "7867a06f-0ff3-49dd-bf78-aa81dcf6022b",
+    "title": "White Haired Anime Performer",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/white-haired-anime-performer-7867a06f.png",
+    "preview": "assets/wallpapers/white-haired-anime-performer-7867a06f.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:47:05.4521226\u002B00:00",
+    "size": "3.6 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "White Haired Anime Performer"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Gray",
+      "Black"
+    ]
   }
 ]
