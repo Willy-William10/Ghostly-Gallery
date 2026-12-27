@@ -27223,5 +27223,37 @@
       "Silver",
       "Gray"
     ]
+  },
+  {
+    "id": "f150d8e1-1ee4-4975-a3d7-405dd02f00d7",
+    "title": "Moonlit Fantasy Valley",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/moonlit-fantasy-valley-f150d8e1.jpg",
+    "preview": "assets/wallpapers/moonlit-fantasy-valley-f150d8e1.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:59:46.5787888\u002B00:00",
+    "size": "321 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Moonlit Fantasy Valley"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Gray",
+      "Red"
+    ]
   }
 ]
