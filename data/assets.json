@@ -31223,5 +31223,35 @@
       "White",
       "Blue"
     ]
+  },
+  {
+    "id": "91ffa91b-b217-429c-bc66-65248e102011",
+    "title": "Anime Friends in a Quiet Room",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-friends-in-a-quiet-room-91ffa91b.png",
+    "preview": "assets/wallpapers/anime-friends-in-a-quiet-room-91ffa91b.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:20:38.6595224\u002B00:00",
+    "size": "2.9 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Friends in a Quiet Room"
+    ],
+    "colors": [
+      "Cyan",
+      "Blue",
+      "Teal",
+      "Gray"
+    ]
   }
 ]
