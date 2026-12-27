@@ -22648,5 +22648,37 @@
       "Gray",
       "Pink"
     ]
+  },
+  {
+    "id": "d324b821-3ea4-421b-8b3c-a949a44ecc4c",
+    "title": "Sunset Clouds 03",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/sunset-clouds-03-d324b821.jpg",
+    "preview": "assets/wallpapers/sunset-clouds-03-d324b821.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:40:20.4485432\u002B00:00",
+    "size": "137 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Sunset Clouds 03"
+    ],
+    "colors": [
+      "Blue",
+      "White",
+      "Silver",
+      "Pink"
+    ]
   }
 ]
