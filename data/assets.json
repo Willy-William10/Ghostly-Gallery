@@ -35093,5 +35093,35 @@
       "Orange",
       "Olive"
     ]
+  },
+  {
+    "id": "d375caef-cd9a-4b75-8140-5d3a0b4c3c29",
+    "title": "Watercolor Girl with a Friend",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/watercolor-girl-with-a-friend-d375caef.png",
+    "preview": "assets/wallpapers/watercolor-girl-with-a-friend-d375caef.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:46:09.1530923\u002B00:00",
+    "size": "3.1 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Watercolor Girl with a Friend"
+    ],
+    "colors": [
+      "White",
+      "Yellow",
+      "Orange",
+      "Silver"
+    ]
   }
 ]
