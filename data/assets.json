@@ -33532,5 +33532,35 @@
       "Purple",
       "Orange"
     ]
+  },
+  {
+    "id": "eb1d7ab9-df1e-4346-910a-6c2f8d824b94",
+    "title": "Anime Series Logo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-series-logo-eb1d7ab9.png",
+    "preview": "assets/wallpapers/anime-series-logo-eb1d7ab9.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:34:41.0036953\u002B00:00",
+    "size": "1.5 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Series Logo"
+    ],
+    "colors": [
+      "White",
+      "Gray",
+      "Silver",
+      "Red"
+    ]
   }
 ]
