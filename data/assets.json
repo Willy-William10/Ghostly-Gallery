@@ -31973,5 +31973,35 @@
       "White",
       "Silver"
     ]
+  },
+  {
+    "id": "ddfe96fb-0ebc-4196-90bc-499f01b70cfb",
+    "title": "Anime Girl in a Blue Dress",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-girl-in-a-blue-dress-ddfe96fb.png",
+    "preview": "assets/wallpapers/anime-girl-in-a-blue-dress-ddfe96fb.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:25:18.8867940\u002B00:00",
+    "size": "3.7 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Girl in a Blue Dress"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "Teal",
+      "Gray"
+    ]
   }
 ]
