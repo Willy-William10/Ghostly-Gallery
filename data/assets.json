@@ -32513,5 +32513,35 @@
       "Red",
       "Orange"
     ]
+  },
+  {
+    "id": "c3ef3b0a-4bb2-47ae-b14e-f374012a970a",
+    "title": "Anime Girl Looking Back",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-girl-looking-back-c3ef3b0a.png",
+    "preview": "assets/wallpapers/anime-girl-looking-back-c3ef3b0a.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:28:12.0966467\u002B00:00",
+    "size": "3.7 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Girl Looking Back"
+    ],
+    "colors": [
+      "Orange",
+      "Red",
+      "Yellow",
+      "Pink"
+    ]
   }
 ]
