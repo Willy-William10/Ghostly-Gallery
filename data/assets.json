@@ -35333,5 +35333,35 @@
       "Black",
       "Red"
     ]
+  },
+  {
+    "id": "31061873-d120-4b75-9e0f-1b9fe4b7ac52",
+    "title": "Woman by a City Window",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/woman-by-a-city-window-31061873.jpeg",
+    "preview": "assets/wallpapers/woman-by-a-city-window-31061873.jpeg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:47:34.3905909\u002B00:00",
+    "size": "1.3 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Woman by a City Window"
+    ],
+    "colors": [
+      "Black",
+      "Gray",
+      "Blue",
+      "Cyan"
+    ]
   }
 ]
