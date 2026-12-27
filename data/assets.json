@@ -19353,5 +19353,36 @@
       "Black",
       "Purple"
     ]
+  },
+  {
+    "id": "f7b43d4f-3ee1-4c0d-8a22-ba31df837093",
+    "title": "Majo no tabitabi",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/majo-no-tabitabi-f7b43d4f.jpg",
+    "preview": "assets/wallpapers/majo-no-tabitabi-f7b43d4f.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:23:12.6048644\u002B00:00",
+    "size": "351 KB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Catppuccin",
+      "Majo no tabitabi"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Silver",
+      "White"
+    ]
   }
 ]
