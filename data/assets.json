@@ -30564,5 +30564,35 @@
       "Gray",
       "Blue"
     ]
+  },
+  {
+    "id": "d6e49547-bd9a-444c-bc42-96e1112d74ea",
+    "title": "Anime Fireworks by the River",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-fireworks-by-the-river-d6e49547.png",
+    "preview": "assets/wallpapers/anime-fireworks-by-the-river-d6e49547.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:16:43.1650874\u002B00:00",
+    "size": "2.8 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Fireworks by the River"
+    ],
+    "colors": [
+      "White",
+      "Gray",
+      "Green",
+      "Purple"
+    ]
   }
 ]
