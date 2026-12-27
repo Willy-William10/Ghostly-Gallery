@@ -24805,5 +24805,35 @@
       "Purple",
       "Black"
     ]
+  },
+  {
+    "id": "6ae5569b-b73b-4009-bf7e-1e85c9a52a88",
+    "title": "Pixel planet",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Space",
+    "aesthetic": "Pixel Art",
+    "style": "Pixel Art",
+    "state": "static",
+    "file": "assets/wallpapers/pixel-planet-6ae5569b.png",
+    "preview": "assets/wallpapers/pixel-planet-6ae5569b.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:50:57.6218323\u002B00:00",
+    "size": "264 KB",
+    "tags": [
+      "Wallpaper",
+      "Space",
+      "Pixel Art",
+      "Static",
+      "Catppuccin",
+      "Pixel planet"
+    ],
+    "colors": [
+      "Blue",
+      "Black"
+    ]
   }
 ]
