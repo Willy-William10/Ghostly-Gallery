@@ -27955,5 +27955,37 @@
       "Gray",
       "White"
     ]
+  },
+  {
+    "id": "20762ab7-2dfc-4e20-990f-0a58a894db4f",
+    "title": "Stormy Sea",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/stormy-sea-20762ab7.jpg",
+    "preview": "assets/wallpapers/stormy-sea-20762ab7.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:02:32.7458553\u002B00:00",
+    "size": "323 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Stormy Sea"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "Gray",
+      "Purple"
+    ]
   }
 ]
