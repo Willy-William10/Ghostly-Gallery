@@ -27669,5 +27669,37 @@
       "Silver",
       "Cyan"
     ]
+  },
+  {
+    "id": "7b526b0b-642c-4373-8bbe-508df8ebcab6",
+    "title": "Road",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/road-7b526b0b.jpg",
+    "preview": "assets/wallpapers/road-7b526b0b.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:01:44.2615654\u002B00:00",
+    "size": "236 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Road"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "Green",
+      "Teal"
+    ]
   }
 ]
