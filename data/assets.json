@@ -23125,5 +23125,37 @@
       "Red",
       "Gray"
     ]
+  },
+  {
+    "id": "aadb9baf-2f48-4d9b-ab65-5b8f18f9c38f",
+    "title": "Retro 2 Theme",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Abstract",
+    "aesthetic": "Pixel Art",
+    "style": "Pixel Art",
+    "state": "animated",
+    "file": "assets/wallpapers/retro-2-theme-aadb9baf.gif",
+    "preview": "assets/wallpapers/retro-2-theme-aadb9baf.gif",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:42:56.8007941\u002B00:00",
+    "size": "89 KB",
+    "tags": [
+      "Wallpaper",
+      "Abstract",
+      "Pixel Art",
+      "Animated",
+      "Catppuccin",
+      "Retro 2 Theme"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "Purple",
+      "Pink"
+    ]
   }
 ]
