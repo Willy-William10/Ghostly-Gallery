@@ -20905,5 +20905,37 @@
       "Purple",
       "Gray"
     ]
+  },
+  {
+    "id": "7e3358e3-b5d6-4519-91a0-efacb1e8c206",
+    "title": "Sushi Illustration",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/sushi-illustration-7e3358e3.jpg",
+    "preview": "assets/wallpapers/sushi-illustration-7e3358e3.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:32:49.5464425\u002B00:00",
+    "size": "451 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Sushi Illustration"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Pink",
+      "Purple"
+    ]
   }
 ]
