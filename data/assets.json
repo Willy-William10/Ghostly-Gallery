@@ -27605,5 +27605,37 @@
       "Purple",
       "Black"
     ]
+  },
+  {
+    "id": "eb306c68-d714-48a9-b51d-05cca2dd7380",
+    "title": "Riverside City",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/riverside-city-eb306c68.jpg",
+    "preview": "assets/wallpapers/riverside-city-eb306c68.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:01:32.5259270\u002B00:00",
+    "size": "586 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Riverside City"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Red",
+      "Pink"
+    ]
   }
 ]
