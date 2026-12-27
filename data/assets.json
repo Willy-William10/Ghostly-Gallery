@@ -18246,5 +18246,37 @@
       "Cyan",
       "Pink"
     ]
+  },
+  {
+    "id": "6cc07ad3-d63c-4386-b769-dcccbc472ff8",
+    "title": "Swirly painting",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/swirly-painting-6cc07ad3.jpg",
+    "preview": "assets/wallpapers/swirly-painting-6cc07ad3.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:19:27.4840985\u002B00:00",
+    "size": "546 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Swirly painting"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "Gray",
+      "Purple"
+    ]
   }
 ]
