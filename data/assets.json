@@ -26232,5 +26232,37 @@
       "Red",
       "Pink"
     ]
+  },
+  {
+    "id": "a5871636-f65b-431c-9cdd-ce5f781533de",
+    "title": "Fantasy Battle Scene 17",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Fantasy",
+    "style": "Fantasy",
+    "state": "static",
+    "file": "assets/wallpapers/fantasy-battle-scene-17-a5871636.jpg",
+    "preview": "assets/wallpapers/fantasy-battle-scene-17-a5871636.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:56:31.1807530\u002B00:00",
+    "size": "429 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Fantasy",
+      "Static",
+      "Catppuccin",
+      "Fantasy Battle Scene 17"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Gray",
+      "Orange"
+    ]
   }
 ]
