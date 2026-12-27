@@ -20368,5 +20368,37 @@
       "White",
       "Gray"
     ]
+  },
+  {
+    "id": "4669cc18-ca99-48c2-8ffd-e1ce17da3d5d",
+    "title": "Dwarf Swordsman",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/dwarf-swordsman-4669cc18.jpg",
+    "preview": "assets/wallpapers/dwarf-swordsman-4669cc18.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:27:39.5864146\u002B00:00",
+    "size": "657 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Dwarf Swordsman"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Cyan",
+      "Purple"
+    ]
   }
 ]
