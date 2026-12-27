@@ -18086,5 +18086,37 @@
       "Red",
       "Pink"
     ]
+  },
+  {
+    "id": "a2b690d0-9189-462e-ad80-0c0c56bb0ce2",
+    "title": "Paint",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/paint-a2b690d0.jpg",
+    "preview": "assets/wallpapers/paint-a2b690d0.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:18:45.2109582\u002B00:00",
+    "size": "329 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Paint"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "White",
+      "Silver"
+    ]
   }
 ]
