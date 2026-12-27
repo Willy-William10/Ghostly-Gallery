@@ -20304,5 +20304,37 @@
       "Purple",
       "Gray"
     ]
+  },
+  {
+    "id": "8e7b7f81-a747-42de-ad76-a03067894a9f",
+    "title": "Atlantis City",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/atlantis-city-8e7b7f81.jpg",
+    "preview": "assets/wallpapers/atlantis-city-8e7b7f81.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:27:08.9058065\u002B00:00",
+    "size": "323 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Atlantis City"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Pink",
+      "Purple"
+    ]
   }
 ]
