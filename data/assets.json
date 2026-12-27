@@ -25691,5 +25691,34 @@
       "Black",
       "Orange"
     ]
+  },
+  {
+    "id": "2c620a2c-f572-43cc-8b3d-1d3f4d8b7943",
+    "title": "Dark World Map",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/dark-world-map-2c620a2c.png",
+    "preview": "assets/wallpapers/dark-world-map-2c620a2c.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:55:01.4780118\u002B00:00",
+    "size": "767 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Dark World Map"
+    ],
+    "colors": [
+      "Blue"
+    ]
   }
 ]
