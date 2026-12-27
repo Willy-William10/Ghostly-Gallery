@@ -27415,5 +27415,37 @@
       "Purple",
       "Silver"
     ]
+  },
+  {
+    "id": "600cf8c6-084c-4a14-87fc-918f2c01da7a",
+    "title": "Painted Mountain Valley",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Painterly",
+    "style": "Painterly",
+    "state": "static",
+    "file": "assets/wallpapers/painted-mountain-valley-600cf8c6.jpg",
+    "preview": "assets/wallpapers/painted-mountain-valley-600cf8c6.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:00:16.5969977\u002B00:00",
+    "size": "585 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Painterly",
+      "Static",
+      "Catppuccin",
+      "Painted Mountain Valley"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Cyan",
+      "Silver"
+    ]
   }
 ]
