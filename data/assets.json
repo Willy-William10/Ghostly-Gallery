@@ -23314,5 +23314,37 @@
       "Purple",
       "Pink"
     ]
+  },
+  {
+    "id": "d7957f11-fba0-4abd-88b5-67b7b8d4872e",
+    "title": "Forest Waterfall",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Nature",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/forest-waterfall-d7957f11.png",
+    "preview": "assets/wallpapers/forest-waterfall-d7957f11.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:43:33.3387519\u002B00:00",
+    "size": "222 KB",
+    "tags": [
+      "Wallpaper",
+      "Nature",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Forest Waterfall"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "Gray",
+      "Teal"
+    ]
   }
 ]
