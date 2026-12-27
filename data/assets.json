@@ -33352,5 +33352,35 @@
       "Orange",
       "Red"
     ]
+  },
+  {
+    "id": "531fe89f-c0b2-4c29-8265-a1ce4343d5e9",
+    "title": "Anime Girl with Blue Hair",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-girl-with-blue-hair-531fe89f.png",
+    "preview": "assets/wallpapers/anime-girl-with-blue-hair-531fe89f.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:33:39.0860475\u002B00:00",
+    "size": "4.1 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Girl with Blue Hair"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "Gray",
+      "Black"
+    ]
   }
 ]
