@@ -23888,5 +23888,37 @@
       "Black",
       "Silver"
     ]
+  },
+  {
+    "id": "17110467-a4a0-46d6-a906-f787efaca08b",
+    "title": "Jupiter",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Space",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/jupiter-17110467.png",
+    "preview": "assets/wallpapers/jupiter-17110467.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:46:01.3242271\u002B00:00",
+    "size": "589 KB",
+    "tags": [
+      "Wallpaper",
+      "Space",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Jupiter"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "Gray",
+      "Pink"
+    ]
   }
 ]
