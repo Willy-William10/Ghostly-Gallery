@@ -24298,5 +24298,37 @@
       "Gray",
       "Purple"
     ]
+  },
+  {
+    "id": "4177c11c-350f-43fd-8203-f05ed72a707f",
+    "title": "Keyboard",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Minimal",
+    "style": "Minimal",
+    "state": "static",
+    "file": "assets/wallpapers/keyboard-4177c11c.png",
+    "preview": "assets/wallpapers/keyboard-4177c11c.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:48:19.2640954\u002B00:00",
+    "size": "3 MB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Minimal",
+      "Static",
+      "Catppuccin",
+      "Keyboard"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Purple",
+      "Gray"
+    ]
   }
 ]
