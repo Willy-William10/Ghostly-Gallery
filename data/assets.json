@@ -28779,5 +28779,37 @@
       "Blue",
       "White"
     ]
+  },
+  {
+    "id": "17bd5700-64d2-43d1-8d67-be4955b961b5",
+    "title": "Coffee Shop Interior",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/coffee-shop-interior-17bd5700.png",
+    "preview": "assets/wallpapers/coffee-shop-interior-17bd5700.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:06:38.4334658\u002B00:00",
+    "size": "957 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Coffee Shop Interior"
+    ],
+    "colors": [
+      "Blue",
+      "Purple",
+      "Gray",
+      "Silver"
+    ]
   }
 ]
