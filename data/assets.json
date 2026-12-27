@@ -25184,5 +25184,37 @@
       "Gray",
       "White"
     ]
+  },
+  {
+    "id": "b4b5a979-4463-489f-bf84-b8a739a51805",
+    "title": "Subway",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/subway-b4b5a979.jpg",
+    "preview": "assets/wallpapers/subway-b4b5a979.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:52:37.3712742\u002B00:00",
+    "size": "917 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Subway"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Purple",
+      "Pink"
+    ]
   }
 ]
