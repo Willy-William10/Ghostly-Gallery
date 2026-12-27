@@ -25280,5 +25280,37 @@
       "Purple",
       "Pink"
     ]
+  },
+  {
+    "id": "883c7817-aec2-4400-b073-caf1419326a5",
+    "title": "Trolley",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/trolley-883c7817.jpg",
+    "preview": "assets/wallpapers/trolley-883c7817.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:53:04.0679988\u002B00:00",
+    "size": "310 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Trolley"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Gray",
+      "Purple"
+    ]
   }
 ]
