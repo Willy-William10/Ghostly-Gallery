@@ -18182,5 +18182,37 @@
       "Cyan",
       "White"
     ]
+  },
+  {
+    "id": "6b379cfe-d8e8-461a-a865-bc3461712bcb",
+    "title": "Pixel earth",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Pixel Art",
+    "style": "Pixel Art",
+    "state": "static",
+    "file": "assets/wallpapers/pixel-earth-6b379cfe.png",
+    "preview": "assets/wallpapers/pixel-earth-6b379cfe.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:19:04.6541793\u002B00:00",
+    "size": "43 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Pixel Art",
+      "Static",
+      "Catppuccin",
+      "Pixel earth"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Silver",
+      "Purple"
+    ]
   }
 ]
