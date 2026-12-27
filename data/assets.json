@@ -29195,5 +29195,37 @@
       "Pink",
       "Purple"
     ]
+  },
+  {
+    "id": "34562808-1124-4407-a2a2-db939a443a34",
+    "title": "Japan alley",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/japan-alley-34562808.png",
+    "preview": "assets/wallpapers/japan-alley-34562808.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:07:58.7179158\u002B00:00",
+    "size": "2.6 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Japan alley"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Silver",
+      "Purple"
+    ]
   }
 ]
