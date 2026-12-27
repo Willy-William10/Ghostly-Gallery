@@ -24582,5 +24582,37 @@
       "White",
       "Purple"
     ]
+  },
+  {
+    "id": "d4d103df-91bd-41a7-9b82-b82125a35cb0",
+    "title": "Cartoon castle",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/cartoon-castle-d4d103df.png",
+    "preview": "assets/wallpapers/cartoon-castle-d4d103df.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:50:10.2134233\u002B00:00",
+    "size": "10.2 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Cartoon castle"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Silver",
+      "White"
+    ]
   }
 ]
