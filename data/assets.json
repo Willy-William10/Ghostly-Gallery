@@ -26712,5 +26712,37 @@
       "Black",
       "Orange"
     ]
+  },
+  {
+    "id": "18c808c2-b8bf-48ab-b7a6-5e99608bfe5f",
+    "title": "Forest Village",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/forest-village-18c808c2.jpg",
+    "preview": "assets/wallpapers/forest-village-18c808c2.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:58:08.0459837\u002B00:00",
+    "size": "522 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Forest Village"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Cyan",
+      "Olive"
+    ]
   }
 ]
