@@ -18309,5 +18309,37 @@
       "Blue",
       "Purple"
     ]
+  },
+  {
+    "id": "4eced660-9c82-4e22-8062-05992fa9b8d1",
+    "title": "Waves",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/waves-4eced660.png",
+    "preview": "assets/wallpapers/waves-4eced660.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:19:57.8603713\u002B00:00",
+    "size": "6.9 MB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Waves"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Pink",
+      "Orange"
+    ]
   }
 ]
