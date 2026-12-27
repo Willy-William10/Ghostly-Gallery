@@ -18118,5 +18118,37 @@
       "White",
       "Silver"
     ]
+  },
+  {
+    "id": "8e016cac-33be-4b9b-84e7-13040b144702",
+    "title": "Painting",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/painting-8e016cac.jpg",
+    "preview": "assets/wallpapers/painting-8e016cac.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:18:53.9503253\u002B00:00",
+    "size": "1.3 MB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Painting"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Red",
+      "Silver"
+    ]
   }
 ]
