@@ -26840,5 +26840,37 @@
       "Green",
       "Cyan"
     ]
+  },
+  {
+    "id": "92a8f557-c82e-4029-a302-4292e47537e2",
+    "title": "Harmonic Lines",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Abstract",
+    "aesthetic": "Geometric",
+    "style": "Geometric",
+    "state": "static",
+    "file": "assets/wallpapers/harmonic-lines-92a8f557.png",
+    "preview": "assets/wallpapers/harmonic-lines-92a8f557.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:58:29.5190031\u002B00:00",
+    "size": "397 KB",
+    "tags": [
+      "Wallpaper",
+      "Abstract",
+      "Geometric",
+      "Static",
+      "Catppuccin",
+      "Harmonic Lines"
+    ],
+    "colors": [
+      "Blue",
+      "Purple",
+      "Pink",
+      "Gray"
+    ]
   }
 ]
