@@ -30594,5 +30594,35 @@
       "Green",
       "Purple"
     ]
+  },
+  {
+    "id": "c3840216-358a-4fbf-8d1f-7583261057d4",
+    "title": "Anime Friends at a Concert",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-friends-at-a-concert-c3840216.png",
+    "preview": "assets/wallpapers/anime-friends-at-a-concert-c3840216.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:16:57.3008451\u002B00:00",
+    "size": "5.7 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Friends at a Concert"
+    ],
+    "colors": [
+      "White",
+      "Blue",
+      "Cyan",
+      "Orange"
+    ]
   }
 ]
