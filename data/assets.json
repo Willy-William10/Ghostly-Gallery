@@ -23601,5 +23601,37 @@
       "Teal",
       "Purple"
     ]
+  },
+  {
+    "id": "9bf34b4e-106c-409b-9944-0b4aceb38823",
+    "title": "Train by the Mountains",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/train-by-the-mountains-9bf34b4e.png",
+    "preview": "assets/wallpapers/train-by-the-mountains-9bf34b4e.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:44:38.6331135\u002B00:00",
+    "size": "5.7 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Train by the Mountains"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Gray",
+      "Red"
+    ]
   }
 ]
