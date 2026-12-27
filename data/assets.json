@@ -33983,5 +33983,35 @@
       "Gray",
       "Pink"
     ]
+  },
+  {
+    "id": "b4fff458-2e1e-492e-a242-a4c494e8975e",
+    "title": "Friends Beneath Teal Lights",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/friends-beneath-teal-lights-b4fff458.png",
+    "preview": "assets/wallpapers/friends-beneath-teal-lights-b4fff458.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:37:40.6877843\u002B00:00",
+    "size": "3.2 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Friends Beneath Teal Lights"
+    ],
+    "colors": [
+      "Cyan",
+      "Black",
+      "Teal",
+      "Blue"
+    ]
   }
 ]
