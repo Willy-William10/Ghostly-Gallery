@@ -25152,5 +25152,37 @@
       "Silver",
       "Gray"
     ]
+  },
+  {
+    "id": "dd45424e-8ead-485d-a20d-6e50439a1c8d",
+    "title": "Snowy Train",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/snowy-train-dd45424e.jpg",
+    "preview": "assets/wallpapers/snowy-train-dd45424e.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:52:31.2236437\u002B00:00",
+    "size": "114 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Snowy Train"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "Gray",
+      "White"
+    ]
   }
 ]
