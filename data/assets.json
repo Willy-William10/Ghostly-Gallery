@@ -24550,5 +24550,37 @@
       "Gray",
       "White"
     ]
+  },
+  {
+    "id": "5b68d940-c93e-47a0-8b41-17454791c7ab",
+    "title": "Car 1",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/car-1-5b68d940.png",
+    "preview": "assets/wallpapers/car-1-5b68d940.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:49:43.9035026\u002B00:00",
+    "size": "2.2 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Car 1"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "White",
+      "Purple"
+    ]
   }
 ]
