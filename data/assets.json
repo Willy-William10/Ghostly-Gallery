@@ -21159,5 +21159,37 @@
       "Purple",
       "Red"
     ]
+  },
+  {
+    "id": "66fef692-a4ae-425a-bf88-b1a7ef418f49",
+    "title": "City by the River",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/city-by-the-river-66fef692.jpg",
+    "preview": "assets/wallpapers/city-by-the-river-66fef692.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:33:44.3214302\u002B00:00",
+    "size": "995 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "City by the River"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Gray",
+      "Purple"
+    ]
   }
 ]
