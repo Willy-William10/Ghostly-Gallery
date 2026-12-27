@@ -32963,5 +32963,35 @@
       "Cyan",
       "Gray"
     ]
+  },
+  {
+    "id": "efaf8412-0f73-42e8-af31-c819fdaeb602",
+    "title": "Anime Girl Smiling in Daylight",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-girl-smiling-in-daylight-efaf8412.png",
+    "preview": "assets/wallpapers/anime-girl-smiling-in-daylight-efaf8412.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:31:17.8592505\u002B00:00",
+    "size": "2.3 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Girl Smiling in Daylight"
+    ],
+    "colors": [
+      "Gray",
+      "Orange",
+      "Cyan",
+      "Teal"
+    ]
   }
 ]
