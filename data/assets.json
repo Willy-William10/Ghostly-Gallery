@@ -25848,5 +25848,37 @@
       "Gray",
       "Yellow"
     ]
+  },
+  {
+    "id": "32da1d52-1bbb-4afd-86f7-9ec9cab7f477",
+    "title": "Fantasy Battle Scene 05",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Fantasy",
+    "style": "Fantasy",
+    "state": "static",
+    "file": "assets/wallpapers/fantasy-battle-scene-05-32da1d52.jpg",
+    "preview": "assets/wallpapers/fantasy-battle-scene-05-32da1d52.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:55:28.6650062\u002B00:00",
+    "size": "229 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Fantasy",
+      "Static",
+      "Catppuccin",
+      "Fantasy Battle Scene 05"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "White",
+      "Silver"
+    ]
   }
 ]
