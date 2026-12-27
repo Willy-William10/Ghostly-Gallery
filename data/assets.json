@@ -20841,5 +20841,37 @@
       "Red",
       "Pink"
     ]
+  },
+  {
+    "id": "5bab7e36-b34e-45d2-9a15-ac9c515a9e64",
+    "title": "Oranges",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Nature",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/oranges-5bab7e36.jpg",
+    "preview": "assets/wallpapers/oranges-5bab7e36.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:32:40.0141873\u002B00:00",
+    "size": "198 KB",
+    "tags": [
+      "Wallpaper",
+      "Nature",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Oranges"
+    ],
+    "colors": [
+      "Blue",
+      "Orange",
+      "Red",
+      "Gray"
+    ]
   }
 ]
