@@ -22586,5 +22586,35 @@
       "White",
       "Silver"
     ]
+  },
+  {
+    "id": "ea8ec043-a7aa-4ecc-abee-168be30fc352",
+    "title": "Storm Clouds",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Nature",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/storm-clouds-ea8ec043.jpg",
+    "preview": "assets/wallpapers/storm-clouds-ea8ec043.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:40:08.9398263\u002B00:00",
+    "size": "97 KB",
+    "tags": [
+      "Wallpaper",
+      "Nature",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Storm Clouds"
+    ],
+    "colors": [
+      "Blue",
+      "Black"
+    ]
   }
 ]
