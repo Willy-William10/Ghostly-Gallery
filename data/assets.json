@@ -25627,5 +25627,37 @@
       "Red",
       "Purple"
     ]
+  },
+  {
+    "id": "c9524ce0-c71e-4cb6-b9f3-a7adfd4c62d3",
+    "title": "City Signal Lights",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/city-signal-lights-c9524ce0.jpg",
+    "preview": "assets/wallpapers/city-signal-lights-c9524ce0.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:54:50.0348277\u002B00:00",
+    "size": "170 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "City Signal Lights"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Pink",
+      "Purple"
+    ]
   }
 ]
