@@ -23697,5 +23697,37 @@
       "Pink",
       "Gray"
     ]
+  },
+  {
+    "id": "a017e080-f9e0-4662-ab40-05ce37f022ea",
+    "title": "Black Hole",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Space",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/black-hole-a017e080.png",
+    "preview": "assets/wallpapers/black-hole-a017e080.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:45:11.0478742\u002B00:00",
+    "size": "1.9 MB",
+    "tags": [
+      "Wallpaper",
+      "Space",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Black Hole"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "Gray",
+      "Purple"
+    ]
   }
 ]
