@@ -25720,5 +25720,37 @@
     "colors": [
       "Blue"
     ]
+  },
+  {
+    "id": "d6b0c30e-f826-4371-ad65-50e4cac32e10",
+    "title": "Deep Underwater Scene",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/deep-underwater-scene-d6b0c30e.jpg",
+    "preview": "assets/wallpapers/deep-underwater-scene-d6b0c30e.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:55:06.8720171\u002B00:00",
+    "size": "526 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Deep Underwater Scene"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "White",
+      "Teal"
+    ]
   }
 ]
