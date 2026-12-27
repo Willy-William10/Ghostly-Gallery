@@ -30894,5 +30894,35 @@
       "Silver",
       "White"
     ]
+  },
+  {
+    "id": "ceb7585c-738e-4e5b-9966-f4c7ad7c4dc5",
+    "title": "Anime Friends by the Sea",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-friends-by-the-sea-ceb7585c.png",
+    "preview": "assets/wallpapers/anime-friends-by-the-sea-ceb7585c.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:18:54.1887293\u002B00:00",
+    "size": "2.8 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Friends by the Sea"
+    ],
+    "colors": [
+      "Blue",
+      "White",
+      "Gray",
+      "Cyan"
+    ]
   }
 ]
