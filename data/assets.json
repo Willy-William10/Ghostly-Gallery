@@ -32723,5 +32723,35 @@
       "Gray",
       "Blue"
     ]
+  },
+  {
+    "id": "0af1b075-aa6c-4ee9-8062-b58465706760",
+    "title": "Anime Girls at a Party",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-girls-at-a-party-0af1b075.png",
+    "preview": "assets/wallpapers/anime-girls-at-a-party-0af1b075.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:29:32.2905518\u002B00:00",
+    "size": "6.6 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Girls at a Party"
+    ],
+    "colors": [
+      "Red",
+      "Orange",
+      "Gray",
+      "Yellow"
+    ]
   }
 ]
