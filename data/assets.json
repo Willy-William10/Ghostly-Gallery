@@ -28177,5 +28177,37 @@
       "Gray",
       "White"
     ]
+  },
+  {
+    "id": "0466f126-d9d9-414f-ba13-0b263ab73722",
+    "title": "Wheat Field",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Nature",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/wheat-field-0466f126.png",
+    "preview": "assets/wallpapers/wheat-field-0466f126.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:03:31.5493445\u002B00:00",
+    "size": "7.1 MB",
+    "tags": [
+      "Wallpaper",
+      "Nature",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Wheat Field"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Orange",
+      "Gray"
+    ]
   }
 ]
