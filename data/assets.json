@@ -20430,5 +20430,37 @@
       "Blue",
       "Black"
     ]
+  },
+  {
+    "id": "599d6e9a-b89d-48d1-85e5-c10adac56af2",
+    "title": "Fantasy city",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/fantasy-city-599d6e9a.jpg",
+    "preview": "assets/wallpapers/fantasy-city-599d6e9a.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:29:29.1994045\u002B00:00",
+    "size": "1 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Fantasy city"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Purple",
+      "Pink"
+    ]
   }
 ]
