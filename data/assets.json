@@ -24454,5 +24454,37 @@
       "Blue",
       "Gray"
     ]
+  },
+  {
+    "id": "89a04b98-4975-4510-9bce-9a5f787f541c",
+    "title": "Windows xp",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Vector",
+    "style": "Vector",
+    "state": "static",
+    "file": "assets/wallpapers/windows-xp-89a04b98.jpg",
+    "preview": "assets/wallpapers/windows-xp-89a04b98.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:49:26.9792274\u002B00:00",
+    "size": "1.4 MB",
+    "tags": [
+      "Wallpaper",
+      "Technology",
+      "Vector",
+      "Static",
+      "Catppuccin",
+      "Windows xp"
+    ],
+    "colors": [
+      "Blue",
+      "White",
+      "Gray",
+      "Silver"
+    ]
   }
 ]
