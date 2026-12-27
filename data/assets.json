@@ -28367,5 +28367,37 @@
       "Blue",
       "Black"
     ]
+  },
+  {
+    "id": "9ce540a4-a424-4c15-bf1e-3569c7215b46",
+    "title": "Cabin 2",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/cabin-2-9ce540a4.jpg",
+    "preview": "assets/wallpapers/cabin-2-9ce540a4.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:04:23.6756132\u002B00:00",
+    "size": "2.4 MB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Cabin 2"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Pink",
+      "Purple"
+    ]
   }
 ]
