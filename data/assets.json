@@ -29321,5 +29321,37 @@
       "Gray",
       "White"
     ]
+  },
+  {
+    "id": "62c427b8-ac64-4145-9068-35d6e7bb58ca",
+    "title": "Lighthouse 2",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/lighthouse-2-62c427b8.png",
+    "preview": "assets/wallpapers/lighthouse-2-62c427b8.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:08:28.9461982\u002B00:00",
+    "size": "1.7 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Lighthouse 2"
+    ],
+    "colors": [
+      "Blue",
+      "Orange",
+      "Red",
+      "Pink"
+    ]
   }
 ]
