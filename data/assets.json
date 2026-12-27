@@ -29992,5 +29992,37 @@
       "White",
       "Black"
     ]
+  },
+  {
+    "id": "32435535-4217-44ba-a867-9cb501415c8b",
+    "title": "Voxel City",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Pixel Art",
+    "style": "Pixel Art",
+    "state": "static",
+    "file": "assets/wallpapers/voxel-city-32435535.jpg",
+    "preview": "assets/wallpapers/voxel-city-32435535.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:12:28.4655397\u002B00:00",
+    "size": "283 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Pixel Art",
+      "Static",
+      "Catppuccin",
+      "Voxel City"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Gray",
+      "Purple"
+    ]
   }
 ]
