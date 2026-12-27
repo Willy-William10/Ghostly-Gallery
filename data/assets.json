@@ -28209,5 +28209,37 @@
       "Orange",
       "Gray"
     ]
+  },
+  {
+    "id": "a7f01d99-5292-48c2-a8d3-fec6279f74f3",
+    "title": "Windmill Valley",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/windmill-valley-a7f01d99.jpg",
+    "preview": "assets/wallpapers/windmill-valley-a7f01d99.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:03:37.2105322\u002B00:00",
+    "size": "294 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Windmill Valley"
+    ],
+    "colors": [
+      "White",
+      "Blue",
+      "Gray",
+      "Silver"
+    ]
   }
 ]
