@@ -28843,5 +28843,37 @@
       "Gray",
       "Silver"
     ]
+  },
+  {
+    "id": "74db33f3-ad76-4a5c-8209-facb7a3aa558",
+    "title": "Cottages by a River",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/cottages-by-a-river-74db33f3.png",
+    "preview": "assets/wallpapers/cottages-by-a-river-74db33f3.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:07:01.4812358\u002B00:00",
+    "size": "6.8 MB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Cottages by a River"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Purple",
+      "Pink"
+    ]
   }
 ]
