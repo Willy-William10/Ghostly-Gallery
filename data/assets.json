@@ -29960,5 +29960,37 @@
       "Pink",
       "White"
     ]
+  },
+  {
+    "id": "412b1d98-2c49-4524-9103-5378dfcf6a78",
+    "title": "Village gate",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/village-gate-412b1d98.jpg",
+    "preview": "assets/wallpapers/village-gate-412b1d98.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:12:23.0147939\u002B00:00",
+    "size": "251 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Village gate"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "White",
+      "Black"
+    ]
   }
 ]
