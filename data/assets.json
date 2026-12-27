@@ -28051,5 +28051,37 @@
       "Blue",
       "Cyan"
     ]
+  },
+  {
+    "id": "f4fa9982-1427-4655-ac93-73b9b7f6acdc",
+    "title": "Wallpaper Color Panels",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Abstract",
+    "aesthetic": "Geometric",
+    "style": "Geometric",
+    "state": "static",
+    "file": "assets/wallpapers/wallpaper-color-panels-f4fa9982.jpg",
+    "preview": "assets/wallpapers/wallpaper-color-panels-f4fa9982.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:02:58.1149151\u002B00:00",
+    "size": "202 KB",
+    "tags": [
+      "Wallpaper",
+      "Abstract",
+      "Geometric",
+      "Static",
+      "Catppuccin",
+      "Wallpaper Color Panels"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Pink",
+      "White"
+    ]
   }
 ]
