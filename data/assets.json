@@ -28019,5 +28019,37 @@
       "Silver",
       "White"
     ]
+  },
+  {
+    "id": "5810634a-781b-428f-9b39-9bcdd9daed43",
+    "title": "Sunlit Grass",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/sunlit-grass-5810634a.jpg",
+    "preview": "assets/wallpapers/sunlit-grass-5810634a.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:02:52.9086555\u002B00:00",
+    "size": "881 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Sunlit Grass"
+    ],
+    "colors": [
+      "Gray",
+      "Green",
+      "Blue",
+      "Cyan"
+    ]
   }
 ]
