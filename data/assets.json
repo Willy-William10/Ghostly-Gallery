@@ -23061,5 +23061,37 @@
       "Blue",
       "Black"
     ]
+  },
+  {
+    "id": "f10d78bc-d422-474e-844b-199b3afd3b7d",
+    "title": "Pixel prairie",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Pixel Art",
+    "style": "Pixel Art",
+    "state": "static",
+    "file": "assets/wallpapers/pixel-prairie-f10d78bc.jpg",
+    "preview": "assets/wallpapers/pixel-prairie-f10d78bc.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:42:46.8167463\u002B00:00",
+    "size": "178 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Pixel Art",
+      "Static",
+      "Catppuccin",
+      "Pixel prairie"
+    ],
+    "colors": [
+      "Silver",
+      "Blue",
+      "Gray",
+      "White"
+    ]
   }
 ]
