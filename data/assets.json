@@ -24266,5 +24266,37 @@
       "Blue",
       "Gray"
     ]
+  },
+  {
+    "id": "b6dab3a5-0601-451c-980d-630b00c21876",
+    "title": "BSOD",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/bsod-b6dab3a5.png",
+    "preview": "assets/wallpapers/bsod-b6dab3a5.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:48:09.9483178\u002B00:00",
+    "size": "125 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "BSOD"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Gray",
+      "Purple"
+    ]
   }
 ]
