@@ -17960,5 +17960,37 @@
       "Blue",
       "Black"
     ]
+  },
+  {
+    "id": "8c01e2c4-6ef0-4adc-9aa4-37d77ec665d6",
+    "title": "Disco",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/disco-8c01e2c4.png",
+    "preview": "assets/wallpapers/disco-8c01e2c4.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:18:18.6035754\u002B00:00",
+    "size": "2 MB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Disco"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Gray",
+      "Red"
+    ]
   }
 ]
