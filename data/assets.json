@@ -27765,5 +27765,37 @@
       "Gray",
       "Silver"
     ]
+  },
+  {
+    "id": "c0612865-ad71-464f-b3ea-42e102e8d8a7",
+    "title": "Sailboat at Sunset",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/sailboat-at-sunset-c0612865.jpg",
+    "preview": "assets/wallpapers/sailboat-at-sunset-c0612865.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:02:01.9741575\u002B00:00",
+    "size": "962 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Sailboat at Sunset"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "Purple",
+      "Pink"
+    ]
   }
 ]
