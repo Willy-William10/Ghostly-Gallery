@@ -26616,5 +26616,37 @@
       "Cyan",
       "Teal"
     ]
+  },
+  {
+    "id": "4e6004ac-986f-455a-937a-df19e348b299",
+    "title": "Flowering Tree",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Nature",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/flowering-tree-4e6004ac.jpg",
+    "preview": "assets/wallpapers/flowering-tree-4e6004ac.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:57:37.5056234\u002B00:00",
+    "size": "626 KB",
+    "tags": [
+      "Wallpaper",
+      "Nature",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Flowering Tree"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Cyan",
+      "Purple"
+    ]
   }
 ]
