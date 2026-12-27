@@ -34284,5 +34284,35 @@
       "Orange",
       "Red"
     ]
+  },
+  {
+    "id": "eb1e6816-42cf-412d-b013-1eebc260d5ca",
+    "title": "Lantern Lit Anime Street",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/lantern-lit-anime-street-eb1e6816.png",
+    "preview": "assets/wallpapers/lantern-lit-anime-street-eb1e6816.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:40:22.2422867\u002B00:00",
+    "size": "8.7 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Lantern Lit Anime Street"
+    ],
+    "colors": [
+      "Red",
+      "Pink",
+      "Blue",
+      "Orange"
+    ]
   }
 ]
