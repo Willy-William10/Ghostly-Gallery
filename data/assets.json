@@ -21383,5 +21383,36 @@
       "Purple",
       "Pink"
     ]
+  },
+  {
+    "id": "10a4b05d-b643-43ae-b3a4-1f56573e3ef5",
+    "title": "Dark Forest",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Nature",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/dark-forest-10a4b05d.jpg",
+    "preview": "assets/wallpapers/dark-forest-10a4b05d.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:34:39.6537983\u002B00:00",
+    "size": "456 KB",
+    "tags": [
+      "Wallpaper",
+      "Nature",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Dark Forest"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Cyan"
+    ]
   }
 ]
