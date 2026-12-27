@@ -34224,5 +34224,35 @@
       "Pink",
       "Gray"
     ]
+  },
+  {
+    "id": "1ea74aba-099b-4235-a2f8-8a22b5324cae",
+    "title": "Green Forest Fairy",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/green-forest-fairy-1ea74aba.png",
+    "preview": "assets/wallpapers/green-forest-fairy-1ea74aba.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:39:49.5430472\u002B00:00",
+    "size": "4.5 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Green Forest Fairy"
+    ],
+    "colors": [
+      "Green",
+      "Olive",
+      "Yellow",
+      "Orange"
+    ]
   }
 ]
