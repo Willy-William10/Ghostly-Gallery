@@ -21984,5 +21984,37 @@
       "Gray",
       "Purple"
     ]
+  },
+  {
+    "id": "3d82f199-9f4a-4935-9d2c-5240115fe686",
+    "title": "Mountain Range",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/mountain-range-3d82f199.jpg",
+    "preview": "assets/wallpapers/mountain-range-3d82f199.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:37:42.8796469\u002B00:00",
+    "size": "331 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Mountain Range"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "Red",
+      "Purple"
+    ]
   }
 ]
