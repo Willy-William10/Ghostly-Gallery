@@ -30354,5 +30354,35 @@
       "White",
       "Silver"
     ]
+  },
+  {
+    "id": "937f2b86-3486-430a-8bc3-af6555ba3b76",
+    "title": "Anime Character with Blue Hair",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-character-with-blue-hair-937f2b86.png",
+    "preview": "assets/wallpapers/anime-character-with-blue-hair-937f2b86.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:15:08.0418871\u002B00:00",
+    "size": "2.7 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Character with Blue Hair"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "Teal",
+      "Pink"
+    ]
   }
 ]
