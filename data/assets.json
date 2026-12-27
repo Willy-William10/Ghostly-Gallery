@@ -29864,5 +29864,37 @@
       "Red",
       "Orange"
     ]
+  },
+  {
+    "id": "8488465a-8682-4945-b170-a19b0f51dac1",
+    "title": "Train Station",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/train-station-8488465a.jpg",
+    "preview": "assets/wallpapers/train-station-8488465a.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:11:18.0079371\u002B00:00",
+    "size": "911 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Train Station"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Purple",
+      "Pink"
+    ]
   }
 ]
