@@ -27191,5 +27191,37 @@
       "White",
       "Gray"
     ]
+  },
+  {
+    "id": "3e83b4d1-f02a-4356-9476-dd9203ccb8e9",
+    "title": "Moonlit Character Silhouette",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/moonlit-character-silhouette-3e83b4d1.jpeg",
+    "preview": "assets/wallpapers/moonlit-character-silhouette-3e83b4d1.jpeg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:59:41.4227515\u002B00:00",
+    "size": "628 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Moonlit Character Silhouette"
+    ],
+    "colors": [
+      "Blue",
+      "White",
+      "Silver",
+      "Gray"
+    ]
   }
 ]
