@@ -26200,5 +26200,37 @@
       "Pink",
       "Red"
     ]
+  },
+  {
+    "id": "083f81bd-ff24-4a65-a12e-e5572582d045",
+    "title": "Fantasy Battle Scene 16",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Fantasy",
+    "style": "Fantasy",
+    "state": "static",
+    "file": "assets/wallpapers/fantasy-battle-scene-16-083f81bd.jpg",
+    "preview": "assets/wallpapers/fantasy-battle-scene-16-083f81bd.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:56:26.0177499\u002B00:00",
+    "size": "214 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Fantasy",
+      "Static",
+      "Catppuccin",
+      "Fantasy Battle Scene 16"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "Red",
+      "Pink"
+    ]
   }
 ]
