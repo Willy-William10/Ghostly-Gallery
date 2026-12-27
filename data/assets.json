@@ -21478,5 +21478,35 @@
       "Pink",
       "Purple"
     ]
+  },
+  {
+    "id": "09f2c341-2757-4a67-9d98-4939dda2140d",
+    "title": "Excalibur in the Lake",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/excalibur-in-the-lake-09f2c341.jpg",
+    "preview": "assets/wallpapers/excalibur-in-the-lake-09f2c341.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:34:58.4567403\u002B00:00",
+    "size": "694 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Excalibur in the Lake"
+    ],
+    "colors": [
+      "Blue",
+      "Black"
+    ]
   }
 ]
