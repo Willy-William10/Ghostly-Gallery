@@ -33322,5 +33322,35 @@
       "Cyan",
       "Blue"
     ]
+  },
+  {
+    "id": "be511711-b02e-427a-a5d0-8876b8fcf063",
+    "title": "Anime Girl with a Smartphone",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-girl-with-a-smartphone-be511711.png",
+    "preview": "assets/wallpapers/anime-girl-with-a-smartphone-be511711.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:33:26.5352164\u002B00:00",
+    "size": "2.8 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Girl with a Smartphone"
+    ],
+    "colors": [
+      "Gray",
+      "Blue",
+      "Orange",
+      "Red"
+    ]
   }
 ]
