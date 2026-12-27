@@ -26008,5 +26008,37 @@
       "Red",
       "Orange"
     ]
+  },
+  {
+    "id": "99975ac3-8c69-407a-a190-f3300342070a",
+    "title": "Fantasy Battle Scene 10",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Fantasy",
+    "style": "Fantasy",
+    "state": "static",
+    "file": "assets/wallpapers/fantasy-battle-scene-10-99975ac3.jpg",
+    "preview": "assets/wallpapers/fantasy-battle-scene-10-99975ac3.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:55:54.0260186\u002B00:00",
+    "size": "586 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Fantasy",
+      "Static",
+      "Catppuccin",
+      "Fantasy Battle Scene 10"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Gray",
+      "Silver"
+    ]
   }
 ]
