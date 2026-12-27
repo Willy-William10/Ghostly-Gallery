@@ -35273,5 +35273,35 @@
       "Gray",
       "Black"
     ]
+  },
+  {
+    "id": "a51fd0bd-686a-4812-9a7d-7d2acf668461",
+    "title": "White Haired Anime Singer",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/white-haired-anime-singer-a51fd0bd.png",
+    "preview": "assets/wallpapers/white-haired-anime-singer-a51fd0bd.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:47:16.0600318\u002B00:00",
+    "size": "2.9 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "White Haired Anime Singer"
+    ],
+    "colors": [
+      "White",
+      "Cyan",
+      "Blue",
+      "Purple"
+    ]
   }
 ]
