@@ -25088,5 +25088,37 @@
       "Blue",
       "White"
     ]
+  },
+  {
+    "id": "0ccbe352-867a-413c-a804-151a755d5170",
+    "title": "Ship 2",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/ship-2-0ccbe352.png",
+    "preview": "assets/wallpapers/ship-2-0ccbe352.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:52:21.2756631\u002B00:00",
+    "size": "5.1 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Ship 2"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "Purple",
+      "Gray"
+    ]
   }
 ]
