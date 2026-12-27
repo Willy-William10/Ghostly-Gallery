@@ -26552,5 +26552,37 @@
       "Gray",
       "Orange"
     ]
+  },
+  {
+    "id": "c27ade67-3376-4252-aa74-856eac77425c",
+    "title": "Fantasy Guardian at Sunset",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/fantasy-guardian-at-sunset-c27ade67.jpg",
+    "preview": "assets/wallpapers/fantasy-guardian-at-sunset-c27ade67.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:57:24.6584511\u002B00:00",
+    "size": "296 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Fantasy Guardian at Sunset"
+    ],
+    "colors": [
+      "Blue",
+      "White",
+      "Silver",
+      "Black"
+    ]
   }
 ]
