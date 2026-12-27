@@ -27287,5 +27287,37 @@
       "Gray",
       "Cyan"
     ]
+  },
+  {
+    "id": "eeeab066-5933-44f5-8614-56131906e86b",
+    "title": "Neon City",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/neon-city-eeeab066.jpg",
+    "preview": "assets/wallpapers/neon-city-eeeab066.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:59:56.2675248\u002B00:00",
+    "size": "158 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Neon City"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Purple",
+      "Gray"
+    ]
   }
 ]
