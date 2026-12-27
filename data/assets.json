@@ -25501,5 +25501,37 @@
       "Purple",
       "Pink"
     ]
+  },
+  {
+    "id": "f57c0411-f8b4-4f1d-a9bd-f282de6f8380",
+    "title": "Birds over the Water",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/birds-over-the-water-f57c0411.jpg",
+    "preview": "assets/wallpapers/birds-over-the-water-f57c0411.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:54:28.1231466\u002B00:00",
+    "size": "358 KB",
+    "tags": [
+      "Wallpaper",
+      "Animals",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Birds over the Water"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Gray",
+      "Red"
+    ]
   }
 ]
