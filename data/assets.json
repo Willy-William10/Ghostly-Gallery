@@ -29067,5 +29067,37 @@
       "Red",
       "Orange"
     ]
+  },
+  {
+    "id": "d9855541-9ec3-47f3-820f-b2694ccb19b9",
+    "title": "Green bridge",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/green-bridge-d9855541.jpg",
+    "preview": "assets/wallpapers/green-bridge-d9855541.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:07:35.7489254\u002B00:00",
+    "size": "485 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Green bridge"
+    ],
+    "colors": [
+      "Blue",
+      "Green",
+      "Gray",
+      "Cyan"
+    ]
   }
 ]
