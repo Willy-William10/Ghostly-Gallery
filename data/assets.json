@@ -27000,5 +27000,37 @@
       "Gray",
       "White"
     ]
+  },
+  {
+    "id": "63467beb-2272-43ee-bdf4-5faed62acab1",
+    "title": "Lone Figure in Ruins",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/lone-figure-in-ruins-63467beb.jpg",
+    "preview": "assets/wallpapers/lone-figure-in-ruins-63467beb.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:59:09.7663835\u002B00:00",
+    "size": "193 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Lone Figure in Ruins"
+    ],
+    "colors": [
+      "Blue",
+      "White",
+      "Gray",
+      "Silver"
+    ]
   }
 ]
