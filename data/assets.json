@@ -17739,5 +17739,36 @@
       "Red",
       "Green"
     ]
+  },
+  {
+    "id": "93fc80c1-3361-4bf5-99a3-c1f89b992426",
+    "title": "Tik Tok Wallpaper",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/tik-tok-wallpaper-93fc80c1.webp",
+    "preview": "assets/wallpapers/tik-tok-wallpaper-93fc80c1.webp",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:17:17.4219158\u002B00:00",
+    "size": "24 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Tik Tok Wallpaper"
+    ],
+    "colors": [
+      "Blue",
+      "Olive",
+      "White",
+      "Orange"
+    ]
   }
 ]
