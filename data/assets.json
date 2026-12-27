@@ -21665,5 +21665,37 @@
     "colors": [
       "Blue"
     ]
+  },
+  {
+    "id": "50e4b587-85c1-4814-b44a-2e6ddc8fa333",
+    "title": "Forest Path in Daylight",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Nature",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/forest-path-in-daylight-50e4b587.png",
+    "preview": "assets/wallpapers/forest-path-in-daylight-50e4b587.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:36:18.1584738\u002B00:00",
+    "size": "1 MB",
+    "tags": [
+      "Wallpaper",
+      "Nature",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Forest Path in Daylight"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Cyan",
+      "Gray"
+    ]
   }
 ]
