@@ -33772,5 +33772,35 @@
       "Red",
       "Blue"
     ]
+  },
+  {
+    "id": "5f2247cd-8d7d-4d46-85f5-1316be1549cc",
+    "title": "Blonde Anime Singer",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/blonde-anime-singer-5f2247cd.png",
+    "preview": "assets/wallpapers/blonde-anime-singer-5f2247cd.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:36:18.7052076\u002B00:00",
+    "size": "3.8 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Blonde Anime Singer"
+    ],
+    "colors": [
+      "White",
+      "Orange",
+      "Blue",
+      "Cyan"
+    ]
   }
 ]
