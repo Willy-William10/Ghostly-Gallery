@@ -30294,5 +30294,35 @@
       "White",
       "Purple"
     ]
+  },
+  {
+    "id": "37eb274b-cdc3-460e-b989-481435b300c3",
+    "title": "Anime Character Portrait",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-character-portrait-37eb274b.png",
+    "preview": "assets/wallpapers/anime-character-portrait-37eb274b.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:14:50.1574098\u002B00:00",
+    "size": "3.3 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Character Portrait"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Purple",
+      "White"
+    ]
   }
 ]
