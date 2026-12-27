@@ -31643,5 +31643,35 @@
       "Orange",
       "Purple"
     ]
+  },
+  {
+    "id": "aab27b3c-dab9-4278-bd16-497e1f288cab",
+    "title": "Anime Girl at Sunset",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-girl-at-sunset-aab27b3c.png",
+    "preview": "assets/wallpapers/anime-girl-at-sunset-aab27b3c.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:23:25.5169230\u002B00:00",
+    "size": "2.3 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Girl at Sunset"
+    ],
+    "colors": [
+      "Red",
+      "Blue",
+      "Orange",
+      "Black"
+    ]
   }
 ]
