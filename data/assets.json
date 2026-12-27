@@ -21697,5 +21697,37 @@
       "Cyan",
       "Gray"
     ]
+  },
+  {
+    "id": "27dda0e1-ac11-4a21-bfef-880d8ab3dae6",
+    "title": "Forest Waterfall",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Nature",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/forest-waterfall-27dda0e1.png",
+    "preview": "assets/wallpapers/forest-waterfall-27dda0e1.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:36:24.1950639\u002B00:00",
+    "size": "222 KB",
+    "tags": [
+      "Wallpaper",
+      "Nature",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Forest Waterfall"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "Gray",
+      "Teal"
+    ]
   }
 ]
