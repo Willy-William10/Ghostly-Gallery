@@ -18943,5 +18943,37 @@
       "Cyan",
       "Teal"
     ]
+  },
+  {
+    "id": "4b00fa46-ce33-4459-b42f-bb42aad6bbf3",
+    "title": "Marine tunnel",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/marine-tunnel-4b00fa46.jpg",
+    "preview": "assets/wallpapers/marine-tunnel-4b00fa46.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:21:48.2553470\u002B00:00",
+    "size": "90 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Marine tunnel"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "Red",
+      "Orange"
+    ]
   }
 ]
