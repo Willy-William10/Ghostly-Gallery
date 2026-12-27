@@ -30444,5 +30444,35 @@
       "Red",
       "Blue"
     ]
+  },
+  {
+    "id": "d6286c1e-d96d-472c-8380-0f6933251d8f",
+    "title": "Anime Concert Crowd",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-concert-crowd-d6286c1e.png",
+    "preview": "assets/wallpapers/anime-concert-crowd-d6286c1e.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:15:59.2103361\u002B00:00",
+    "size": "6.6 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Concert Crowd"
+    ],
+    "colors": [
+      "Blue",
+      "Purple",
+      "White",
+      "Pink"
+    ]
   }
 ]
