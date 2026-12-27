@@ -26808,5 +26808,37 @@
       "Pink",
       "Red"
     ]
+  },
+  {
+    "id": "a07d18c1-6599-4d76-904c-3b875f961630",
+    "title": "Grassy Shrine",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/grassy-shrine-a07d18c1.jpg",
+    "preview": "assets/wallpapers/grassy-shrine-a07d18c1.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:58:24.6514823\u002B00:00",
+    "size": "258 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Grassy Shrine"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Green",
+      "Cyan"
+    ]
   }
 ]
