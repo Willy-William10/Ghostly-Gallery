@@ -26072,5 +26072,37 @@
       "Cyan",
       "Gray"
     ]
+  },
+  {
+    "id": "44cd7f80-70e2-47c2-9426-772a1ea49b5d",
+    "title": "Fantasy Battle Scene 12",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Fantasy",
+    "style": "Fantasy",
+    "state": "static",
+    "file": "assets/wallpapers/fantasy-battle-scene-12-44cd7f80.jpg",
+    "preview": "assets/wallpapers/fantasy-battle-scene-12-44cd7f80.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:56:04.4141664\u002B00:00",
+    "size": "197 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Fantasy",
+      "Static",
+      "Catppuccin",
+      "Fantasy Battle Scene 12"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Pink",
+      "Orange"
+    ]
   }
 ]
