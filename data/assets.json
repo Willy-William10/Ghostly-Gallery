@@ -34433,5 +34433,35 @@
       "Blue",
       "Purple"
     ]
+  },
+  {
+    "id": "dd606d82-c02d-45db-9613-fbb313a3b0f4",
+    "title": "Smiling Anime Girl",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/smiling-anime-girl-dd606d82.png",
+    "preview": "assets/wallpapers/smiling-anime-girl-dd606d82.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:41:40.5941662\u002B00:00",
+    "size": "2.6 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Smiling Anime Girl"
+    ],
+    "colors": [
+      "Blue",
+      "White",
+      "Gray",
+      "Cyan"
+    ]
   }
 ]
