@@ -24423,5 +24423,36 @@
       "Purple",
       "Pink"
     ]
+  },
+  {
+    "id": "0535461b-13e2-473e-a932-b7e9d3b7c12b",
+    "title": "Rocket schematics",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Space",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/rocket-schematics-0535461b.jpg",
+    "preview": "assets/wallpapers/rocket-schematics-0535461b.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:49:19.1719978\u002B00:00",
+    "size": "263 KB",
+    "tags": [
+      "Wallpaper",
+      "Space",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Rocket schematics"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "Gray"
+    ]
   }
 ]
