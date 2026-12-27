@@ -28717,5 +28717,37 @@
       "Purple",
       "Red"
     ]
+  },
+  {
+    "id": "254c651d-6fc1-446d-8361-a997a1083c27",
+    "title": "City on water",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/city-on-water-254c651d.jpg",
+    "preview": "assets/wallpapers/city-on-water-254c651d.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:06:28.0736877\u002B00:00",
+    "size": "407 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "City on water"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "Gray",
+      "Silver"
+    ]
   }
 ]
