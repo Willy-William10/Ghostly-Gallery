@@ -33802,5 +33802,35 @@
       "Blue",
       "Cyan"
     ]
+  },
+  {
+    "id": "b3b8e5c2-2d55-4f59-b8ce-5ef626fd8437",
+    "title": "Blue Haired Anime Singer",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/blue-haired-anime-singer-b3b8e5c2.png",
+    "preview": "assets/wallpapers/blue-haired-anime-singer-b3b8e5c2.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:36:29.1717023\u002B00:00",
+    "size": "3.3 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Blue Haired Anime Singer"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "Gray",
+      "Orange"
+    ]
   }
 ]
