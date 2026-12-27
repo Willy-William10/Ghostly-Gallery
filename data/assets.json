@@ -33923,5 +33923,35 @@
       "Green",
       "Orange"
     ]
+  },
+  {
+    "id": "ce39cce2-4562-4827-a8cd-3dcb6d0808a4",
+    "title": "Excited Anime Girl",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/excited-anime-girl-ce39cce2.png",
+    "preview": "assets/wallpapers/excited-anime-girl-ce39cce2.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:37:23.3794920\u002B00:00",
+    "size": "5.1 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Excited Anime Girl"
+    ],
+    "colors": [
+      "Cyan",
+      "White",
+      "Gray",
+      "Silver"
+    ]
   }
 ]
