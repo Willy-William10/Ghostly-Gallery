@@ -29896,5 +29896,37 @@
       "Purple",
       "Pink"
     ]
+  },
+  {
+    "id": "73110aba-29d8-47e7-8c4b-4c8aec112ddd",
+    "title": "Venice market",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/venice-market-73110aba.png",
+    "preview": "assets/wallpapers/venice-market-73110aba.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:11:50.1096631\u002B00:00",
+    "size": "14.5 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Venice market"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Red",
+      "Purple"
+    ]
   }
 ]
