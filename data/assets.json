@@ -35153,5 +35153,35 @@
       "Orange",
       "Silver"
     ]
+  },
+  {
+    "id": "5a387e31-1d52-428d-afe5-cec96a3c52ac",
+    "title": "Watercolor Riverside View",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/watercolor-riverside-view-5a387e31.png",
+    "preview": "assets/wallpapers/watercolor-riverside-view-5a387e31.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:46:29.6504862\u002B00:00",
+    "size": "3.1 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Watercolor Riverside View"
+    ],
+    "colors": [
+      "White",
+      "Silver",
+      "Orange",
+      "Gray"
+    ]
   }
 ]
