@@ -24963,5 +24963,37 @@
       "Silver",
       "White"
     ]
+  },
+  {
+    "id": "f6ea3d64-257e-419d-bcc5-2759bd6aa45b",
+    "title": "Railroad through Flowers",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/railroad-through-flowers-f6ea3d64.jpg",
+    "preview": "assets/wallpapers/railroad-through-flowers-f6ea3d64.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:51:48.0597510\u002B00:00",
+    "size": "319 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Railroad through Flowers"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Black",
+      "White"
+    ]
   }
 ]
