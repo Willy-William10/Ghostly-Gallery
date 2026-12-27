@@ -30534,5 +30534,35 @@
       "Cyan",
       "Yellow"
     ]
+  },
+  {
+    "id": "1ac27c5e-be34-4017-ad3b-68a1b0ffc926",
+    "title": "Anime Fantasy Duo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-fantasy-duo-1ac27c5e.png",
+    "preview": "assets/wallpapers/anime-fantasy-duo-1ac27c5e.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:16:34.9692955\u002B00:00",
+    "size": "2.9 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Fantasy Duo"
+    ],
+    "colors": [
+      "Pink",
+      "White",
+      "Gray",
+      "Blue"
+    ]
   }
 ]
