@@ -34613,5 +34613,35 @@
       "Blue",
       "Gray"
     ]
+  },
+  {
+    "id": "8205d1dc-7504-4141-8abb-9eaa6079ac64",
+    "title": "Three Anime Friends Smiling",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/three-anime-friends-smiling-8205d1dc.png",
+    "preview": "assets/wallpapers/three-anime-friends-smiling-8205d1dc.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:42:52.1090635\u002B00:00",
+    "size": "3.2 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Three Anime Friends Smiling"
+    ],
+    "colors": [
+      "Pink",
+      "Purple",
+      "Blue",
+      "Cyan"
+    ]
   }
 ]
