@@ -29641,5 +29641,37 @@
       "Gray",
       "Purple"
     ]
+  },
+  {
+    "id": "b7d08644-402e-4a6b-a209-b5370ae0ebf5",
+    "title": "Sakura Garden Gate",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Nature",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/sakura-garden-gate-b7d08644.jpg",
+    "preview": "assets/wallpapers/sakura-garden-gate-b7d08644.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:10:09.4703775\u002B00:00",
+    "size": "966 KB",
+    "tags": [
+      "Wallpaper",
+      "Nature",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Sakura Garden Gate"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Gray",
+      "Purple"
+    ]
   }
 ]
