@@ -24614,5 +24614,36 @@
       "Silver",
       "White"
     ]
+  },
+  {
+    "id": "9ee73d5f-c1ca-4fd4-8ec1-c6168a7973cc",
+    "title": "Car wreck",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/car-wreck-9ee73d5f.png",
+    "preview": "assets/wallpapers/car-wreck-9ee73d5f.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:50:17.0262729\u002B00:00",
+    "size": "1.1 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Car wreck"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "Purple"
+    ]
   }
 ]
