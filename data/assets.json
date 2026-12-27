@@ -22363,5 +22363,37 @@
       "Gray",
       "Purple"
     ]
+  },
+  {
+    "id": "b8e87593-3606-4886-80cd-d210cc477470",
+    "title": "Railroad through Flowers",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/railroad-through-flowers-b8e87593.jpg",
+    "preview": "assets/wallpapers/railroad-through-flowers-b8e87593.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:39:31.1702103\u002B00:00",
+    "size": "319 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Railroad through Flowers"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Black",
+      "White"
+    ]
   }
 ]
