@@ -35183,5 +35183,35 @@
       "Orange",
       "Gray"
     ]
+  },
+  {
+    "id": "ba1c0dab-90c0-497e-aa46-435470774519",
+    "title": "White Haired Anime Girl",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/white-haired-anime-girl-ba1c0dab.png",
+    "preview": "assets/wallpapers/white-haired-anime-girl-ba1c0dab.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:46:42.6784245\u002B00:00",
+    "size": "3.6 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "White Haired Anime Girl"
+    ],
+    "colors": [
+      "Pink",
+      "White",
+      "Blue",
+      "Purple"
+    ]
   }
 ]
