@@ -21031,5 +21031,37 @@
       "Blue",
       "Black"
     ]
+  },
+  {
+    "id": "9c8dc37a-b683-4182-862d-bdcf049ef6f4",
+    "title": "Blue Mountain Valley",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/blue-mountain-valley-9c8dc37a.png",
+    "preview": "assets/wallpapers/blue-mountain-valley-9c8dc37a.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:33:23.8126938\u002B00:00",
+    "size": "6.9 MB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Blue Mountain Valley"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "Green",
+      "Teal"
+    ]
   }
 ]
