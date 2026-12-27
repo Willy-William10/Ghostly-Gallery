@@ -33083,5 +33083,34 @@
       "Gray",
       "Pink"
     ]
+  },
+  {
+    "id": "273dfbbc-b6d5-4b16-9027-4c9190237012",
+    "title": "Anime Girl with a Blue Ribbon",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-girl-with-a-blue-ribbon-273dfbbc.png",
+    "preview": "assets/wallpapers/anime-girl-with-a-blue-ribbon-273dfbbc.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:32:00.8387079\u002B00:00",
+    "size": "1.8 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Girl with a Blue Ribbon"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "Purple"
+    ]
   }
 ]
