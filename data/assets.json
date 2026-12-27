@@ -25784,5 +25784,37 @@
       "Orange",
       "Pink"
     ]
+  },
+  {
+    "id": "dbb7da6b-6d50-46d1-9b62-5ffb03128c5c",
+    "title": "Fantasy Battle Scene 02",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Fantasy",
+    "style": "Fantasy",
+    "state": "static",
+    "file": "assets/wallpapers/fantasy-battle-scene-02-dbb7da6b.jpg",
+    "preview": "assets/wallpapers/fantasy-battle-scene-02-dbb7da6b.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:55:17.9891731\u002B00:00",
+    "size": "612 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Fantasy",
+      "Static",
+      "Catppuccin",
+      "Fantasy Battle Scene 02"
+    ],
+    "colors": [
+      "Black",
+      "Orange",
+      "Red",
+      "Yellow"
+    ]
   }
 ]
