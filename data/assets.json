@@ -20080,5 +20080,37 @@
       "Cyan",
       "Teal"
     ]
+  },
+  {
+    "id": "68e6e5d5-978a-452f-badf-8fa05f32c8ce",
+    "title": "Pixel reading",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Pixel Art",
+    "style": "Pixel Art",
+    "state": "static",
+    "file": "assets/wallpapers/pixel-reading-68e6e5d5.png",
+    "preview": "assets/wallpapers/pixel-reading-68e6e5d5.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:26:07.3112637\u002B00:00",
+    "size": "102 KB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Pixel Art",
+      "Static",
+      "Catppuccin",
+      "Pixel reading"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Red",
+      "Gray"
+    ]
   }
 ]
