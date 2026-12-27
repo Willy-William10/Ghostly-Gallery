@@ -27637,5 +27637,37 @@
       "Red",
       "Pink"
     ]
+  },
+  {
+    "id": "7a7eeb63-cdac-4ebb-80aa-d4ccc7d839e0",
+    "title": "Riverside Garden",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Nature",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/riverside-garden-7a7eeb63.jpg",
+    "preview": "assets/wallpapers/riverside-garden-7a7eeb63.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:01:38.3540954\u002B00:00",
+    "size": "667 KB",
+    "tags": [
+      "Wallpaper",
+      "Nature",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Riverside Garden"
+    ],
+    "colors": [
+      "Gray",
+      "Blue",
+      "Silver",
+      "Cyan"
+    ]
   }
 ]
