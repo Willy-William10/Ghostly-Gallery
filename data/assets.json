@@ -23253,5 +23253,34 @@
       "Gray",
       "White"
     ]
+  },
+  {
+    "id": "666c34c2-6a51-4093-9294-e578f1194cac",
+    "title": "Flowers in the Rain",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Nature",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/flowers-in-the-rain-666c34c2.png",
+    "preview": "assets/wallpapers/flowers-in-the-rain-666c34c2.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:43:22.0999197\u002B00:00",
+    "size": "3.3 MB",
+    "tags": [
+      "Wallpaper",
+      "Nature",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Flowers in the Rain"
+    ],
+    "colors": [
+      "Blue"
+    ]
   }
 ]
