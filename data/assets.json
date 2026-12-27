@@ -31763,5 +31763,35 @@
       "Purple",
       "Gray"
     ]
+  },
+  {
+    "id": "9b30f455-2b3e-4b60-ba33-db40502e84da",
+    "title": "Anime Girl by City Lights",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-girl-by-city-lights-9b30f455.png",
+    "preview": "assets/wallpapers/anime-girl-by-city-lights-9b30f455.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:24:06.1666297\u002B00:00",
+    "size": "4.3 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Girl by City Lights"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "Black",
+      "Gray"
+    ]
   }
 ]
