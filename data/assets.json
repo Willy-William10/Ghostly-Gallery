@@ -27701,5 +27701,37 @@
       "Green",
       "Teal"
     ]
+  },
+  {
+    "id": "1d95c73f-4d72-4263-92cc-64d225129650",
+    "title": "Ruined Fantasy City",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/ruined-fantasy-city-1d95c73f.jpg",
+    "preview": "assets/wallpapers/ruined-fantasy-city-1d95c73f.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:01:49.4662851\u002B00:00",
+    "size": "335 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Ruined Fantasy City"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Gray",
+      "Orange"
+    ]
   }
 ]
