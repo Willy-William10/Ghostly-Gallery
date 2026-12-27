@@ -23793,5 +23793,37 @@
       "Red",
       "Gray"
     ]
+  },
+  {
+    "id": "3fd7060d-07de-45c5-a6c0-14508bec9e24",
+    "title": "Dark Star",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/dark-star-3fd7060d.jpg",
+    "preview": "assets/wallpapers/dark-star-3fd7060d.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:45:35.0359533\u002B00:00",
+    "size": "192 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Dark Star"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "Purple",
+      "Pink"
+    ]
   }
 ]
