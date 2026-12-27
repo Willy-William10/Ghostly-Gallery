@@ -18656,5 +18656,37 @@
       "Purple",
       "Pink"
     ]
+  },
+  {
+    "id": "3c6d6e39-6aab-47aa-8c89-cad504522740",
+    "title": "Dino",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/dino-3c6d6e39.jpg",
+    "preview": "assets/wallpapers/dino-3c6d6e39.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:20:57.4873197\u002B00:00",
+    "size": "631 KB",
+    "tags": [
+      "Wallpaper",
+      "Animals",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Dino"
+    ],
+    "colors": [
+      "Pink",
+      "Gray",
+      "Red",
+      "Blue"
+    ]
   }
 ]
