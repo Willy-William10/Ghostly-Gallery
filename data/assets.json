@@ -22935,5 +22935,37 @@
       "Gray",
       "Black"
     ]
+  },
+  {
+    "id": "7bcc4dbd-2e8d-42f2-9720-4726338d3f36",
+    "title": "Pixel earth",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Pixel Art",
+    "style": "Pixel Art",
+    "state": "static",
+    "file": "assets/wallpapers/pixel-earth-7bcc4dbd.png",
+    "preview": "assets/wallpapers/pixel-earth-7bcc4dbd.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:42:14.4611817\u002B00:00",
+    "size": "43 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Pixel Art",
+      "Static",
+      "Catppuccin",
+      "Pixel earth"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Silver",
+      "Purple"
+    ]
   }
 ]
