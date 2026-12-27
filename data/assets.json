@@ -35123,5 +35123,35 @@
       "Orange",
       "Silver"
     ]
+  },
+  {
+    "id": "8c2047de-976c-43aa-aa39-90caa7d55be9",
+    "title": "Watercolor Hands in a Garden",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/watercolor-hands-in-a-garden-8c2047de.png",
+    "preview": "assets/wallpapers/watercolor-hands-in-a-garden-8c2047de.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:46:18.1041228\u002B00:00",
+    "size": "2.2 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Watercolor Hands in a Garden"
+    ],
+    "colors": [
+      "White",
+      "Yellow",
+      "Orange",
+      "Silver"
+    ]
   }
 ]
