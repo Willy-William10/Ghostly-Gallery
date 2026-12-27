@@ -20048,5 +20048,37 @@
       "Cyan",
       "White"
     ]
+  },
+  {
+    "id": "078dff42-559b-404d-b17b-3c3b141b968b",
+    "title": "Pixel napping",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Pixel Art",
+    "style": "Pixel Art",
+    "state": "static",
+    "file": "assets/wallpapers/pixel-napping-078dff42.png",
+    "preview": "assets/wallpapers/pixel-napping-078dff42.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:26:03.3223907\u002B00:00",
+    "size": "251 KB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Pixel Art",
+      "Static",
+      "Catppuccin",
+      "Pixel napping"
+    ],
+    "colors": [
+      "Blue",
+      "Green",
+      "Cyan",
+      "Teal"
+    ]
   }
 ]
