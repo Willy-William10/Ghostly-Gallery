@@ -29832,5 +29832,37 @@
       "Gray",
       "Green"
     ]
+  },
+  {
+    "id": "af37ae64-5dd1-403d-99ce-a1b0a891bb02",
+    "title": "Tower",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/tower-af37ae64.png",
+    "preview": "assets/wallpapers/tower-af37ae64.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:11:11.2981996\u002B00:00",
+    "size": "7.3 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Tower"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Red",
+      "Orange"
+    ]
   }
 ]
