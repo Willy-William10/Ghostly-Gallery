@@ -20525,5 +20525,37 @@
       "Blue",
       "Purple"
     ]
+  },
+  {
+    "id": "01beb47b-2491-4611-aabc-ff6c1dac4a97",
+    "title": "Isekai Fantasy Scene",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Fantasy",
+    "style": "Fantasy",
+    "state": "static",
+    "file": "assets/wallpapers/isekai-fantasy-scene-01beb47b.jpg",
+    "preview": "assets/wallpapers/isekai-fantasy-scene-01beb47b.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:30:19.2368533\u002B00:00",
+    "size": "97 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Fantasy",
+      "Static",
+      "Catppuccin",
+      "Isekai Fantasy Scene"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "Purple",
+      "Pink"
+    ]
   }
 ]
