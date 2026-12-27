@@ -27255,5 +27255,37 @@
       "Gray",
       "Red"
     ]
+  },
+  {
+    "id": "8edfdeca-a9ee-4481-bf00-7cfb27225572",
+    "title": "Mountain Castle",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/mountain-castle-8edfdeca.jpg",
+    "preview": "assets/wallpapers/mountain-castle-8edfdeca.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:59:50.8797574\u002B00:00",
+    "size": "289 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Mountain Castle"
+    ],
+    "colors": [
+      "Blue",
+      "White",
+      "Gray",
+      "Cyan"
+    ]
   }
 ]
