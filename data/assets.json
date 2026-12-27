@@ -19261,5 +19261,36 @@
       "Blue",
       "Purple"
     ]
+  },
+  {
+    "id": "3ca6aba6-b2b0-4a1c-9e07-aa373d013e84",
+    "title": "Koishi",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/koishi-3ca6aba6.jpg",
+    "preview": "assets/wallpapers/koishi-3ca6aba6.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:22:55.7319264\u002B00:00",
+    "size": "530 KB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Catppuccin",
+      "Koishi"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Cyan",
+      "Teal"
+    ]
   }
 ]
