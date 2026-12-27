@@ -25912,5 +25912,37 @@
       "Gray",
       "Silver"
     ]
+  },
+  {
+    "id": "e8754c45-beef-4943-98fe-5d3205bea87e",
+    "title": "Fantasy Battle Scene 07",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Fantasy",
+    "style": "Fantasy",
+    "state": "static",
+    "file": "assets/wallpapers/fantasy-battle-scene-07-e8754c45.jpg",
+    "preview": "assets/wallpapers/fantasy-battle-scene-07-e8754c45.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:55:37.9375260\u002B00:00",
+    "size": "263 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Fantasy",
+      "Static",
+      "Catppuccin",
+      "Fantasy Battle Scene 07"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Pink",
+      "Red"
+    ]
   }
 ]
