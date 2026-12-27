@@ -28685,5 +28685,37 @@
       "Purple",
       "Pink"
     ]
+  },
+  {
+    "id": "da753b7a-7f05-423c-b1e9-f5342be61ec1",
+    "title": "City Horizon",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/city-horizon-da753b7a.jpg",
+    "preview": "assets/wallpapers/city-horizon-da753b7a.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:06:23.4735511\u002B00:00",
+    "size": "250 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "City Horizon"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "Purple",
+      "Red"
+    ]
   }
 ]
