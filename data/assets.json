@@ -31703,5 +31703,35 @@
       "Cyan",
       "Silver"
     ]
+  },
+  {
+    "id": "150b165f-801c-47bf-8493-1740a4936e95",
+    "title": "Anime Girl by a Doorway",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-girl-by-a-doorway-150b165f.png",
+    "preview": "assets/wallpapers/anime-girl-by-a-doorway-150b165f.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:23:44.4909963\u002B00:00",
+    "size": "3.2 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Girl by a Doorway"
+    ],
+    "colors": [
+      "Cyan",
+      "White",
+      "Blue",
+      "Silver"
+    ]
   }
 ]
