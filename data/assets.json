@@ -25565,5 +25565,35 @@
       "Pink",
       "Purple"
     ]
+  },
+  {
+    "id": "71861fe8-070b-46f3-a915-832ba2394871",
+    "title": "Bunnies road",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/bunnies-road-71861fe8.png",
+    "preview": "assets/wallpapers/bunnies-road-71861fe8.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:54:39.7274572\u002B00:00",
+    "size": "1 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Bunnies road"
+    ],
+    "colors": [
+      "Black",
+      "Blue"
+    ]
   }
 ]
