@@ -31133,5 +31133,35 @@
       "Blue",
       "Purple"
     ]
+  },
+  {
+    "id": "4a599d0a-2919-4d0f-b470-dbf92a34d234",
+    "title": "Anime Friends in a Garden",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-friends-in-a-garden-4a599d0a.png",
+    "preview": "assets/wallpapers/anime-friends-in-a-garden-4a599d0a.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:20:13.6340680\u002B00:00",
+    "size": "2.8 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Friends in a Garden"
+    ],
+    "colors": [
+      "Purple",
+      "Orange",
+      "Gray",
+      "Red"
+    ]
   }
 ]
