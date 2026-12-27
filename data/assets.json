@@ -25376,5 +25376,36 @@
       "Gray",
       "Purple"
     ]
+  },
+  {
+    "id": "e25e9105-edc8-48c7-9360-8ac292ee952a",
+    "title": "Aerial Industrial City",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/aerial-industrial-city-e25e9105.jpg",
+    "preview": "assets/wallpapers/aerial-industrial-city-e25e9105.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:54:03.8608028\u002B00:00",
+    "size": "340 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Aerial Industrial City"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Gray"
+    ]
   }
 ]
