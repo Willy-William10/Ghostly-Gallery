@@ -28875,5 +28875,37 @@
       "Purple",
       "Pink"
     ]
+  },
+  {
+    "id": "2f12a667-bb9b-4a35-a82d-c9721158695d",
+    "title": "Desolate city",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/desolate-city-2f12a667.jpg",
+    "preview": "assets/wallpapers/desolate-city-2f12a667.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:07:07.1364324\u002B00:00",
+    "size": "241 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Desolate city"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Black",
+      "Silver"
+    ]
   }
 ]
