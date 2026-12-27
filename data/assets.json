@@ -33472,5 +33472,35 @@
       "Cyan",
       "Pink"
     ]
+  },
+  {
+    "id": "7dfdb8c5-89e7-4a20-8ab6-fb329045ff77",
+    "title": "Anime Idol Collage",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-idol-collage-7dfdb8c5.jpeg",
+    "preview": "assets/wallpapers/anime-idol-collage-7dfdb8c5.jpeg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:34:19.9547765\u002B00:00",
+    "size": "3.7 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Idol Collage"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "Black",
+      "Gray"
+    ]
   }
 ]
