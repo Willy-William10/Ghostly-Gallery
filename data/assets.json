@@ -31283,5 +31283,35 @@
       "Purple",
       "Pink"
     ]
+  },
+  {
+    "id": "5ff3f0fe-6cac-4e9c-abfb-d4843402fb63",
+    "title": "Anime Friends on a City Street",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-friends-on-a-city-street-5ff3f0fe.png",
+    "preview": "assets/wallpapers/anime-friends-on-a-city-street-5ff3f0fe.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:21:02.5382717\u002B00:00",
+    "size": "4.1 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Friends on a City Street"
+    ],
+    "colors": [
+      "Orange",
+      "Blue",
+      "Red",
+      "Gray"
+    ]
   }
 ]
