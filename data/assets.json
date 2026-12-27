@@ -27447,5 +27447,37 @@
       "Cyan",
       "Silver"
     ]
+  },
+  {
+    "id": "81727436-30c1-4891-ba0b-7b0de2856ab8",
+    "title": "Pastel Aerial City",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/pastel-aerial-city-81727436.jpg",
+    "preview": "assets/wallpapers/pastel-aerial-city-81727436.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:00:22.0428148\u002B00:00",
+    "size": "1.2 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Pastel Aerial City"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Cyan",
+      "Teal"
+    ]
   }
 ]
