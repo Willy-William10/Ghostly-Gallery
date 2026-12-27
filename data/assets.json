@@ -20620,5 +20620,37 @@
       "Black",
       "Silver"
     ]
+  },
+  {
+    "id": "ffd0d643-6a95-4dd8-bb81-ccf1aa653558",
+    "title": "Knight Templar",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Fantasy",
+    "style": "Fantasy",
+    "state": "static",
+    "file": "assets/wallpapers/knight-templar-ffd0d643.jpg",
+    "preview": "assets/wallpapers/knight-templar-ffd0d643.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:31:40.1632965\u002B00:00",
+    "size": "114 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Fantasy",
+      "Static",
+      "Catppuccin",
+      "Knight Templar"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Pink",
+      "Purple"
+    ]
   }
 ]
