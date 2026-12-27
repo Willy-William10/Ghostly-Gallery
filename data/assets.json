@@ -34164,5 +34164,35 @@
       "Black",
       "Gray"
     ]
+  },
+  {
+    "id": "77627f18-e602-4bc4-aa6c-32e0c4ba781f",
+    "title": "Girl with a Plush Toy",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/girl-with-a-plush-toy-77627f18.png",
+    "preview": "assets/wallpapers/girl-with-a-plush-toy-77627f18.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:39:25.7616714\u002B00:00",
+    "size": "5.6 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Girl with a Plush Toy"
+    ],
+    "colors": [
+      "Red",
+      "Orange",
+      "Blue",
+      "Pink"
+    ]
   }
 ]
