@@ -30234,5 +30234,35 @@
       "Gray",
       "Silver"
     ]
+  },
+  {
+    "id": "cf7893bc-8e6f-4e91-8f15-ec639f9e086b",
+    "title": "Anime Character in a Blue Room",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-character-in-a-blue-room-cf7893bc.png",
+    "preview": "assets/wallpapers/anime-character-in-a-blue-room-cf7893bc.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:14:29.3623977\u002B00:00",
+    "size": "4.7 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Character in a Blue Room"
+    ],
+    "colors": [
+      "Blue",
+      "White",
+      "Gray",
+      "Purple"
+    ]
   }
 ]
