@@ -29737,5 +29737,37 @@
       "Purple",
       "Gray"
     ]
+  },
+  {
+    "id": "bfd65d27-79d8-465d-a3ef-e598f49c76fc",
+    "title": "Sunken tower",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/sunken-tower-bfd65d27.png",
+    "preview": "assets/wallpapers/sunken-tower-bfd65d27.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:10:39.5264344\u002B00:00",
+    "size": "6.2 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Sunken tower"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "White",
+      "Gray"
+    ]
   }
 ]
