@@ -20937,5 +20937,37 @@
       "Pink",
       "Purple"
     ]
+  },
+  {
+    "id": "27078b5e-88cd-4460-ab6e-9ddc45e9e552",
+    "title": "Artificial valley",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/artificial-valley-27078b5e.jpg",
+    "preview": "assets/wallpapers/artificial-valley-27078b5e.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:32:54.7515419\u002B00:00",
+    "size": "249 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Artificial valley"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Silver",
+      "White"
+    ]
   }
 ]
