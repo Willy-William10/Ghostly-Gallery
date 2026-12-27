@@ -22173,5 +22173,37 @@
       "White",
       "Silver"
     ]
+  },
+  {
+    "id": "d4a6d4e2-a306-40ab-bf92-abe54ff5db49",
+    "title": "Pastel Sky",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/pastel-sky-d4a6d4e2.png",
+    "preview": "assets/wallpapers/pastel-sky-d4a6d4e2.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:38:35.7095443\u002B00:00",
+    "size": "10.8 MB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Pastel Sky"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "Red",
+      "Purple"
+    ]
   }
 ]
