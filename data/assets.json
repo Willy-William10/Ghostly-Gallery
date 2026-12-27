@@ -27127,5 +27127,37 @@
       "Gray",
       "White"
     ]
+  },
+  {
+    "id": "3ffb8d5b-f482-4f80-a0c9-eddcc3f48d59",
+    "title": "Mist over Mountain Lake",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/mist-over-mountain-lake-3ffb8d5b.png",
+    "preview": "assets/wallpapers/mist-over-mountain-lake-3ffb8d5b.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:59:31.9696753\u002B00:00",
+    "size": "1.2 MB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Mist over Mountain Lake"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Cyan",
+      "Gray"
+    ]
   }
 ]
