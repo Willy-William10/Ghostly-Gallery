@@ -32363,5 +32363,35 @@
       "Purple",
       "Silver"
     ]
+  },
+  {
+    "id": "01df344a-f025-43f6-a952-56c6c01c99a6",
+    "title": "Anime Girl in Shadow",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-girl-in-shadow-01df344a.png",
+    "preview": "assets/wallpapers/anime-girl-in-shadow-01df344a.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:27:19.6654129\u002B00:00",
+    "size": "2.3 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Girl in Shadow"
+    ],
+    "colors": [
+      "Pink",
+      "Purple",
+      "Gray",
+      "Red"
+    ]
   }
 ]
