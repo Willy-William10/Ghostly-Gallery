@@ -34043,5 +34043,35 @@
       "Yellow",
       "White"
     ]
+  },
+  {
+    "id": "15c0ec97-4b5f-46f4-aa24-65dbe6831c68",
+    "title": "Friends in a Music Room",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/friends-in-a-music-room-15c0ec97.png",
+    "preview": "assets/wallpapers/friends-in-a-music-room-15c0ec97.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:38:09.1234239\u002B00:00",
+    "size": "6.4 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Friends in a Music Room"
+    ],
+    "colors": [
+      "White",
+      "Gray",
+      "Orange",
+      "Red"
+    ]
   }
 ]
