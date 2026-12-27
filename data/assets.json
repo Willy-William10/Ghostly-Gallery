@@ -34523,5 +34523,35 @@
       "Silver",
       "Black"
     ]
+  },
+  {
+    "id": "e2555c29-8a51-44a7-874d-6fa146bd90c2",
+    "title": "Sunlit Anime Living Room",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/sunlit-anime-living-room-e2555c29.png",
+    "preview": "assets/wallpapers/sunlit-anime-living-room-e2555c29.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:42:19.4627175\u002B00:00",
+    "size": "4.7 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Sunlit Anime Living Room"
+    ],
+    "colors": [
+      "Yellow",
+      "White",
+      "Orange",
+      "Olive"
+    ]
   }
 ]
