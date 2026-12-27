@@ -30144,5 +30144,35 @@
       "Red",
       "Pink"
     ]
+  },
+  {
+    "id": "b403e2fb-baa6-4165-9326-c7aec86a8cde",
+    "title": "Anime Character at Sunset",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-character-at-sunset-b403e2fb.png",
+    "preview": "assets/wallpapers/anime-character-at-sunset-b403e2fb.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:13:50.1721710\u002B00:00",
+    "size": "2.8 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Character at Sunset"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "White",
+      "Gray"
+    ]
   }
 ]
