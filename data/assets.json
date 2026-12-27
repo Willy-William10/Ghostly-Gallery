@@ -29577,5 +29577,37 @@
       "Purple",
       "Pink"
     ]
+  },
+  {
+    "id": "8c4ee766-f5a3-481d-b8b5-98ae0e975e71",
+    "title": "Quiet Street",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/quiet-street-8c4ee766.png",
+    "preview": "assets/wallpapers/quiet-street-8c4ee766.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:09:50.5579959\u002B00:00",
+    "size": "4 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Quiet Street"
+    ],
+    "colors": [
+      "Blue",
+      "White",
+      "Purple",
+      "Gray"
+    ]
   }
 ]
