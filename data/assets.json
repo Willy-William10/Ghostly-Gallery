@@ -33862,5 +33862,36 @@
       "Teal",
       "Pink"
     ]
+  },
+  {
+    "id": "4d7b483f-a81c-42ff-91f4-8942f7dbf722",
+    "title": "Colorful Cartoon Sea Friends",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/colorful-cartoon-sea-friends-4d7b483f.png",
+    "preview": "assets/wallpapers/colorful-cartoon-sea-friends-4d7b483f.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:36:55.2985538\u002B00:00",
+    "size": "2 MB",
+    "tags": [
+      "Wallpaper",
+      "Animals",
+      "Illustration",
+      "Static",
+      "Colorful Cartoon Sea Friends"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "Red",
+      "Purple"
+    ]
   }
 ]
