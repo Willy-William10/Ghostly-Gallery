@@ -25344,5 +25344,37 @@
       "Red",
       "Pink"
     ]
+  },
+  {
+    "id": "da1dddeb-8830-4959-8633-4d0310c36efd",
+    "title": "Abstract 3D Model",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Abstract",
+    "aesthetic": "Geometric",
+    "style": "Geometric",
+    "state": "static",
+    "file": "assets/wallpapers/abstract-3d-model-da1dddeb.jpg",
+    "preview": "assets/wallpapers/abstract-3d-model-da1dddeb.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:53:58.4541961\u002B00:00",
+    "size": "317 KB",
+    "tags": [
+      "Wallpaper",
+      "Abstract",
+      "Geometric",
+      "Static",
+      "Catppuccin",
+      "Abstract 3D Model"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "Gray",
+      "Purple"
+    ]
   }
 ]
