@@ -24741,5 +24741,37 @@
       "Silver",
       "Cyan"
     ]
+  },
+  {
+    "id": "37064df7-0910-438a-9791-b766999ed7f5",
+    "title": "Old car",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/old-car-37064df7.jpg",
+    "preview": "assets/wallpapers/old-car-37064df7.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:50:43.0496881\u002B00:00",
+    "size": "906 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Old car"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Silver",
+      "Orange"
+    ]
   }
 ]
