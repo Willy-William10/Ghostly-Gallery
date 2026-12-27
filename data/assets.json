@@ -28145,5 +28145,37 @@
       "Black",
       "Silver"
     ]
+  },
+  {
+    "id": "d4580208-3a99-4bf4-9da5-f820de2b0b7b",
+    "title": "Waterfall at Night",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/waterfall-at-night-d4580208.png",
+    "preview": "assets/wallpapers/waterfall-at-night-d4580208.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:03:15.3096600\u002B00:00",
+    "size": "1.1 MB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Waterfall at Night"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Gray",
+      "White"
+    ]
   }
 ]
