@@ -18150,5 +18150,37 @@
       "Red",
       "Silver"
     ]
+  },
+  {
+    "id": "21684006-6f14-48cc-91f7-b54fa7b9853d",
+    "title": "Painting standing",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/painting-standing-21684006.jpg",
+    "preview": "assets/wallpapers/painting-standing-21684006.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:19:00.0438989\u002B00:00",
+    "size": "587 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Painting standing"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Cyan",
+      "White"
+    ]
   }
 ]
