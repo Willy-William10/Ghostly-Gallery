@@ -25120,5 +25120,37 @@
       "Purple",
       "Gray"
     ]
+  },
+  {
+    "id": "707e6dfd-20e3-4178-a71b-3454d7c91f72",
+    "title": "Ship 3",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/ship-3-707e6dfd.jpg",
+    "preview": "assets/wallpapers/ship-3-707e6dfd.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:52:26.8681072\u002B00:00",
+    "size": "543 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Ship 3"
+    ],
+    "colors": [
+      "Blue",
+      "White",
+      "Silver",
+      "Gray"
+    ]
   }
 ]
