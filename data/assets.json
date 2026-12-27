@@ -18975,5 +18975,37 @@
       "Red",
       "Orange"
     ]
+  },
+  {
+    "id": "7808d25c-3ea1-40af-911e-4aca87d2f4fd",
+    "title": "Oversized cat",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/oversized-cat-7808d25c.jpg",
+    "preview": "assets/wallpapers/oversized-cat-7808d25c.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:21:53.8378025\u002B00:00",
+    "size": "1.1 MB",
+    "tags": [
+      "Wallpaper",
+      "Animals",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Oversized cat"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Gray",
+      "Silver"
+    ]
   }
 ]
