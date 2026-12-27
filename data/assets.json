@@ -34913,5 +34913,35 @@
       "Orange",
       "Silver"
     ]
+  },
+  {
+    "id": "d55f0c6b-43b5-40ab-96ac-dc67b5d18e76",
+    "title": "Watercolor Anime Storybook",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/watercolor-anime-storybook-d55f0c6b.png",
+    "preview": "assets/wallpapers/watercolor-anime-storybook-d55f0c6b.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:44:56.3082188\u002B00:00",
+    "size": "3.8 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Watercolor Anime Storybook"
+    ],
+    "colors": [
+      "White",
+      "Red",
+      "Orange",
+      "Silver"
+    ]
   }
 ]
