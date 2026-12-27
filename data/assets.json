@@ -17930,5 +17930,35 @@
       "Silver",
       "White"
     ]
+  },
+  {
+    "id": "043b1253-9d78-494b-9207-736e20096207",
+    "title": "Dark waves",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/dark-waves-043b1253.jpg",
+    "preview": "assets/wallpapers/dark-waves-043b1253.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:18:11.1852344\u002B00:00",
+    "size": "942 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Dark waves"
+    ],
+    "colors": [
+      "Blue",
+      "Black"
+    ]
   }
 ]
