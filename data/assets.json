@@ -20272,5 +20272,37 @@
       "Purple",
       "Pink"
     ]
+  },
+  {
+    "id": "d7adfb55-9831-4200-bdaf-9ebec2c325eb",
+    "title": "Laundry Room",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/laundry-room-d7adfb55.jpg",
+    "preview": "assets/wallpapers/laundry-room-d7adfb55.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:27:02.7113675\u002B00:00",
+    "size": "314 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Laundry Room"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "Purple",
+      "Gray"
+    ]
   }
 ]
