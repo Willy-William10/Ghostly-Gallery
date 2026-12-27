@@ -30084,5 +30084,35 @@
       "Gray",
       "Red"
     ]
+  },
+  {
+    "id": "886e8779-ed99-42cb-a5fa-3d8f0f627c58",
+    "title": "Anime Band Performing",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-band-performing-886e8779.png",
+    "preview": "assets/wallpapers/anime-band-performing-886e8779.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:13:23.5827262\u002B00:00",
+    "size": "2.4 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Band Performing"
+    ],
+    "colors": [
+      "Red",
+      "Orange",
+      "Black",
+      "Cyan"
+    ]
   }
 ]
