@@ -25407,5 +25407,37 @@
       "Black",
       "Gray"
     ]
+  },
+  {
+    "id": "2c323038-f6fd-46de-a662-fef3701472f7",
+    "title": "Ancient Stone Bridge",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/ancient-stone-bridge-2c323038.jpg",
+    "preview": "assets/wallpapers/ancient-stone-bridge-2c323038.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:54:08.7030034\u002B00:00",
+    "size": "145 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Ancient Stone Bridge"
+    ],
+    "colors": [
+      "White",
+      "Blue",
+      "Cyan",
+      "Gray"
+    ]
   }
 ]
