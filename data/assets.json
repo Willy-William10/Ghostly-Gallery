@@ -28305,5 +28305,37 @@
       "Silver",
       "White"
     ]
+  },
+  {
+    "id": "ec5f9aaa-6424-4a7e-bd1f-db7a7b24b0e0",
+    "title": "Asian village",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/asian-village-ec5f9aaa.png",
+    "preview": "assets/wallpapers/asian-village-ec5f9aaa.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:04:07.4379311\u002B00:00",
+    "size": "8.2 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Asian village"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Black",
+      "Silver"
+    ]
   }
 ]
