@@ -21446,5 +21446,37 @@
       "Purple",
       "Gray"
     ]
+  },
+  {
+    "id": "4eb766eb-669a-4d0a-b059-23eef04478a1",
+    "title": "Distant Horizon 02",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/distant-horizon-02-4eb766eb.jpg",
+    "preview": "assets/wallpapers/distant-horizon-02-4eb766eb.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:34:52.2492899\u002B00:00",
+    "size": "974 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Distant Horizon 02"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Pink",
+      "Purple"
+    ]
   }
 ]
