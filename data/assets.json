@@ -23157,5 +23157,37 @@
       "Purple",
       "Pink"
     ]
+  },
+  {
+    "id": "d0c2d132-90d8-40b1-8c70-2edee4af58f6",
+    "title": "Voxel City",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Pixel Art",
+    "style": "Pixel Art",
+    "state": "static",
+    "file": "assets/wallpapers/voxel-city-d0c2d132.jpg",
+    "preview": "assets/wallpapers/voxel-city-d0c2d132.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:43:01.4846424\u002B00:00",
+    "size": "283 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Pixel Art",
+      "Static",
+      "Catppuccin",
+      "Voxel City"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Gray",
+      "Purple"
+    ]
   }
 ]
