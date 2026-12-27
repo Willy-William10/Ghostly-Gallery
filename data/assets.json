@@ -32273,5 +32273,35 @@
       "Black",
       "Gray"
     ]
+  },
+  {
+    "id": "65f06653-9b1f-412e-b7de-8b48cdda6043",
+    "title": "Anime Girl in a Rainy Shrine",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-girl-in-a-rainy-shrine-65f06653.png",
+    "preview": "assets/wallpapers/anime-girl-in-a-rainy-shrine-65f06653.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:26:54.5940207\u002B00:00",
+    "size": "2.9 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Girl in a Rainy Shrine"
+    ],
+    "colors": [
+      "Orange",
+      "White",
+      "Gray",
+      "Red"
+    ]
   }
 ]
