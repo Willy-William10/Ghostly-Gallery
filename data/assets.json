@@ -30024,5 +30024,35 @@
       "Gray",
       "Purple"
     ]
+  },
+  {
+    "id": "4ee14df0-068d-4f7c-acab-92338856b967",
+    "title": "Aerith From Dark Magician",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/aerith-from-dark-magician-4ee14df0.png",
+    "preview": "assets/wallpapers/aerith-from-dark-magician-4ee14df0.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:13:01.0043207\u002B00:00",
+    "size": "14.2 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Aerith From Dark Magician"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "Gray",
+      "Red"
+    ]
   }
 ]
