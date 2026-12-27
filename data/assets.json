@@ -23473,5 +23473,37 @@
       "Gray",
       "Black"
     ]
+  },
+  {
+    "id": "1b9bda98-7791-4145-bfe2-0846c3a46148",
+    "title": "Spring Sakura Sky",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Nature",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/spring-sakura-sky-1b9bda98.jpg",
+    "preview": "assets/wallpapers/spring-sakura-sky-1b9bda98.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:44:02.6079534\u002B00:00",
+    "size": "840 KB",
+    "tags": [
+      "Wallpaper",
+      "Nature",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Spring Sakura Sky"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "White",
+      "Silver"
+    ]
   }
 ]
