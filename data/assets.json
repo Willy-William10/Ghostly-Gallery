@@ -24048,5 +24048,36 @@
       "White",
       "Gray"
     ]
+  },
+  {
+    "id": "6059e5db-0420-46b7-9299-9f1bd9d58072",
+    "title": "Piano in Space",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Music",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/piano-in-space-6059e5db.png",
+    "preview": "assets/wallpapers/piano-in-space-6059e5db.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:47:15.9263512\u002B00:00",
+    "size": "12.7 MB",
+    "tags": [
+      "Wallpaper",
+      "Music",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Piano in Space"
+    ],
+    "colors": [
+      "Blue",
+      "Purple",
+      "Gray"
+    ]
   }
 ]
