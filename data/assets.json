@@ -34553,5 +34553,35 @@
       "Orange",
       "Olive"
     ]
+  },
+  {
+    "id": "9aa0077b-b199-4a00-91de-4ab9fa92a56a",
+    "title": "Surprised Anime Girl",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/surprised-anime-girl-9aa0077b.png",
+    "preview": "assets/wallpapers/surprised-anime-girl-9aa0077b.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:42:32.7124490\u002B00:00",
+    "size": "3.7 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Surprised Anime Girl"
+    ],
+    "colors": [
+      "Cyan",
+      "Blue",
+      "Teal",
+      "Gray"
+    ]
   }
 ]
