@@ -19826,5 +19826,35 @@
       "Orange",
       "Purple"
     ]
+  },
+  {
+    "id": "58a4f130-9cec-460f-9f8e-0e6152754ec6",
+    "title": "Cat vibin",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/cat-vibin-58a4f130.png",
+    "preview": "assets/wallpapers/cat-vibin-58a4f130.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:25:09.4760878\u002B00:00",
+    "size": "163 KB",
+    "tags": [
+      "Wallpaper",
+      "Animals",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Cat vibin"
+    ],
+    "colors": [
+      "Blue",
+      "Black"
+    ]
   }
 ]
