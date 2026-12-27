@@ -27733,5 +27733,37 @@
       "Gray",
       "Orange"
     ]
+  },
+  {
+    "id": "3954b1e3-38b6-4a19-9ebf-6b7c3cba728a",
+    "title": "Ruins",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/ruins-3954b1e3.jpg",
+    "preview": "assets/wallpapers/ruins-3954b1e3.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:01:56.5293313\u002B00:00",
+    "size": "795 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Ruins"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "Gray",
+      "Silver"
+    ]
   }
 ]
