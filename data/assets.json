@@ -26648,5 +26648,37 @@
       "Cyan",
       "Purple"
     ]
+  },
+  {
+    "id": "bd022b72-3ecc-42c1-a9c0-b344d43799f7",
+    "title": "Forest Creature",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/forest-creature-bd022b72.png",
+    "preview": "assets/wallpapers/forest-creature-bd022b72.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:57:56.8935495\u002B00:00",
+    "size": "6.5 MB",
+    "tags": [
+      "Wallpaper",
+      "Animals",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Forest Creature"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Gray",
+      "White"
+    ]
   }
 ]
