@@ -23825,5 +23825,36 @@
       "Purple",
       "Pink"
     ]
+  },
+  {
+    "id": "7c067b87-8b17-4d3c-b9a7-cbb250a82829",
+    "title": "Galaxy waves",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Space",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/galaxy-waves-7c067b87.jpg",
+    "preview": "assets/wallpapers/galaxy-waves-7c067b87.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:45:40.7909050\u002B00:00",
+    "size": "838 KB",
+    "tags": [
+      "Wallpaper",
+      "Space",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Galaxy waves"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Cyan"
+    ]
   }
 ]
