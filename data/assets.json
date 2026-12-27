@@ -32393,5 +32393,35 @@
       "Gray",
       "Red"
     ]
+  },
+  {
+    "id": "db647b1c-ba81-415e-b1e5-f839a8f03877",
+    "title": "Anime Girl in Warm Light",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-girl-in-warm-light-db647b1c.png",
+    "preview": "assets/wallpapers/anime-girl-in-warm-light-db647b1c.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:27:29.5946109\u002B00:00",
+    "size": "3.1 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Girl in Warm Light"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "Gray",
+      "White"
+    ]
   }
 ]
