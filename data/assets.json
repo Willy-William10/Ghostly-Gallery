@@ -31433,5 +31433,35 @@
       "Red",
       "White"
     ]
+  },
+  {
+    "id": "de6745d6-253c-45e8-9e32-7c3970c2ec66",
+    "title": "Anime Friends Taking a Photo",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-friends-taking-a-photo-de6745d6.png",
+    "preview": "assets/wallpapers/anime-friends-taking-a-photo-de6745d6.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:22:00.3077809\u002B00:00",
+    "size": "3.4 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Friends Taking a Photo"
+    ],
+    "colors": [
+      "Black",
+      "Gray",
+      "Blue",
+      "Cyan"
+    ]
   }
 ]
