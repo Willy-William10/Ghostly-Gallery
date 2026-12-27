@@ -27032,5 +27032,37 @@
       "Gray",
       "Silver"
     ]
+  },
+  {
+    "id": "cb29bd2d-878d-4533-b8e3-170fdc13b60d",
+    "title": "Lonely Mountain",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/lonely-mountain-cb29bd2d.jpg",
+    "preview": "assets/wallpapers/lonely-mountain-cb29bd2d.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:59:15.3827350\u002B00:00",
+    "size": "171 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Lonely Mountain"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "White",
+      "Gray"
+    ]
   }
 ]
