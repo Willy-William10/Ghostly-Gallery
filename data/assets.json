@@ -29258,5 +29258,37 @@
       "Black",
       "Gray"
     ]
+  },
+  {
+    "id": "b03c9f1f-d1bf-4f93-aba2-ee32a27df41c",
+    "title": "Lantern Lit Street",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/lantern-lit-street-b03c9f1f.png",
+    "preview": "assets/wallpapers/lantern-lit-street-b03c9f1f.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:08:16.4640678\u002B00:00",
+    "size": "1.4 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Lantern Lit Street"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "Purple",
+      "Red"
+    ]
   }
 ]
