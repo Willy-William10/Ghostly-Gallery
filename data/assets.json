@@ -25470,5 +25470,36 @@
       "Pink",
       "Gray"
     ]
+  },
+  {
+    "id": "bf03c6a6-0bfc-4454-951e-bed40187e451",
+    "title": "Anime Couple at Sunset",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-couple-at-sunset-bf03c6a6.png",
+    "preview": "assets/wallpapers/anime-couple-at-sunset-bf03c6a6.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:54:23.0905705\u002B00:00",
+    "size": "716 KB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Catppuccin",
+      "Anime Couple at Sunset"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Purple",
+      "Pink"
+    ]
   }
 ]
