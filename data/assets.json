@@ -25816,5 +25816,37 @@
       "Red",
       "Yellow"
     ]
+  },
+  {
+    "id": "4292390d-1005-4135-9ba9-b2d7f4765c7e",
+    "title": "Fantasy Battle Scene 04",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Fantasy",
+    "style": "Fantasy",
+    "state": "static",
+    "file": "assets/wallpapers/fantasy-battle-scene-04-4292390d.jpg",
+    "preview": "assets/wallpapers/fantasy-battle-scene-04-4292390d.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:55:23.9019009\u002B00:00",
+    "size": "675 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Fantasy",
+      "Static",
+      "Catppuccin",
+      "Fantasy Battle Scene 04"
+    ],
+    "colors": [
+      "Blue",
+      "White",
+      "Gray",
+      "Yellow"
+    ]
   }
 ]
