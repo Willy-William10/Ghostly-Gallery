@@ -25880,5 +25880,37 @@
       "White",
       "Silver"
     ]
+  },
+  {
+    "id": "a587e6c1-785e-451f-b0c6-02c84973f33e",
+    "title": "Fantasy Battle Scene 06",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Fantasy",
+    "style": "Fantasy",
+    "state": "static",
+    "file": "assets/wallpapers/fantasy-battle-scene-06-a587e6c1.jpg",
+    "preview": "assets/wallpapers/fantasy-battle-scene-06-a587e6c1.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:55:32.8942128\u002B00:00",
+    "size": "213 KB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Fantasy",
+      "Static",
+      "Catppuccin",
+      "Fantasy Battle Scene 06"
+    ],
+    "colors": [
+      "White",
+      "Blue",
+      "Gray",
+      "Silver"
+    ]
   }
 ]
