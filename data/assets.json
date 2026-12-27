@@ -34763,5 +34763,35 @@
       "Red",
       "Blue"
     ]
+  },
+  {
+    "id": "9c46dcfd-de18-410d-ac5f-e4f6d948ab23",
+    "title": "Two Anime Girls with Neon Eyes",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/two-anime-girls-with-neon-eyes-9c46dcfd.png",
+    "preview": "assets/wallpapers/two-anime-girls-with-neon-eyes-9c46dcfd.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:43:52.2944429\u002B00:00",
+    "size": "2.9 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Two Anime Girls with Neon Eyes"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Cyan",
+      "Gray"
+    ]
   }
 ]
