@@ -18624,5 +18624,37 @@
       "White",
       "Gray"
     ]
+  },
+  {
+    "id": "c83cec55-82e3-4be5-8344-61ffd0959396",
+    "title": "Deer glade",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/deer-glade-c83cec55.jpg",
+    "preview": "assets/wallpapers/deer-glade-c83cec55.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:20:52.7272923\u002B00:00",
+    "size": "396 KB",
+    "tags": [
+      "Wallpaper",
+      "Animals",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Deer glade"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Purple",
+      "Pink"
+    ]
   }
 ]
