@@ -21604,5 +21604,37 @@
       "Silver",
       "Gray"
     ]
+  },
+  {
+    "id": "0a23af88-feff-44c7-b56c-f1a3deff784e",
+    "title": "Flower Field 03",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Nature",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/flower-field-03-0a23af88.png",
+    "preview": "assets/wallpapers/flower-field-03-0a23af88.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:35:59.8524160\u002B00:00",
+    "size": "5.7 MB",
+    "tags": [
+      "Wallpaper",
+      "Nature",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Flower Field 03"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Orange",
+      "Gray"
+    ]
   }
 ]
