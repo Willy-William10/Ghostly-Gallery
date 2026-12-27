@@ -20809,5 +20809,37 @@
       "Gray",
       "Silver"
     ]
+  },
+  {
+    "id": "b66cd4b1-5576-47f3-b7db-631a34ef21ac",
+    "title": "Orange Fruit",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Nature",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/orange-fruit-b66cd4b1.jpg",
+    "preview": "assets/wallpapers/orange-fruit-b66cd4b1.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:32:34.5911261\u002B00:00",
+    "size": "194 KB",
+    "tags": [
+      "Wallpaper",
+      "Nature",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Orange Fruit"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "Red",
+      "Pink"
+    ]
   }
 ]
