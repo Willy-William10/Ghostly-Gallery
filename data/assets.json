@@ -28399,5 +28399,35 @@
       "Pink",
       "Purple"
     ]
+  },
+  {
+    "id": "82e89a33-0c5d-4ec9-8f22-d41d001a6626",
+    "title": "Cabin 3",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/cabin-3-82e89a33.png",
+    "preview": "assets/wallpapers/cabin-3-82e89a33.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:04:30.5622553\u002B00:00",
+    "size": "1.8 MB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Cabin 3"
+    ],
+    "colors": [
+      "Blue",
+      "Gray"
+    ]
   }
 ]
