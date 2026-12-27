@@ -21953,5 +21953,36 @@
       "White",
       "Gray"
     ]
+  },
+  {
+    "id": "e1708b48-f0eb-4bcc-90cf-69a8230fe612",
+    "title": "Mountain Clearing",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/mountain-clearing-e1708b48.png",
+    "preview": "assets/wallpapers/mountain-clearing-e1708b48.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:37:37.0511367\u002B00:00",
+    "size": "1.4 MB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Mountain Clearing"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Purple"
+    ]
   }
 ]
