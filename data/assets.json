@@ -26744,5 +26744,37 @@
       "Cyan",
       "Olive"
     ]
+  },
+  {
+    "id": "165c6d7b-7b8d-4a36-91db-d210f489203f",
+    "title": "Garden Courtyard",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/garden-courtyard-165c6d7b.jpg",
+    "preview": "assets/wallpapers/garden-courtyard-165c6d7b.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:58:13.2204177\u002B00:00",
+    "size": "366 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Garden Courtyard"
+    ],
+    "colors": [
+      "Gray",
+      "Blue",
+      "White",
+      "Silver"
+    ]
   }
 ]
