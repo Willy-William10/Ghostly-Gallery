@@ -24645,5 +24645,37 @@
       "Blue",
       "Purple"
     ]
+  },
+  {
+    "id": "6dbadfd6-f5b7-4bd4-975f-177b7f5001b6",
+    "title": "Crane",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/crane-6dbadfd6.png",
+    "preview": "assets/wallpapers/crane-6dbadfd6.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:50:25.1865687\u002B00:00",
+    "size": "2.4 MB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Crane"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Orange",
+      "Black"
+    ]
   }
 ]
