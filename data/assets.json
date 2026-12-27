@@ -30834,5 +30834,35 @@
       "Blue",
       "White"
     ]
+  },
+  {
+    "id": "1809448a-b93c-4923-b054-7b71fd0753d7",
+    "title": "Anime Friends by a Neon River",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-friends-by-a-neon-river-1809448a.png",
+    "preview": "assets/wallpapers/anime-friends-by-a-neon-river-1809448a.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:18:26.6960100\u002B00:00",
+    "size": "3.7 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Friends by a Neon River"
+    ],
+    "colors": [
+      "White",
+      "Blue",
+      "Red",
+      "Pink"
+    ]
   }
 ]
