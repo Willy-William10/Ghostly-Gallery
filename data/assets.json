@@ -33832,5 +33832,35 @@
       "Gray",
       "Orange"
     ]
+  },
+  {
+    "id": "11b4f4ad-d8ba-4887-8450-3190cd1b871a",
+    "title": "Colorful Anime Stage",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/colorful-anime-stage-11b4f4ad.png",
+    "preview": "assets/wallpapers/colorful-anime-stage-11b4f4ad.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:36:47.0809753\u002B00:00",
+    "size": "7.3 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Colorful Anime Stage"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "Teal",
+      "Pink"
+    ]
   }
 ]
