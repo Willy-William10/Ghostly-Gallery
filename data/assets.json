@@ -28621,5 +28621,37 @@
       "Blue",
       "Silver"
     ]
+  },
+  {
+    "id": "fd55b66f-4377-4ae6-aa29-98099a330902",
+    "title": "City by the River",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/city-by-the-river-fd55b66f.jpg",
+    "preview": "assets/wallpapers/city-by-the-river-fd55b66f.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:06:05.9213685\u002B00:00",
+    "size": "995 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "City by the River"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Gray",
+      "Purple"
+    ]
   }
 ]
