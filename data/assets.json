@@ -20240,5 +20240,37 @@
       "Purple",
       "Gray"
     ]
+  },
+  {
+    "id": "e785c302-efe0-4bbe-8278-5409403db16e",
+    "title": "Lantern Lit Room",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/lantern-lit-room-e785c302.png",
+    "preview": "assets/wallpapers/lantern-lit-room-e785c302.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:26:46.3653408\u002B00:00",
+    "size": "3 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Lantern Lit Room"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Purple",
+      "Pink"
+    ]
   }
 ]
