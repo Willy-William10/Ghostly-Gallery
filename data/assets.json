@@ -31104,5 +31104,34 @@
       "Cyan",
       "Pink"
     ]
+  },
+  {
+    "id": "8a15b2d1-d92d-4e23-a714-9042cebf8935",
+    "title": "Anime Friends in a Bright Room",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-friends-in-a-bright-room-8a15b2d1.png",
+    "preview": "assets/wallpapers/anime-friends-in-a-bright-room-8a15b2d1.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:20:01.6813949\u002B00:00",
+    "size": "1.8 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Friends in a Bright Room"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "Purple"
+    ]
   }
 ]
