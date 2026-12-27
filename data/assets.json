@@ -22331,5 +22331,37 @@
       "Purple",
       "Gray"
     ]
+  },
+  {
+    "id": "96d94bda-52d4-4411-b2a7-465046db4bec",
+    "title": "Railroad at the Horizon",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/railroad-at-the-horizon-96d94bda.png",
+    "preview": "assets/wallpapers/railroad-at-the-horizon-96d94bda.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:39:24.0937022\u002B00:00",
+    "size": "8.5 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Railroad at the Horizon"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Gray",
+      "Purple"
+    ]
   }
 ]
