@@ -27829,5 +27829,37 @@
       "Black",
       "Pink"
     ]
+  },
+  {
+    "id": "658d2828-a01a-45e8-9f77-5896f4b5c2f4",
+    "title": "Small Market Stall",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/small-market-stall-658d2828.jpg",
+    "preview": "assets/wallpapers/small-market-stall-658d2828.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:02:13.4670811\u002B00:00",
+    "size": "1.1 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Small Market Stall"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Purple",
+      "Cyan"
+    ]
   }
 ]
