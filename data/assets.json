@@ -26872,5 +26872,37 @@
       "Pink",
       "Gray"
     ]
+  },
+  {
+    "id": "ba273ed9-cd09-4b4d-88d4-09b7bde3b089",
+    "title": "Isometric City Architecture",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/isometric-city-architecture-ba273ed9.jpg",
+    "preview": "assets/wallpapers/isometric-city-architecture-ba273ed9.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:58:42.8058261\u002B00:00",
+    "size": "5.1 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Isometric City Architecture"
+    ],
+    "colors": [
+      "Gray",
+      "Blue",
+      "Pink",
+      "Red"
+    ]
   }
 ]
