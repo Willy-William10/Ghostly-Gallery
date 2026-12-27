@@ -18466,5 +18466,37 @@
       "Black",
       "Purple"
     ]
+  },
+  {
+    "id": "9ffcc634-f219-438d-b8a7-8d2fae04ec10",
+    "title": "Cat pacman",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Gaming",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/cat-pacman-9ffcc634.png",
+    "preview": "assets/wallpapers/cat-pacman-9ffcc634.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:20:27.9544165\u002B00:00",
+    "size": "8 KB",
+    "tags": [
+      "Wallpaper",
+      "Gaming",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Cat pacman"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "Orange",
+      "Purple"
+    ]
   }
 ]
