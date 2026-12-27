@@ -19984,5 +19984,37 @@
       "Black",
       "Silver"
     ]
+  },
+  {
+    "id": "337aa93a-b5da-4baf-b70b-3dfc9c0f0bc8",
+    "title": "Lone Wanderer",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/lone-wanderer-337aa93a.jpg",
+    "preview": "assets/wallpapers/lone-wanderer-337aa93a.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:25:51.6679805\u002B00:00",
+    "size": "1.4 MB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Lone Wanderer"
+    ],
+    "colors": [
+      "Blue",
+      "White",
+      "Black",
+      "Silver"
+    ]
   }
 ]
