@@ -30714,5 +30714,35 @@
       "White",
       "Gray"
     ]
+  },
+  {
+    "id": "7e791f38-9f25-4024-82ef-4d583897cb67",
+    "title": "Anime Friends at a Summer Festival",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-friends-at-a-summer-festival-7e791f38.png",
+    "preview": "assets/wallpapers/anime-friends-at-a-summer-festival-7e791f38.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:17:49.0409061\u002B00:00",
+    "size": "6.8 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Friends at a Summer Festival"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Red",
+      "Pink"
+    ]
   }
 ]
