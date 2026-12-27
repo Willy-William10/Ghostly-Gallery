@@ -30774,5 +30774,35 @@
       "Cyan",
       "Gray"
     ]
+  },
+  {
+    "id": "c7a3fb9e-3ca8-4fc5-a0f9-d1d7ffe739e8",
+    "title": "Anime Friends at Night",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-friends-at-night-c7a3fb9e.png",
+    "preview": "assets/wallpapers/anime-friends-at-night-c7a3fb9e.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:18:06.9065985\u002B00:00",
+    "size": "3.6 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Friends at Night"
+    ],
+    "colors": [
+      "Cyan",
+      "Blue",
+      "Purple",
+      "Red"
+    ]
   }
 ]
