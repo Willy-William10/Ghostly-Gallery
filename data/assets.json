@@ -29513,5 +29513,37 @@
       "Silver",
       "White"
     ]
+  },
+  {
+    "id": "730ce8ec-3956-47d1-9aef-eae3f4398804",
+    "title": "Pixel castle",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Pixel Art",
+    "style": "Pixel Art",
+    "state": "static",
+    "file": "assets/wallpapers/pixel-castle-730ce8ec.png",
+    "preview": "assets/wallpapers/pixel-castle-730ce8ec.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:09:33.6836667\u002B00:00",
+    "size": "12.9 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Pixel Art",
+      "Static",
+      "Catppuccin",
+      "Pixel castle"
+    ],
+    "colors": [
+      "Blue",
+      "Purple",
+      "Gray",
+      "Black"
+    ]
   }
 ]
