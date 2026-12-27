@@ -20176,5 +20176,37 @@
       "Gray",
       "Silver"
     ]
+  },
+  {
+    "id": "8b442744-be71-445f-812b-33940e695642",
+    "title": "Industrial Basement",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/industrial-basement-8b442744.jpg",
+    "preview": "assets/wallpapers/industrial-basement-8b442744.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:26:25.9164731\u002B00:00",
+    "size": "378 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Industrial Basement"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "Gray",
+      "Purple"
+    ]
   }
 ]
