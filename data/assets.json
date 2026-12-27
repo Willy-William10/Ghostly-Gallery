@@ -29801,5 +29801,36 @@
       "Gray",
       "Silver"
     ]
+  },
+  {
+    "id": "17baf1ef-b217-40ff-908f-d472197fe0da",
+    "title": "Touhou house",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/touhou-house-17baf1ef.jpg",
+    "preview": "assets/wallpapers/touhou-house-17baf1ef.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:10:50.8411088\u002B00:00",
+    "size": "134 KB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Catppuccin",
+      "Touhou house"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Gray",
+      "Green"
+    ]
   }
 ]
