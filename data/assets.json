@@ -27893,5 +27893,35 @@
       "Blue",
       "Silver"
     ]
+  },
+  {
+    "id": "a8950cc2-f9f6-410a-8a9f-93d87276452f",
+    "title": "South Pole Landscape",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/south-pole-landscape-a8950cc2.jpg",
+    "preview": "assets/wallpapers/south-pole-landscape-a8950cc2.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:02:22.3792551\u002B00:00",
+    "size": "110 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "South Pole Landscape"
+    ],
+    "colors": [
+      "Blue",
+      "Black"
+    ]
   }
 ]
