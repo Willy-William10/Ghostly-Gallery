@@ -30474,5 +30474,35 @@
       "White",
       "Pink"
     ]
+  },
+  {
+    "id": "6392bd52-a93b-4155-ac77-f2f0ddd162d4",
+    "title": "Anime Concert Under the Stars",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-concert-under-the-stars-6392bd52.png",
+    "preview": "assets/wallpapers/anime-concert-under-the-stars-6392bd52.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:16:16.0300354\u002B00:00",
+    "size": "5 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Concert Under the Stars"
+    ],
+    "colors": [
+      "Cyan",
+      "Black",
+      "Blue",
+      "Gray"
+    ]
   }
 ]
