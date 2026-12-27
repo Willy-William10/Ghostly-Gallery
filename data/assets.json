@@ -23031,5 +23031,35 @@
       "Cyan",
       "Teal"
     ]
+  },
+  {
+    "id": "7f0806d1-cb1f-4075-b861-b8dc0c97b9db",
+    "title": "Pixel planet",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Space",
+    "aesthetic": "Pixel Art",
+    "style": "Pixel Art",
+    "state": "static",
+    "file": "assets/wallpapers/pixel-planet-7f0806d1.png",
+    "preview": "assets/wallpapers/pixel-planet-7f0806d1.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:42:42.6424819\u002B00:00",
+    "size": "264 KB",
+    "tags": [
+      "Wallpaper",
+      "Space",
+      "Pixel Art",
+      "Static",
+      "Catppuccin",
+      "Pixel planet"
+    ],
+    "colors": [
+      "Blue",
+      "Black"
+    ]
   }
 ]
