@@ -33172,5 +33172,35 @@
       "Gray",
       "White"
     ]
+  },
+  {
+    "id": "bbc667e5-e3af-426a-9ae1-74881b5a67c7",
+    "title": "Anime Girl with a Cat Plush",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-girl-with-a-cat-plush-bbc667e5.png",
+    "preview": "assets/wallpapers/anime-girl-with-a-cat-plush-bbc667e5.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:32:36.9951303\u002B00:00",
+    "size": "4.4 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Girl with a Cat Plush"
+    ],
+    "colors": [
+      "Orange",
+      "Red",
+      "Yellow",
+      "White"
+    ]
   }
 ]
