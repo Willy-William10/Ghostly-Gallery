@@ -18214,5 +18214,37 @@
       "Silver",
       "Purple"
     ]
+  },
+  {
+    "id": "232ed6e2-5552-413a-862c-5247c00b142b",
+    "title": "Swirls",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/swirls-232ed6e2.jpg",
+    "preview": "assets/wallpapers/swirls-232ed6e2.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:19:13.8279791\u002B00:00",
+    "size": "1.2 MB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Swirls"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Cyan",
+      "Pink"
+    ]
   }
 ]
