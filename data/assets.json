@@ -34343,5 +34343,35 @@
       "Cyan",
       "White"
     ]
+  },
+  {
+    "id": "52a92102-fdfa-4cf8-919a-94bcf969b8d6",
+    "title": "Neon City Anime Friends",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/neon-city-anime-friends-52a92102.png",
+    "preview": "assets/wallpapers/neon-city-anime-friends-52a92102.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:40:53.4083945\u002B00:00",
+    "size": "8.2 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Neon City Anime Friends"
+    ],
+    "colors": [
+      "Red",
+      "Orange",
+      "Black",
+      "Blue"
+    ]
   }
 ]
