@@ -31853,5 +31853,35 @@
       "White",
       "Silver"
     ]
+  },
+  {
+    "id": "47b212b6-a28d-4ec1-97f6-538faf424e81",
+    "title": "Anime Girl Dancing",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/anime-girl-dancing-47b212b6.png",
+    "preview": "assets/wallpapers/anime-girl-dancing-47b212b6.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:24:39.7014711\u002B00:00",
+    "size": "4.2 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Anime Girl Dancing"
+    ],
+    "colors": [
+      "Orange",
+      "White",
+      "Gray",
+      "Purple"
+    ]
   }
 ]
