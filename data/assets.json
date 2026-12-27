@@ -34493,5 +34493,35 @@
       "Red",
       "Pink"
     ]
+  },
+  {
+    "id": "0e326370-4a15-4271-a32d-8c6381012024",
+    "title": "Snowy Anime Wanderer",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/snowy-anime-wanderer-0e326370.jpg",
+    "preview": "assets/wallpapers/snowy-anime-wanderer-0e326370.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:42:04.6699709\u002B00:00",
+    "size": "3.8 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Snowy Anime Wanderer"
+    ],
+    "colors": [
+      "White",
+      "Gray",
+      "Silver",
+      "Black"
+    ]
   }
 ]
