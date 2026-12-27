@@ -22267,5 +22267,37 @@
       "Red",
       "Purple"
     ]
+  },
+  {
+    "id": "4468bd11-c1c1-4879-8bc5-a0c92ddf94bb",
+    "title": "Purple Horizon",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/purple-horizon-4468bd11.jpg",
+    "preview": "assets/wallpapers/purple-horizon-4468bd11.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:38:52.0893894\u002B00:00",
+    "size": "267 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Purple Horizon"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "White",
+      "Pink"
+    ]
   }
 ]
