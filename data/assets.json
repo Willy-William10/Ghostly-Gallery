@@ -29481,5 +29481,37 @@
       "Gray",
       "Cyan"
     ]
+  },
+  {
+    "id": "38a04d15-fbb4-441a-ad81-2550a669962a",
+    "title": "Pixel alley",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Pixel Art",
+    "style": "Pixel Art",
+    "state": "static",
+    "file": "assets/wallpapers/pixel-alley-38a04d15.png",
+    "preview": "assets/wallpapers/pixel-alley-38a04d15.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:09:06.1169723\u002B00:00",
+    "size": "1.5 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Pixel Art",
+      "Static",
+      "Catppuccin",
+      "Pixel alley"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Silver",
+      "White"
+    ]
   }
 ]
