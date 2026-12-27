@@ -34643,5 +34643,35 @@
       "Blue",
       "Cyan"
     ]
+  },
+  {
+    "id": "c0e15c3a-e44f-4164-b3d0-d9b1be75397c",
+    "title": "Three Anime Friends Together",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/three-anime-friends-together-c0e15c3a.png",
+    "preview": "assets/wallpapers/three-anime-friends-together-c0e15c3a.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:43:03.8459755\u002B00:00",
+    "size": "3.9 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Three Anime Friends Together"
+    ],
+    "colors": [
+      "White",
+      "Pink",
+      "Red",
+      "Orange"
+    ]
   }
 ]
