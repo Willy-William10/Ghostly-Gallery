@@ -22903,5 +22903,37 @@
       "Purple",
       "Black"
     ]
+  },
+  {
+    "id": "2401e1ba-bbd0-4806-bb53-7adc2298d8fa",
+    "title": "Pixel castle",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Pixel Art",
+    "style": "Pixel Art",
+    "state": "static",
+    "file": "assets/wallpapers/pixel-castle-2401e1ba.png",
+    "preview": "assets/wallpapers/pixel-castle-2401e1ba.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:42:08.8650116\u002B00:00",
+    "size": "12.9 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Pixel Art",
+      "Static",
+      "Catppuccin",
+      "Pixel castle"
+    ],
+    "colors": [
+      "Blue",
+      "Purple",
+      "Gray",
+      "Black"
+    ]
   }
 ]
