@@ -29609,5 +29609,37 @@
       "Purple",
       "Gray"
     ]
+  },
+  {
+    "id": "93ae1dd1-2e8a-46ac-8f7f-5234196c2aa0",
+    "title": "Red city",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/red-city-93ae1dd1.png",
+    "preview": "assets/wallpapers/red-city-93ae1dd1.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:10:01.2051675\u002B00:00",
+    "size": "3.7 MB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Red city"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "Gray",
+      "Purple"
+    ]
   }
 ]
