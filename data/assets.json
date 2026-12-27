@@ -34134,5 +34134,35 @@
       "Orange",
       "Silver"
     ]
+  },
+  {
+    "id": "4e73ee7f-812c-4757-b427-e83671088a82",
+    "title": "Girl Watching the Stars",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/girl-watching-the-stars-4e73ee7f.png",
+    "preview": "assets/wallpapers/girl-watching-the-stars-4e73ee7f.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:39:11.1675243\u002B00:00",
+    "size": "16.9 MB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Girl Watching the Stars"
+    ],
+    "colors": [
+      "Blue",
+      "Cyan",
+      "Black",
+      "Gray"
+    ]
   }
 ]
