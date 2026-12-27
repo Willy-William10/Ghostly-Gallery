@@ -19415,5 +19415,36 @@
       "Black",
       "White"
     ]
+  },
+  {
+    "id": "04a31b27-e377-4ac5-9bd1-eb9a770ac95d",
+    "title": "My neighbor totoro sunflowers",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/my-neighbor-totoro-sunflowers-04a31b27.png",
+    "preview": "assets/wallpapers/my-neighbor-totoro-sunflowers-04a31b27.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:23:23.8541310\u002B00:00",
+    "size": "834 KB",
+    "tags": [
+      "Wallpaper",
+      "Anime",
+      "Static",
+      "Catppuccin",
+      "My neighbor totoro sunflowers"
+    ],
+    "colors": [
+      "Blue",
+      "White",
+      "Gray",
+      "Orange"
+    ]
   }
 ]
