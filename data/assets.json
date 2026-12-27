@@ -20873,5 +20873,37 @@
       "Red",
       "Gray"
     ]
+  },
+  {
+    "id": "306d892a-c5ea-46a9-adbb-d0ef990dabf3",
+    "title": "Rocket Launch",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Space",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/rocket-launch-306d892a.jpg",
+    "preview": "assets/wallpapers/rocket-launch-306d892a.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:32:44.3665288\u002B00:00",
+    "size": "264 KB",
+    "tags": [
+      "Wallpaper",
+      "Space",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Rocket Launch"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Purple",
+      "Gray"
+    ]
   }
 ]
