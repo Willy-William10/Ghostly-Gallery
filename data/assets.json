@@ -24709,5 +24709,37 @@
       "White",
       "Red"
     ]
+  },
+  {
+    "id": "89e8385f-3b0a-41f1-8fab-9ec7b4e63bfa",
+    "title": "Greenbus",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/greenbus-89e8385f.jpg",
+    "preview": "assets/wallpapers/greenbus-89e8385f.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:50:37.6623626\u002B00:00",
+    "size": "1.5 MB",
+    "tags": [
+      "Wallpaper",
+      "Art",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Greenbus"
+    ],
+    "colors": [
+      "Blue",
+      "Gray",
+      "Silver",
+      "Cyan"
+    ]
   }
 ]
