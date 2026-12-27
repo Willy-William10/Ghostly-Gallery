@@ -18752,5 +18752,37 @@
       "Orange",
       "Silver"
     ]
+  },
+  {
+    "id": "a2c1edfe-45c9-4a87-9f2b-2f5f4319c9a5",
+    "title": "Fox",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/fox-a2c1edfe.png",
+    "preview": "assets/wallpapers/fox-a2c1edfe.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:21:11.9506206\u002B00:00",
+    "size": "324 KB",
+    "tags": [
+      "Wallpaper",
+      "Animals",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Fox"
+    ],
+    "colors": [
+      "Blue",
+      "Red",
+      "Gray",
+      "Pink"
+    ]
   }
 ]
