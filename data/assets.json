@@ -25595,5 +25595,37 @@
       "Black",
       "Blue"
     ]
+  },
+  {
+    "id": "8cd5b7c1-eced-4365-b2f4-49e7a28541d6",
+    "title": "City at Day s End",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/city-at-day-s-end-8cd5b7c1.jpg",
+    "preview": "assets/wallpapers/city-at-day-s-end-8cd5b7c1.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:54:45.1333756\u002B00:00",
+    "size": "161 KB",
+    "tags": [
+      "Wallpaper",
+      "Architecture",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "City at Day s End"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "Red",
+      "Purple"
+    ]
   }
 ]
