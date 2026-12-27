@@ -17587,5 +17587,36 @@
       "Cyan",
       "Orange"
     ]
+  },
+  {
+    "id": "c8e4c033-30c0-4e8d-944f-c2a92c582c96",
+    "title": "Clean Mountain Landscape",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/clean-mountain-landscape-c8e4c033.jpg",
+    "preview": "assets/wallpapers/clean-mountain-landscape-c8e4c033.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T17:16:47.7867899\u002B00:00",
+    "size": "883 KB",
+    "tags": [
+      "Wallpaper",
+      "Landscapes",
+      "Illustration",
+      "Static",
+      "Clean Mountain Landscape"
+    ],
+    "colors": [
+      "Blue",
+      "Black",
+      "Purple",
+      "Gray"
+    ]
   }
 ]
