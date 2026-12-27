@@ -27573,5 +27573,37 @@
       "Purple",
       "Pink"
     ]
+  },
+  {
+    "id": "885d853b-f2ea-4a28-97c0-6c78cec85725",
+    "title": "Racing Pit Stop",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Sports",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/racing-pit-stop-885d853b.png",
+    "preview": "assets/wallpapers/racing-pit-stop-885d853b.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-27T18:01:26.2768174\u002B00:00",
+    "size": "8.7 MB",
+    "tags": [
+      "Wallpaper",
+      "Sports",
+      "Illustration",
+      "Static",
+      "Catppuccin",
+      "Racing Pit Stop"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "Purple",
+      "Black"
+    ]
   }
 ]
