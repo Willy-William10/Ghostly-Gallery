@@ -36894,5 +36894,34 @@
       "Silver",
       "Gray"
     ]
+  },
+  {
+    "id": "8dac6539-3389-4ee2-8141-3181cddcbf25",
+    "title": "Green Landscape Wallpaper 05",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Retro",
+    "style": "Retro",
+    "state": "static",
+    "file": "assets/wallpapers/green-landscape-wallpaper-05-8dac6539.png",
+    "preview": "assets/wallpapers/green-landscape-wallpaper-05-8dac6539.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:50:19.1449043\u002B00:00",
+    "size": "2.7 MB",
+    "tags": [
+      "Landscapes",
+      "Retro",
+      "Green tones",
+      "Brown accents"
+    ],
+    "colors": [
+      "Green",
+      "Brown",
+      "Gray"
+    ]
   }
 ]
