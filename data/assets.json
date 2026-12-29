@@ -39939,5 +39939,34 @@
       "Green",
       "Gray"
     ]
+  },
+  {
+    "id": "2b56fa14-fe66-44c9-9475-15a032bfc86a",
+    "title": "Green Art Wallpaper 08",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/green-art-wallpaper-08-2b56fa14.jpg",
+    "preview": "assets/wallpapers/green-art-wallpaper-08-2b56fa14.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:08:34.3671403\u002B00:00",
+    "size": "1.2 MB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Green tones",
+      "Black accents"
+    ],
+    "colors": [
+      "Green",
+      "Black",
+      "Gray"
+    ]
   }
 ]
