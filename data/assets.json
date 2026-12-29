@@ -38438,5 +38438,34 @@
     "colors": [
       "Silver"
     ]
+  },
+  {
+    "id": "181190a2-c901-4a2a-bb3f-fa0920221ce2",
+    "title": "A House On Stilts On A Lake",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/a-house-on-stilts-on-a-lake-181190a2.jpg",
+    "preview": "assets/wallpapers/a-house-on-stilts-on-a-lake-181190a2.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:57:58.7916029\u002B00:00",
+    "size": "2.1 MB",
+    "tags": [
+      "Architecture",
+      "Photography",
+      "Gray tones",
+      "Brown accents"
+    ],
+    "colors": [
+      "Gray",
+      "Brown",
+      "Silver"
+    ]
   }
 ]
