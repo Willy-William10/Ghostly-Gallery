@@ -38808,5 +38808,33 @@
       "Brown",
       "Gray"
     ]
+  },
+  {
+    "id": "f5f61c77-fe9d-48ae-9d36-dfd2f14de031",
+    "title": "Black Art Wallpaper 09",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/black-art-wallpaper-09-f5f61c77.png",
+    "preview": "assets/wallpapers/black-art-wallpaper-09-f5f61c77.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:00:26.4334096\u002B00:00",
+    "size": "319 KB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Black tones",
+      "Gray accents"
+    ],
+    "colors": [
+      "Black",
+      "Gray"
+    ]
   }
 ]
