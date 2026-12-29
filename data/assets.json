@@ -39742,5 +39742,34 @@
       "Brown",
       "Yellow"
     ]
+  },
+  {
+    "id": "28899b3b-381d-48c6-8608-7469d07e202d",
+    "title": "Gray Art Wallpaper 01",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/gray-art-wallpaper-01-28899b3b.jpg",
+    "preview": "assets/wallpapers/gray-art-wallpaper-01-28899b3b.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:07:20.6730802\u002B00:00",
+    "size": "7.8 MB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Gray tones",
+      "Silver accents"
+    ],
+    "colors": [
+      "Gray",
+      "Silver",
+      "Green"
+    ]
   }
 ]
