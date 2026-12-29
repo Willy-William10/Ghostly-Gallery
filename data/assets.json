@@ -40472,5 +40472,34 @@
       "Black",
       "Brown"
     ]
+  },
+  {
+    "id": "6db87a18-ea67-4e05-b577-ca8741a580d2",
+    "title": "Black White Lighthouse Painting",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/black-white-lighthouse-painting-6db87a18.jpg",
+    "preview": "assets/wallpapers/black-white-lighthouse-painting-6db87a18.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:13:56.3611479\u002B00:00",
+    "size": "2.3 MB",
+    "tags": [
+      "Architecture",
+      "Photography",
+      "Black tones",
+      "Silver accents"
+    ],
+    "colors": [
+      "Black",
+      "Silver",
+      "Green"
+    ]
   }
 ]
