@@ -36265,5 +36265,34 @@
     "colors": [
       "Beige"
     ]
+  },
+  {
+    "id": "ed3f3ab8-ccc7-4959-97eb-fdf66fd14891",
+    "title": "Coffee Green",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Music",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/coffee-green-ed3f3ab8.jpg",
+    "preview": "assets/wallpapers/coffee-green-ed3f3ab8.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:45:37.6252751\u002B00:00",
+    "size": "2 MB",
+    "tags": [
+      "Music",
+      "Illustration",
+      "Black tones",
+      "Brown accents"
+    ],
+    "colors": [
+      "Black",
+      "Brown",
+      "Gray"
+    ]
   }
 ]
