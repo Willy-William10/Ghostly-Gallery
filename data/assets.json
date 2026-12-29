@@ -40671,5 +40671,32 @@
       "Gray",
       "Black"
     ]
+  },
+  {
+    "id": "9c434d42-ee46-43fc-b70f-879c5665830a",
+    "title": "Eyes Vagabond",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/eyes-vagabond-9c434d42.jpg",
+    "preview": "assets/wallpapers/eyes-vagabond-9c434d42.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:15:22.8593671\u002B00:00",
+    "size": "2.2 MB",
+    "tags": [
+      "Anime",
+      "Brown tones",
+      "Black accents"
+    ],
+    "colors": [
+      "Brown",
+      "Black"
+    ]
   }
 ]
