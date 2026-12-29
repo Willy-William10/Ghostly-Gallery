@@ -40984,5 +40984,33 @@
       "Black",
       "Brown"
     ]
+  },
+  {
+    "id": "3befa823-53dd-4f5e-87e4-0a30f6d1e05d",
+    "title": "Path Nature",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Nature",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/path-nature-3befa823.jpg",
+    "preview": "assets/wallpapers/path-nature-3befa823.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:17:22.6483658\u002B00:00",
+    "size": "440 KB",
+    "tags": [
+      "Nature",
+      "Photography",
+      "Brown tones",
+      "Black accents"
+    ],
+    "colors": [
+      "Brown",
+      "Black"
+    ]
   }
 ]
