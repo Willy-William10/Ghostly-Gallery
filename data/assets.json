@@ -39714,5 +39714,33 @@
       "Green",
       "Gray"
     ]
+  },
+  {
+    "id": "ac82c69f-18d5-40de-9aad-215fb5636e9a",
+    "title": "Girl Sleeping Yellow Cat",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/girl-sleeping-yellow-cat-ac82c69f.jpg",
+    "preview": "assets/wallpapers/girl-sleeping-yellow-cat-ac82c69f.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:06:52.0376336\u002B00:00",
+    "size": "2.1 MB",
+    "tags": [
+      "Anime",
+      "Green tones",
+      "Brown accents"
+    ],
+    "colors": [
+      "Green",
+      "Brown",
+      "Yellow"
+    ]
   }
 ]
