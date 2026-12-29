@@ -37496,5 +37496,34 @@
       "Brown",
       "Gray"
     ]
+  },
+  {
+    "id": "8e5eccf0-5ed0-445f-9cdb-b474b659a978",
+    "title": "Oranges",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/oranges-8e5eccf0.jpg",
+    "preview": "assets/wallpapers/oranges-8e5eccf0.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:53:05.8315869\u002B00:00",
+    "size": "579 KB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Yellow tones",
+      "Black accents"
+    ],
+    "colors": [
+      "Yellow",
+      "Black",
+      "Brown"
+    ]
   }
 ]
