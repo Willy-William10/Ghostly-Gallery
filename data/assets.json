@@ -38865,5 +38865,34 @@
       "Silver",
       "Teal"
     ]
+  },
+  {
+    "id": "6d5024ab-8449-4498-8c8b-43a6072f9708",
+    "title": "Black Illustrated Scene 01",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Cartoons",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/black-illustrated-scene-01-6d5024ab.png",
+    "preview": "assets/wallpapers/black-illustrated-scene-01-6d5024ab.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:01:10.6605631\u002B00:00",
+    "size": "14.7 MB",
+    "tags": [
+      "Cartoons",
+      "Illustration",
+      "Black tones",
+      "Brown accents"
+    ],
+    "colors": [
+      "Black",
+      "Brown",
+      "Silver"
+    ]
   }
 ]
