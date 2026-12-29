@@ -38040,5 +38040,34 @@
       "Brown",
       "Gray"
     ]
+  },
+  {
+    "id": "ebd8ae30-ef45-4f30-ac01-bc636b6b56fb",
+    "title": "Teal Art Wallpaper 07",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/teal-art-wallpaper-07-ebd8ae30.png",
+    "preview": "assets/wallpapers/teal-art-wallpaper-07-ebd8ae30.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:55:53.6624419\u002B00:00",
+    "size": "2.6 MB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Teal tones",
+      "Green accents"
+    ],
+    "colors": [
+      "Teal",
+      "Green",
+      "Gray"
+    ]
   }
 ]
