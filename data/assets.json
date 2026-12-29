@@ -36979,5 +36979,34 @@
       "Black",
       "Gray"
     ]
+  },
+  {
+    "id": "55ebf3be-3362-4abe-a531-8f51a0575040",
+    "title": "Hazy Forest",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Nature",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/hazy-forest-55ebf3be.jpg",
+    "preview": "assets/wallpapers/hazy-forest-55ebf3be.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:50:43.5986928\u002B00:00",
+    "size": "923 KB",
+    "tags": [
+      "Nature",
+      "Photography",
+      "White tones",
+      "Silver accents"
+    ],
+    "colors": [
+      "White",
+      "Silver",
+      "Brown"
+    ]
   }
 ]
