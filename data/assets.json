@@ -38894,5 +38894,34 @@
       "Brown",
       "Silver"
     ]
+  },
+  {
+    "id": "cec903ef-07db-44d8-962c-ece452ffb4f7",
+    "title": "Black Landscape Wallpaper 03",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/black-landscape-wallpaper-03-cec903ef.jpg",
+    "preview": "assets/wallpapers/black-landscape-wallpaper-03-cec903ef.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:01:22.3523158\u002B00:00",
+    "size": "294 KB",
+    "tags": [
+      "Landscapes",
+      "Photography",
+      "Black tones",
+      "Teal accents"
+    ],
+    "colors": [
+      "Black",
+      "Teal",
+      "Blue"
+    ]
   }
 ]
