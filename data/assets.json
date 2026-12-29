@@ -39603,5 +39603,32 @@
       "Green",
       "Silver"
     ]
+  },
+  {
+    "id": "571a1277-9c9d-49bd-9bdd-c8cbb033fac4",
+    "title": "Girl 2",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/girl-2-571a1277.jpg",
+    "preview": "assets/wallpapers/girl-2-571a1277.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:06:05.0879129\u002B00:00",
+    "size": "1.5 MB",
+    "tags": [
+      "Anime",
+      "Black tones",
+      "Brown accents"
+    ],
+    "colors": [
+      "Black",
+      "Brown"
+    ]
   }
 ]
