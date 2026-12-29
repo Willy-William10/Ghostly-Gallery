@@ -36408,5 +36408,34 @@
       "Black",
       "Gray"
     ]
+  },
+  {
+    "id": "a6047f52-9c00-496e-ae30-76b468a5cf88",
+    "title": "Gojira",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/gojira-a6047f52.jpg",
+    "preview": "assets/wallpapers/gojira-a6047f52.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:47:26.3121598\u002B00:00",
+    "size": "6.1 MB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Beige tones",
+      "White accents"
+    ],
+    "colors": [
+      "Beige",
+      "White",
+      "Silver"
+    ]
   }
 ]
