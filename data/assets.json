@@ -35533,5 +35533,34 @@
       "Beige",
       "Gray"
     ]
+  },
+  {
+    "id": "2450d128-620c-45ce-8ff9-e797529ec6b1",
+    "title": "Beige Art Wallpaper 04",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/beige-art-wallpaper-04-2450d128.png",
+    "preview": "assets/wallpapers/beige-art-wallpaper-04-2450d128.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:38:56.6467501\u002B00:00",
+    "size": "9.6 MB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Beige tones",
+      "Black accents"
+    ],
+    "colors": [
+      "Beige",
+      "Black",
+      "Gray"
+    ]
   }
 ]
