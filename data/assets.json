@@ -36580,5 +36580,33 @@
       "Teal",
       "Silver"
     ]
+  },
+  {
+    "id": "e6b0018f-a15c-4e1b-9760-4db2bd5f5553",
+    "title": "Gray Retro Graphic 11",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Retro",
+    "aesthetic": "Retro",
+    "style": "Retro",
+    "state": "static",
+    "file": "assets/wallpapers/gray-retro-graphic-11-e6b0018f.png",
+    "preview": "assets/wallpapers/gray-retro-graphic-11-e6b0018f.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:48:20.8525133\u002B00:00",
+    "size": "4 MB",
+    "tags": [
+      "Retro",
+      "Gray tones",
+      "Brown accents"
+    ],
+    "colors": [
+      "Gray",
+      "Brown",
+      "Silver"
+    ]
   }
 ]
