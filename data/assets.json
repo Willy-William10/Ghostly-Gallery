@@ -36636,5 +36636,33 @@
       "Brown",
       "Black"
     ]
+  },
+  {
+    "id": "13d1a201-44de-4ab0-a01e-96139ae4d108",
+    "title": "Green Anime Scene 03",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/green-anime-scene-03-13d1a201.jpg",
+    "preview": "assets/wallpapers/green-anime-scene-03-13d1a201.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:48:40.2646429\u002B00:00",
+    "size": "1 MB",
+    "tags": [
+      "Anime",
+      "Green tones",
+      "Silver accents"
+    ],
+    "colors": [
+      "Green",
+      "Silver",
+      "Black"
+    ]
   }
 ]
