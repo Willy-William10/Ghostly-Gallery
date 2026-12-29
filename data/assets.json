@@ -39375,5 +39375,34 @@
       "Green",
       "Gray"
     ]
+  },
+  {
+    "id": "417280e6-fb74-46ee-92ba-64cffcfeda37",
+    "title": "Cloud",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/cloud-417280e6.jpg",
+    "preview": "assets/wallpapers/cloud-417280e6.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:04:27.6003991\u002B00:00",
+    "size": "1.7 MB",
+    "tags": [
+      "Landscapes",
+      "Photography",
+      "Black tones",
+      "Cyan accents"
+    ],
+    "colors": [
+      "Black",
+      "Cyan",
+      "Silver"
+    ]
   }
 ]
