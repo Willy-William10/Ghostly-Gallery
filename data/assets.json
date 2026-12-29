@@ -38779,5 +38779,34 @@
       "Brown",
       "Gray"
     ]
+  },
+  {
+    "id": "3af8f3a5-360b-49b1-863a-c370102e7dd0",
+    "title": "Black Art Wallpaper 06",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/black-art-wallpaper-06-3af8f3a5.png",
+    "preview": "assets/wallpapers/black-art-wallpaper-06-3af8f3a5.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:00:15.0274935\u002B00:00",
+    "size": "3.3 MB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Black tones",
+      "Brown accents"
+    ],
+    "colors": [
+      "Black",
+      "Brown",
+      "Gray"
+    ]
   }
 ]
