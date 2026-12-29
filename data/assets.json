@@ -39968,5 +39968,34 @@
       "Black",
       "Gray"
     ]
+  },
+  {
+    "id": "fb34f095-4739-4f84-8c8d-69f66a40f8e6",
+    "title": "Green Field House Blue Sky",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/green-field-house-blue-sky-fb34f095.jpg",
+    "preview": "assets/wallpapers/green-field-house-blue-sky-fb34f095.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:08:49.8515864\u002B00:00",
+    "size": "1.4 MB",
+    "tags": [
+      "Architecture",
+      "Photography",
+      "Cyan tones",
+      "Green accents"
+    ],
+    "colors": [
+      "Cyan",
+      "Green",
+      "Gray"
+    ]
   }
 ]
