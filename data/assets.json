@@ -39686,5 +39686,33 @@
       "Black",
       "Brown"
     ]
+  },
+  {
+    "id": "23abe81a-ff2a-40a6-ad50-a995138ed9dd",
+    "title": "Girl Holding Sun Flower",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/girl-holding-sun-flower-23abe81a.jpg",
+    "preview": "assets/wallpapers/girl-holding-sun-flower-23abe81a.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:06:41.1632535\u002B00:00",
+    "size": "2.7 MB",
+    "tags": [
+      "Anime",
+      "Black tones",
+      "Green accents"
+    ],
+    "colors": [
+      "Black",
+      "Green",
+      "Gray"
+    ]
   }
 ]
