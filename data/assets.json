@@ -37696,5 +37696,34 @@
       "Brown",
       "Purple"
     ]
+  },
+  {
+    "id": "7f6f78c0-9de2-4a2f-a885-6a4e14f641ae",
+    "title": "Psychedelic Image (6)",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Abstract",
+    "aesthetic": "Geometric",
+    "style": "Geometric",
+    "state": "static",
+    "file": "assets/wallpapers/psychedelic-image-6-7f6f78c0.jpg",
+    "preview": "assets/wallpapers/psychedelic-image-6-7f6f78c0.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:54:09.3128123\u002B00:00",
+    "size": "6.7 MB",
+    "tags": [
+      "Abstract",
+      "Geometric",
+      "Black tones",
+      "Green accents"
+    ],
+    "colors": [
+      "Black",
+      "Green",
+      "Gray"
+    ]
   }
 ]
