@@ -38721,5 +38721,34 @@
       "Silver",
       "Brown"
     ]
+  },
+  {
+    "id": "7b45863e-a62b-44fa-9901-7ac6510a1e86",
+    "title": "Black Art Wallpaper 04",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/black-art-wallpaper-04-7b45863e.png",
+    "preview": "assets/wallpapers/black-art-wallpaper-04-7b45863e.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:59:44.8018097\u002B00:00",
+    "size": "1.5 MB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Black tones",
+      "Green accents"
+    ],
+    "colors": [
+      "Black",
+      "Green",
+      "Gray"
+    ]
   }
 ]
