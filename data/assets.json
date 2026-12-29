@@ -37267,5 +37267,33 @@
       "Brown",
       "Silver"
     ]
+  },
+  {
+    "id": "65f86e5a-040d-4ad7-b08a-fce78a45aefa",
+    "title": "Leaves 2",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Nature",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/leaves-2-65f86e5a.jpg",
+    "preview": "assets/wallpapers/leaves-2-65f86e5a.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:52:06.9845100\u002B00:00",
+    "size": "159 KB",
+    "tags": [
+      "Nature",
+      "Photography",
+      "Black tones",
+      "Green accents"
+    ],
+    "colors": [
+      "Black",
+      "Green"
+    ]
   }
 ]
