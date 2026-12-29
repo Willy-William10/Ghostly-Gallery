@@ -39174,5 +39174,33 @@
       "Blue",
       "Black"
     ]
+  },
+  {
+    "id": "ef1176c0-5a19-4736-8c26-9def382464a1",
+    "title": "Board",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/board-ef1176c0.jpg",
+    "preview": "assets/wallpapers/board-ef1176c0.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:03:16.5137159\u002B00:00",
+    "size": "10.5 MB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Black tones",
+      "Brown accents"
+    ],
+    "colors": [
+      "Black",
+      "Brown"
+    ]
   }
 ]
