@@ -35619,5 +35619,33 @@
       "Black",
       "Brown"
     ]
+  },
+  {
+    "id": "8bbc427b-f2c2-4f61-8944-fe34f9507557",
+    "title": "Black Anime Scene 01",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/black-anime-scene-01-8bbc427b.jpg",
+    "preview": "assets/wallpapers/black-anime-scene-01-8bbc427b.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:39:25.9169594\u002B00:00",
+    "size": "673 KB",
+    "tags": [
+      "Anime",
+      "Black tones",
+      "Green accents"
+    ],
+    "colors": [
+      "Black",
+      "Green",
+      "Gray"
+    ]
   }
 ]
