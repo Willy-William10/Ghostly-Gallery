@@ -37180,5 +37180,34 @@
       "Black",
       "Brown"
     ]
+  },
+  {
+    "id": "469cc5c1-86be-4a74-9b1f-dbb1ad266718",
+    "title": "Japan Image (14)",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/japan-image-14-469cc5c1.jpg",
+    "preview": "assets/wallpapers/japan-image-14-469cc5c1.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:51:34.8934754\u002B00:00",
+    "size": "619 KB",
+    "tags": [
+      "Art",
+      "Photography",
+      "Black tones",
+      "Brown accents"
+    ],
+    "colors": [
+      "Black",
+      "Brown",
+      "Gray"
+    ]
   }
 ]
