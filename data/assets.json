@@ -40166,5 +40166,33 @@
       "Black",
       "Brown"
     ]
+  },
+  {
+    "id": "35c366aa-b18b-4879-8535-f73e39a76bd6",
+    "title": "Teal Art Wallpaper 07",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/teal-art-wallpaper-07-35c366aa.png",
+    "preview": "assets/wallpapers/teal-art-wallpaper-07-35c366aa.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:10:44.6921232\u002B00:00",
+    "size": "1.5 MB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Teal tones",
+      "Gray accents"
+    ],
+    "colors": [
+      "Teal",
+      "Gray"
+    ]
   }
 ]
