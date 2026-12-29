@@ -36068,5 +36068,34 @@
       "Gray",
       "Silver"
     ]
+  },
+  {
+    "id": "b7b0e444-aced-4823-97a9-68c181b2d7a4",
+    "title": "Brown Art Wallpaper 01",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/brown-art-wallpaper-01-b7b0e444.jpg",
+    "preview": "assets/wallpapers/brown-art-wallpaper-01-b7b0e444.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:44:04.7898729\u002B00:00",
+    "size": "602 KB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Brown tones",
+      "Gray accents"
+    ],
+    "colors": [
+      "Brown",
+      "Gray",
+      "Beige"
+    ]
   }
 ]
