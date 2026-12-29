@@ -35704,5 +35704,33 @@
       "Gray",
       "Green"
     ]
+  },
+  {
+    "id": "380edf4f-7f4c-4544-9129-f59b031320fa",
+    "title": "Black Art Wallpaper 02",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/black-art-wallpaper-02-380edf4f.png",
+    "preview": "assets/wallpapers/black-art-wallpaper-02-380edf4f.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:40:16.1164836\u002B00:00",
+    "size": "215 KB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Black tones",
+      "Green accents"
+    ],
+    "colors": [
+      "Black",
+      "Green"
+    ]
   }
 ]
