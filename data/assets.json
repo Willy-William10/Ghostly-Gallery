@@ -40698,5 +40698,34 @@
       "Brown",
       "Black"
     ]
+  },
+  {
+    "id": "2cea75bd-6ab9-48de-ae98-12d78a1288b7",
+    "title": "Fd3S Nature",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Nature",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/fd3s-nature-2cea75bd.jpg",
+    "preview": "assets/wallpapers/fd3s-nature-2cea75bd.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:15:30.1895301\u002B00:00",
+    "size": "1.3 MB",
+    "tags": [
+      "Nature",
+      "Photography",
+      "Lime tones",
+      "Black accents"
+    ],
+    "colors": [
+      "Lime",
+      "Black",
+      "Brown"
+    ]
   }
 ]
