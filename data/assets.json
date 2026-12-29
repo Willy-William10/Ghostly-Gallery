@@ -39404,5 +39404,34 @@
       "Cyan",
       "Silver"
     ]
+  },
+  {
+    "id": "6a075800-fb9a-47e7-9c91-640b7f7e5dcb",
+    "title": "Console",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Gaming",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/console-6a075800.jpg",
+    "preview": "assets/wallpapers/console-6a075800.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:04:35.1540235\u002B00:00",
+    "size": "1.4 MB",
+    "tags": [
+      "Gaming",
+      "Illustration",
+      "Orange tones",
+      "Red accents"
+    ],
+    "colors": [
+      "Orange",
+      "Red",
+      "Silver"
+    ]
   }
 ]
