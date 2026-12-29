@@ -40138,5 +40138,33 @@
       "Green",
       "Purple"
     ]
+  },
+  {
+    "id": "58fa6871-52a0-45a1-9ca3-32287d6bfd54",
+    "title": "Staircase",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/staircase-58fa6871.jpg",
+    "preview": "assets/wallpapers/staircase-58fa6871.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:10:30.6823518\u002B00:00",
+    "size": "3 MB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Black tones",
+      "Brown accents"
+    ],
+    "colors": [
+      "Black",
+      "Brown"
+    ]
   }
 ]
