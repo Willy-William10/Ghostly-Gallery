@@ -39346,5 +39346,34 @@
       "Black",
       "Gray"
     ]
+  },
+  {
+    "id": "9ac6c1d3-f5fc-4ef6-b650-de32103b0c03",
+    "title": "Brown Landscape Wallpaper 04",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Retro",
+    "style": "Retro",
+    "state": "static",
+    "file": "assets/wallpapers/brown-landscape-wallpaper-04-9ac6c1d3.png",
+    "preview": "assets/wallpapers/brown-landscape-wallpaper-04-9ac6c1d3.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:04:17.6030122\u002B00:00",
+    "size": "861 KB",
+    "tags": [
+      "Landscapes",
+      "Retro",
+      "Brown tones",
+      "Green accents"
+    ],
+    "colors": [
+      "Brown",
+      "Green",
+      "Gray"
+    ]
   }
 ]
