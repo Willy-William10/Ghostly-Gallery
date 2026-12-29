@@ -35901,5 +35901,33 @@
       "Gray",
       "Brown"
     ]
+  },
+  {
+    "id": "57d4a11d-2c75-4799-aa79-b497b984fd28",
+    "title": "Black Retro Graphic 08",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Retro",
+    "aesthetic": "Retro",
+    "style": "Retro",
+    "state": "static",
+    "file": "assets/wallpapers/black-retro-graphic-08-57d4a11d.png",
+    "preview": "assets/wallpapers/black-retro-graphic-08-57d4a11d.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:41:30.5398364\u002B00:00",
+    "size": "1.7 MB",
+    "tags": [
+      "Retro",
+      "Black tones",
+      "Brown accents"
+    ],
+    "colors": [
+      "Black",
+      "Brown",
+      "Gray"
+    ]
   }
 ]
