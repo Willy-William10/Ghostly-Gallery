@@ -41153,5 +41153,34 @@
       "Green",
       "Gray"
     ]
+  },
+  {
+    "id": "74429356-8a91-4bdf-a020-048de144a9ca",
+    "title": "Road Nature",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Nature",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/road-nature-74429356.jpg",
+    "preview": "assets/wallpapers/road-nature-74429356.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:18:37.1874742\u002B00:00",
+    "size": "396 KB",
+    "tags": [
+      "Nature",
+      "Photography",
+      "Brown tones",
+      "Black accents"
+    ],
+    "colors": [
+      "Brown",
+      "Black",
+      "Beige"
+    ]
   }
 ]
