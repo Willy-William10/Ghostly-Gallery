@@ -41096,5 +41096,33 @@
       "Black",
       "Brown"
     ]
+  },
+  {
+    "id": "58bde3f9-100c-4691-9b19-06160c2e321a",
+    "title": "Red Haired Girl Another One",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/red-haired-girl-another-one-58bde3f9.jpg",
+    "preview": "assets/wallpapers/red-haired-girl-another-one-58bde3f9.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:18:22.1395111\u002B00:00",
+    "size": "7.1 MB",
+    "tags": [
+      "Anime",
+      "Black tones",
+      "Brown accents"
+    ],
+    "colors": [
+      "Black",
+      "Brown",
+      "Olive"
+    ]
   }
 ]
