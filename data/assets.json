@@ -37438,5 +37438,34 @@
       "Black",
       "Gray"
     ]
+  },
+  {
+    "id": "a64eb41a-5772-4080-bcc8-783eee294700",
+    "title": "More Coffee",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Music",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/more-coffee-a64eb41a.jpg",
+    "preview": "assets/wallpapers/more-coffee-a64eb41a.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:52:51.4951818\u002B00:00",
+    "size": "1.7 MB",
+    "tags": [
+      "Music",
+      "Illustration",
+      "Black tones",
+      "Brown accents"
+    ],
+    "colors": [
+      "Black",
+      "Brown",
+      "Silver"
+    ]
   }
 ]
