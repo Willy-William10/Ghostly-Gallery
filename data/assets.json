@@ -37783,5 +37783,33 @@
       "Pink",
       "Silver"
     ]
+  },
+  {
+    "id": "273e0dd1-4610-48de-bed3-94c055547b84",
+    "title": "Purple Retro Graphic 16",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Retro",
+    "aesthetic": "Retro",
+    "style": "Retro",
+    "state": "static",
+    "file": "assets/wallpapers/purple-retro-graphic-16-273e0dd1.png",
+    "preview": "assets/wallpapers/purple-retro-graphic-16-273e0dd1.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:54:33.4052323\u002B00:00",
+    "size": "727 KB",
+    "tags": [
+      "Retro",
+      "Purple tones",
+      "Black accents"
+    ],
+    "colors": [
+      "Purple",
+      "Black",
+      "Beige"
+    ]
   }
 ]
