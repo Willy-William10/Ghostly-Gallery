@@ -38581,5 +38581,34 @@
       "Beige",
       "Gray"
     ]
+  },
+  {
+    "id": "4d613776-dd41-4ec1-aef8-5b10f63c5267",
+    "title": "Beige Night Scene 03",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/beige-night-scene-03-4d613776.jpg",
+    "preview": "assets/wallpapers/beige-night-scene-03-4d613776.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:58:49.8052300\u002B00:00",
+    "size": "498 KB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Beige tones",
+      "Black accents"
+    ],
+    "colors": [
+      "Beige",
+      "Black",
+      "Brown"
+    ]
   }
 ]
