@@ -36437,5 +36437,33 @@
       "White",
       "Silver"
     ]
+  },
+  {
+    "id": "3b566d2c-b211-46d1-a6c1-0cb6b1a51b35",
+    "title": "Gray Anime Scene 04",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/gray-anime-scene-04-3b566d2c.png",
+    "preview": "assets/wallpapers/gray-anime-scene-04-3b566d2c.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:47:33.2347096\u002B00:00",
+    "size": "402 KB",
+    "tags": [
+      "Anime",
+      "Gray tones",
+      "Brown accents"
+    ],
+    "colors": [
+      "Gray",
+      "Brown",
+      "Silver"
+    ]
   }
 ]
