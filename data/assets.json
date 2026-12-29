@@ -40784,5 +40784,34 @@
       "Brown",
       "Gray"
     ]
+  },
+  {
+    "id": "f76b4cb3-51ae-493e-a714-999a88bcca66",
+    "title": "Hand Staute Red Warrior",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/hand-staute-red-warrior-f76b4cb3.jpg",
+    "preview": "assets/wallpapers/hand-staute-red-warrior-f76b4cb3.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:15:59.2447500\u002B00:00",
+    "size": "3.2 MB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Brown tones",
+      "Black accents"
+    ],
+    "colors": [
+      "Brown",
+      "Black",
+      "Olive"
+    ]
   }
 ]
