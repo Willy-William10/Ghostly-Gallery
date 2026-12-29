@@ -35675,5 +35675,34 @@
       "Silver",
       "Blue"
     ]
+  },
+  {
+    "id": "0040a45a-817e-438b-a75f-d887cce629a7",
+    "title": "Black Art Wallpaper 01",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/black-art-wallpaper-01-0040a45a.png",
+    "preview": "assets/wallpapers/black-art-wallpaper-01-0040a45a.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:40:08.5562103\u002B00:00",
+    "size": "8.2 MB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Black tones",
+      "Gray accents"
+    ],
+    "colors": [
+      "Black",
+      "Gray",
+      "Green"
+    ]
   }
 ]
