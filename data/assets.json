@@ -39317,5 +39317,34 @@
       "Gray",
       "Black"
     ]
+  },
+  {
+    "id": "beeb5b53-ad74-439e-8eac-1d399c0cd508",
+    "title": "Brown Landscape Wallpaper 02",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/brown-landscape-wallpaper-02-beeb5b53.jpg",
+    "preview": "assets/wallpapers/brown-landscape-wallpaper-02-beeb5b53.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:04:08.1443946\u002B00:00",
+    "size": "5.5 MB",
+    "tags": [
+      "Landscapes",
+      "Photography",
+      "Brown tones",
+      "Black accents"
+    ],
+    "colors": [
+      "Brown",
+      "Black",
+      "Gray"
+    ]
   }
 ]
