@@ -35591,5 +35591,33 @@
       "Black",
       "Gray"
     ]
+  },
+  {
+    "id": "fc53ff80-fd34-432a-ba1f-399dd81c4be3",
+    "title": "Berries",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/berries-fc53ff80.jpg",
+    "preview": "assets/wallpapers/berries-fc53ff80.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:39:16.7978462\u002B00:00",
+    "size": "4.2 MB",
+    "tags": [
+      "Animals",
+      "Illustration",
+      "Black tones",
+      "Brown accents"
+    ],
+    "colors": [
+      "Black",
+      "Brown"
+    ]
   }
 ]
