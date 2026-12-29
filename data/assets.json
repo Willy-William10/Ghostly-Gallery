@@ -36097,5 +36097,33 @@
       "Gray",
       "Beige"
     ]
+  },
+  {
+    "id": "b7e672ea-9201-4fb3-a9dc-0219d2aaf522",
+    "title": "Brown Retro Graphic 01",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Retro",
+    "aesthetic": "Retro",
+    "style": "Retro",
+    "state": "static",
+    "file": "assets/wallpapers/brown-retro-graphic-01-b7e672ea.png",
+    "preview": "assets/wallpapers/brown-retro-graphic-01-b7e672ea.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:44:26.1062982\u002B00:00",
+    "size": "5.9 MB",
+    "tags": [
+      "Retro",
+      "Brown tones",
+      "Gray accents"
+    ],
+    "colors": [
+      "Brown",
+      "Gray",
+      "Pink"
+    ]
   }
 ]
