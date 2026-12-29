@@ -37725,5 +37725,34 @@
       "Green",
       "Gray"
     ]
+  },
+  {
+    "id": "562f2bcd-d30a-4198-b461-766006bae952",
+    "title": "Purple Forest",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Nature",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/purple-forest-562f2bcd.jpg",
+    "preview": "assets/wallpapers/purple-forest-562f2bcd.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:54:18.2745605\u002B00:00",
+    "size": "1.4 MB",
+    "tags": [
+      "Nature",
+      "Photography",
+      "Black tones",
+      "Green accents"
+    ],
+    "colors": [
+      "Black",
+      "Green",
+      "Brown"
+    ]
   }
 ]
