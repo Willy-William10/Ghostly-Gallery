@@ -40024,5 +40024,33 @@
       "Silver",
       "Gray"
     ]
+  },
+  {
+    "id": "ef43dac3-a480-4d51-865c-9decc98f7477",
+    "title": "Silver Retro Graphic 03",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Retro",
+    "aesthetic": "Retro",
+    "style": "Retro",
+    "state": "static",
+    "file": "assets/wallpapers/silver-retro-graphic-03-ef43dac3.jpg",
+    "preview": "assets/wallpapers/silver-retro-graphic-03-ef43dac3.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:09:22.8592798\u002B00:00",
+    "size": "310 KB",
+    "tags": [
+      "Retro",
+      "Silver tones",
+      "Purple accents"
+    ],
+    "colors": [
+      "Silver",
+      "Purple",
+      "White"
+    ]
   }
 ]
