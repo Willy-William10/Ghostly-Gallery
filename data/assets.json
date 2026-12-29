@@ -40416,5 +40416,34 @@
       "White",
       "Gray"
     ]
+  },
+  {
+    "id": "72314c10-afa0-4862-a21f-fef56f2e23ee",
+    "title": "Autumn Frederic Edwin Church",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/autumn-frederic-edwin-church-72314c10.jpg",
+    "preview": "assets/wallpapers/autumn-frederic-edwin-church-72314c10.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:13:40.1513625\u002B00:00",
+    "size": "956 KB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Beige tones",
+      "Brown accents"
+    ],
+    "colors": [
+      "Beige",
+      "Brown",
+      "Olive"
+    ]
   }
 ]
