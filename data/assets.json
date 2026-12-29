@@ -39658,5 +39658,33 @@
       "Black",
       "Green"
     ]
+  },
+  {
+    "id": "b079fa69-7102-4cb5-b038-e225c0b1636a",
+    "title": "Girl 4",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/girl-4-b079fa69.jpg",
+    "preview": "assets/wallpapers/girl-4-b079fa69.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:06:27.8440919\u002B00:00",
+    "size": "1.3 MB",
+    "tags": [
+      "Anime",
+      "Teal tones",
+      "Black accents"
+    ],
+    "colors": [
+      "Teal",
+      "Black",
+      "Brown"
+    ]
   }
 ]
