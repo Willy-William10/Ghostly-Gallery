@@ -40614,5 +40614,33 @@
       "Black",
       "Brown"
     ]
+  },
+  {
+    "id": "ef4444af-5f0c-4273-8bac-de84d520719d",
+    "title": "Darth Vader Force Choking",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/darth-vader-force-choking-ef4444af.png",
+    "preview": "assets/wallpapers/darth-vader-force-choking-ef4444af.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:15:07.3517390\u002B00:00",
+    "size": "7.5 MB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Black tones",
+      "Brown accents"
+    ],
+    "colors": [
+      "Black",
+      "Brown"
+    ]
   }
 ]
