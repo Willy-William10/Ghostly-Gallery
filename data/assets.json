@@ -38413,5 +38413,30 @@
       "Silver",
       "Gray"
     ]
+  },
+  {
+    "id": "e5449f27-a3ab-40f6-be1c-cbad58da0b43",
+    "title": "A Drawing Of A Boy",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/a-drawing-of-a-boy-e5449f27.jpg",
+    "preview": "assets/wallpapers/a-drawing-of-a-boy-e5449f27.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:57:49.6818860\u002B00:00",
+    "size": "889 KB",
+    "tags": [
+      "Anime",
+      "Silver tones"
+    ],
+    "colors": [
+      "Silver"
+    ]
   }
 ]
