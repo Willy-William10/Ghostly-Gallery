@@ -39771,5 +39771,34 @@
       "Silver",
       "Green"
     ]
+  },
+  {
+    "id": "7ab55f01-4685-4b55-8049-10f842c21a28",
+    "title": "Gray Art Wallpaper 01",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/gray-art-wallpaper-01-7ab55f01.png",
+    "preview": "assets/wallpapers/gray-art-wallpaper-01-7ab55f01.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:07:45.8269359\u002B00:00",
+    "size": "7.2 MB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Gray tones",
+      "Green accents"
+    ],
+    "colors": [
+      "Gray",
+      "Green",
+      "Silver"
+    ]
   }
 ]
