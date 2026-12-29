@@ -37839,5 +37839,34 @@
       "Blue",
       "White"
     ]
+  },
+  {
+    "id": "7f416504-f6ea-46dd-966d-346bf836a412",
+    "title": "Red Moon Snow Forest Joanne Tran",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Space",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/red-moon-snow-forest-joanne-tran-7f416504.jpg",
+    "preview": "assets/wallpapers/red-moon-snow-forest-joanne-tran-7f416504.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:54:49.8623361\u002B00:00",
+    "size": "98 KB",
+    "tags": [
+      "Space",
+      "Illustration",
+      "Black tones",
+      "Green accents"
+    ],
+    "colors": [
+      "Black",
+      "Green",
+      "Brown"
+    ]
   }
 ]
