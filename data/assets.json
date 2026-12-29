@@ -38098,5 +38098,34 @@
       "Gray",
       "Brown"
     ]
+  },
+  {
+    "id": "95a15891-c71a-404b-93db-6bb78b19dbb4",
+    "title": "Tools",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/tools-95a15891.jpg",
+    "preview": "assets/wallpapers/tools-95a15891.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:56:08.0150763\u002B00:00",
+    "size": "1.1 MB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Brown tones",
+      "Black accents"
+    ],
+    "colors": [
+      "Brown",
+      "Black",
+      "Gray"
+    ]
   }
 ]
