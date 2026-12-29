@@ -38384,5 +38384,34 @@
       "Silver",
       "Pink"
     ]
+  },
+  {
+    "id": "6affc398-a418-45ab-b122-4319c8527305",
+    "title": "A Building With A Sign On It",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/a-building-with-a-sign-on-it-6affc398.jpg",
+    "preview": "assets/wallpapers/a-building-with-a-sign-on-it-6affc398.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:57:36.9836378\u002B00:00",
+    "size": "2.9 MB",
+    "tags": [
+      "Architecture",
+      "Photography",
+      "Brown tones",
+      "Silver accents"
+    ],
+    "colors": [
+      "Brown",
+      "Silver",
+      "Gray"
+    ]
   }
 ]
