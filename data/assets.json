@@ -38635,5 +38635,33 @@
     "colors": [
       "Black"
     ]
+  },
+  {
+    "id": "44cea153-6f8b-4ccd-8cfc-0b39c1335415",
+    "title": "Black Art Wallpaper 01",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/black-art-wallpaper-01-44cea153.jpg",
+    "preview": "assets/wallpapers/black-art-wallpaper-01-44cea153.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:59:20.4720548\u002B00:00",
+    "size": "131 KB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Black tones",
+      "Brown accents"
+    ],
+    "colors": [
+      "Black",
+      "Brown"
+    ]
   }
 ]
