@@ -39288,5 +39288,34 @@
       "Brown",
       "Black"
     ]
+  },
+  {
+    "id": "a658caf3-bf84-48de-bdc8-c65acd197876",
+    "title": "Brown Art Wallpaper 07",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/brown-art-wallpaper-07-a658caf3.png",
+    "preview": "assets/wallpapers/brown-art-wallpaper-07-a658caf3.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:03:47.9537097\u002B00:00",
+    "size": "160 KB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Brown tones",
+      "Gray accents"
+    ],
+    "colors": [
+      "Brown",
+      "Gray",
+      "Black"
+    ]
   }
 ]
