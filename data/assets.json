@@ -38212,5 +38212,33 @@
       "Brown",
       "Beige"
     ]
+  },
+  {
+    "id": "7a8db533-ebeb-4494-b821-dcdcb2c8b9f3",
+    "title": "Anime Dark Girl",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/anime-dark-girl-7a8db533.jpg",
+    "preview": "assets/wallpapers/anime-dark-girl-7a8db533.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:56:46.9488612\u002B00:00",
+    "size": "366 KB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Black tones",
+      "Gray accents"
+    ],
+    "colors": [
+      "Black",
+      "Gray"
+    ]
   }
 ]
