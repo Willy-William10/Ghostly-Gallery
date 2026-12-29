@@ -37754,5 +37754,34 @@
       "Green",
       "Brown"
     ]
+  },
+  {
+    "id": "2ccd5e51-02c0-4cf7-9f3a-4db0de809b04",
+    "title": "Purple Retro Graphic 09",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Retro",
+    "aesthetic": "Retro",
+    "style": "Retro",
+    "state": "animated",
+    "file": "assets/wallpapers/purple-retro-graphic-09-2ccd5e51.gif",
+    "preview": "assets/wallpapers/purple-retro-graphic-09-2ccd5e51.gif",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:54:24.5715545\u002B00:00",
+    "size": "237 KB",
+    "tags": [
+      "Retro",
+      "Purple tones",
+      "Pink accents",
+      "Animated"
+    ],
+    "colors": [
+      "Purple",
+      "Pink",
+      "Silver"
+    ]
   }
 ]
