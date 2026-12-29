@@ -38011,5 +38011,34 @@
       "Brown",
       "White"
     ]
+  },
+  {
+    "id": "dbd251ca-b364-4ddf-a6ee-b620bda8b642",
+    "title": "Street",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/street-dbd251ca.jpg",
+    "preview": "assets/wallpapers/street-dbd251ca.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:55:43.9839105\u002B00:00",
+    "size": "4.4 MB",
+    "tags": [
+      "Architecture",
+      "Photography",
+      "Black tones",
+      "Brown accents"
+    ],
+    "colors": [
+      "Black",
+      "Brown",
+      "Gray"
+    ]
   }
 ]
