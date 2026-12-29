@@ -40052,5 +40052,34 @@
       "Purple",
       "White"
     ]
+  },
+  {
+    "id": "1a0091d9-077c-4743-8882-5beef4456259",
+    "title": "Skeleton Sitting Underneath A Tree",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Fantasy",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/skeleton-sitting-underneath-a-tree-1a0091d9.jpg",
+    "preview": "assets/wallpapers/skeleton-sitting-underneath-a-tree-1a0091d9.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:09:32.1409617\u002B00:00",
+    "size": "681 KB",
+    "tags": [
+      "Fantasy",
+      "Illustration",
+      "Black tones",
+      "Green accents"
+    ],
+    "colors": [
+      "Black",
+      "Green",
+      "Gray"
+    ]
   }
 ]
