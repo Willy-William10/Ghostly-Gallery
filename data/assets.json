@@ -37811,5 +37811,33 @@
       "Black",
       "Beige"
     ]
+  },
+  {
+    "id": "6aace78e-445d-46e0-bf24-cbca2ac8b291",
+    "title": "Purple Retro Graphic 17",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Retro",
+    "aesthetic": "Retro",
+    "style": "Retro",
+    "state": "static",
+    "file": "assets/wallpapers/purple-retro-graphic-17-6aace78e.jpg",
+    "preview": "assets/wallpapers/purple-retro-graphic-17-6aace78e.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:54:42.2929638\u002B00:00",
+    "size": "1.9 MB",
+    "tags": [
+      "Retro",
+      "Purple tones",
+      "Blue accents"
+    ],
+    "colors": [
+      "Purple",
+      "Blue",
+      "White"
+    ]
   }
 ]
