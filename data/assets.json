@@ -37553,5 +37553,34 @@
       "Silver",
       "Gray"
     ]
+  },
+  {
+    "id": "3247d4d8-b0e3-4f80-b04a-1bf60510f8fa",
+    "title": "Panel",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/panel-3247d4d8.jpg",
+    "preview": "assets/wallpapers/panel-3247d4d8.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:53:18.4541735\u002B00:00",
+    "size": "472 KB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Green tones",
+      "Black accents"
+    ],
+    "colors": [
+      "Green",
+      "Black",
+      "Brown"
+    ]
   }
 ]
