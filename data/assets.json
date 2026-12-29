@@ -39829,5 +39829,31 @@
       "Green",
       "Beige"
     ]
+  },
+  {
+    "id": "bd53a8ce-a0fa-4cc0-bb27-7022181357ba",
+    "title": "Gray Art Wallpaper 05",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/gray-art-wallpaper-05-bd53a8ce.png",
+    "preview": "assets/wallpapers/gray-art-wallpaper-05-bd53a8ce.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:08:04.6217682\u002B00:00",
+    "size": "401 KB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Gray tones"
+    ],
+    "colors": [
+      "Gray"
+    ]
   }
 ]
