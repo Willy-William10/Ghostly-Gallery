@@ -37324,5 +37324,33 @@
       "Gray",
       "Silver"
     ]
+  },
+  {
+    "id": "e69ff0c0-fb17-4f1b-bca2-ebed797860ce",
+    "title": "Magma",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/magma-e69ff0c0.jpg",
+    "preview": "assets/wallpapers/magma-e69ff0c0.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:52:22.9418015\u002B00:00",
+    "size": "1.5 MB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Black tones",
+      "Green accents"
+    ],
+    "colors": [
+      "Black",
+      "Green"
+    ]
   }
 ]
