@@ -37008,5 +37008,34 @@
       "Silver",
       "Brown"
     ]
+  },
+  {
+    "id": "76683484-3d2d-4dd2-87e5-75659f2bcff3",
+    "title": "Houes Horse Painting",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/houes-horse-painting-76683484.jpg",
+    "preview": "assets/wallpapers/houes-horse-painting-76683484.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:50:50.0636596\u002B00:00",
+    "size": "586 KB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Silver tones",
+      "Black accents"
+    ],
+    "colors": [
+      "Silver",
+      "Black",
+      "Brown"
+    ]
   }
 ]
