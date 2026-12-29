@@ -38156,5 +38156,32 @@
       "Brown",
       "Gray"
     ]
+  },
+  {
+    "id": "af0297c5-62ee-413b-9e77-3ab4dd708f03",
+    "title": "Vagabond Sword Water",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/vagabond-sword-water-af0297c5.jpg",
+    "preview": "assets/wallpapers/vagabond-sword-water-af0297c5.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:56:25.6452192\u002B00:00",
+    "size": "4 MB",
+    "tags": [
+      "Anime",
+      "Gray tones",
+      "Black accents"
+    ],
+    "colors": [
+      "Gray",
+      "Black"
+    ]
   }
 ]
