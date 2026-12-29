@@ -40194,5 +40194,31 @@
       "Teal",
       "Gray"
     ]
+  },
+  {
+    "id": "e1235681-9c35-4b6b-96cf-f7023579a62b",
+    "title": "Teal Landscape Wallpaper 01",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/teal-landscape-wallpaper-01-e1235681.jpg",
+    "preview": "assets/wallpapers/teal-landscape-wallpaper-01-e1235681.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:10:52.0095237\u002B00:00",
+    "size": "363 KB",
+    "tags": [
+      "Landscapes",
+      "Photography",
+      "Teal tones"
+    ],
+    "colors": [
+      "Teal"
+    ]
   }
 ]
