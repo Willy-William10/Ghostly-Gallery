@@ -39462,5 +39462,34 @@
       "Brown",
       "White"
     ]
+  },
+  {
+    "id": "7c595d7c-dab4-4171-8e01-cc06a4124df8",
+    "title": "Damaged Motorsports Car",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/damaged-motorsports-car-7c595d7c.jpg",
+    "preview": "assets/wallpapers/damaged-motorsports-car-7c595d7c.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:04:58.9709556\u002B00:00",
+    "size": "288 KB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Gray tones",
+      "Silver accents"
+    ],
+    "colors": [
+      "Gray",
+      "Silver",
+      "Brown"
+    ]
   }
 ]
