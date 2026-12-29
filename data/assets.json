@@ -37639,5 +37639,33 @@
       "Gray",
       "Green"
     ]
+  },
+  {
+    "id": "aa5600b3-7c77-4273-8b43-559ed6d4dd7f",
+    "title": "Platform",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/platform-aa5600b3.jpg",
+    "preview": "assets/wallpapers/platform-aa5600b3.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:53:42.8339992\u002B00:00",
+    "size": "2.7 MB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Brown tones",
+      "Gray accents"
+    ],
+    "colors": [
+      "Brown",
+      "Gray"
+    ]
   }
 ]
