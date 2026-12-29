@@ -38663,5 +38663,34 @@
       "Black",
       "Brown"
     ]
+  },
+  {
+    "id": "cb0256cc-224f-4219-8849-8d898e426ab1",
+    "title": "Black Art Wallpaper 02",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/black-art-wallpaper-02-cb0256cc.webp",
+    "preview": "assets/wallpapers/black-art-wallpaper-02-cb0256cc.webp",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:59:27.4778359\u002B00:00",
+    "size": "673 KB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Black tones",
+      "Teal accents"
+    ],
+    "colors": [
+      "Black",
+      "Teal",
+      "Gray"
+    ]
   }
 ]
