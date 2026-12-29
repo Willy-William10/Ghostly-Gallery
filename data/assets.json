@@ -36721,5 +36721,34 @@
       "Green",
       "Gray"
     ]
+  },
+  {
+    "id": "7f20e73a-6b30-4355-a262-5102cec9beef",
+    "title": "Green Art Wallpaper 06",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/green-art-wallpaper-06-7f20e73a.jpg",
+    "preview": "assets/wallpapers/green-art-wallpaper-06-7f20e73a.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:49:03.9582405\u002B00:00",
+    "size": "46 KB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Green tones",
+      "Black accents"
+    ],
+    "colors": [
+      "Green",
+      "Black",
+      "Teal"
+    ]
   }
 ]
