@@ -40870,5 +40870,34 @@
       "Beige",
       "Brown"
     ]
+  },
+  {
+    "id": "243c98cc-8568-4954-901f-eb7aee3dc096",
+    "title": "Misty Forest Colorful",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Nature",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/misty-forest-colorful-243c98cc.jpg",
+    "preview": "assets/wallpapers/misty-forest-colorful-243c98cc.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:16:46.0256182\u002B00:00",
+    "size": "1.7 MB",
+    "tags": [
+      "Nature",
+      "Photography",
+      "Black tones",
+      "Green accents"
+    ],
+    "colors": [
+      "Black",
+      "Green",
+      "Gray"
+    ]
   }
 ]
