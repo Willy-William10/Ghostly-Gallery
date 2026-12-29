@@ -39575,5 +39575,33 @@
       "Brown",
       "Black"
     ]
+  },
+  {
+    "id": "b7c4c224-9c15-4979-88b7-14be40c92d6c",
+    "title": "Girl 1",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/girl-1-b7c4c224.jpg",
+    "preview": "assets/wallpapers/girl-1-b7c4c224.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:05:51.3975901\u002B00:00",
+    "size": "4.4 MB",
+    "tags": [
+      "Anime",
+      "Teal tones",
+      "Green accents"
+    ],
+    "colors": [
+      "Teal",
+      "Green",
+      "Silver"
+    ]
   }
 ]
