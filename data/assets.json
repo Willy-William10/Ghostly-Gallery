@@ -36153,5 +36153,33 @@
       "Gray",
       "Silver"
     ]
+  },
+  {
+    "id": "ba8023d2-9038-4f61-8129-ef274ca4ef88",
+    "title": "Bush",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/bush-ba8023d2.jpg",
+    "preview": "assets/wallpapers/bush-ba8023d2.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:44:50.2334699\u002B00:00",
+    "size": "2.2 MB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Black tones",
+      "Brown accents"
+    ],
+    "colors": [
+      "Black",
+      "Brown"
+    ]
   }
 ]
