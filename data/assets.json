@@ -40278,5 +40278,31 @@
       "Green",
       "Gray"
     ]
+  },
+  {
+    "id": "6bade9cd-2982-4ee6-aaf4-9de6af0f66f3",
+    "title": "Angel Figure With Long Wings",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/angel-figure-with-long-wings-6bade9cd.jpg",
+    "preview": "assets/wallpapers/angel-figure-with-long-wings-6bade9cd.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:12:58.4670934\u002B00:00",
+    "size": "991 KB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Black tones"
+    ],
+    "colors": [
+      "Black"
+    ]
   }
 ]
