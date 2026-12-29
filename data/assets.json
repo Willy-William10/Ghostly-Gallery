@@ -35984,5 +35984,33 @@
       "Black",
       "Gray"
     ]
+  },
+  {
+    "id": "aadf462c-51b5-45df-a725-5aad038c2d79",
+    "title": "Black Retro Graphic 14",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Retro",
+    "aesthetic": "Retro",
+    "style": "Retro",
+    "state": "static",
+    "file": "assets/wallpapers/black-retro-graphic-14-aadf462c.png",
+    "preview": "assets/wallpapers/black-retro-graphic-14-aadf462c.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:43:29.1895544\u002B00:00",
+    "size": "7.4 MB",
+    "tags": [
+      "Retro",
+      "Black tones",
+      "Gray accents"
+    ],
+    "colors": [
+      "Black",
+      "Gray",
+      "Purple"
+    ]
   }
 ]
