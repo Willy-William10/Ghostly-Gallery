@@ -37094,5 +37094,34 @@
       "Silver",
       "Brown"
     ]
+  },
+  {
+    "id": "c4a7507c-d62e-4ddf-afa9-5a94990c700a",
+    "title": "Japan Image (5)",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/japan-image-5-c4a7507c.jpg",
+    "preview": "assets/wallpapers/japan-image-5-c4a7507c.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:51:12.0457781\u002B00:00",
+    "size": "354 KB",
+    "tags": [
+      "Art",
+      "Photography",
+      "Gray tones",
+      "Silver accents"
+    ],
+    "colors": [
+      "Gray",
+      "Silver",
+      "Brown"
+    ]
   }
 ]
