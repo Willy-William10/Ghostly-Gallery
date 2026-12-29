@@ -37582,5 +37582,34 @@
       "Black",
       "Brown"
     ]
+  },
+  {
+    "id": "2da5ee57-89bc-40d0-861d-c5e54a6d03db",
+    "title": "Pixelart Pagoda",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Pixel Art",
+    "style": "Pixel Art",
+    "state": "static",
+    "file": "assets/wallpapers/pixelart-pagoda-2da5ee57.jpg",
+    "preview": "assets/wallpapers/pixelart-pagoda-2da5ee57.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:53:26.2652965\u002B00:00",
+    "size": "1.2 MB",
+    "tags": [
+      "Art",
+      "Pixel Art",
+      "Black tones",
+      "Silver accents"
+    ],
+    "colors": [
+      "Black",
+      "Silver",
+      "Gray"
+    ]
   }
 ]
