@@ -40249,5 +40249,34 @@
       "Silver",
       "Black"
     ]
+  },
+  {
+    "id": "70cb9364-82de-45ff-ac9a-f7ff66b4d185",
+    "title": "Waterfall Turtle",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Nature",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/waterfall-turtle-70cb9364.png",
+    "preview": "assets/wallpapers/waterfall-turtle-70cb9364.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:12:32.5100386\u002B00:00",
+    "size": "84 KB",
+    "tags": [
+      "Nature",
+      "Illustration",
+      "Black tones",
+      "Green accents"
+    ],
+    "colors": [
+      "Black",
+      "Green",
+      "Gray"
+    ]
   }
 ]
