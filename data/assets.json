@@ -40558,5 +40558,33 @@
       "Black",
       "Gray"
     ]
+  },
+  {
+    "id": "2a3b0118-f1c0-4cf4-89ee-2d6b4011107e",
+    "title": "Cat Leaves",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Nature",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/cat-leaves-2a3b0118.jpg",
+    "preview": "assets/wallpapers/cat-leaves-2a3b0118.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:14:28.5645450\u002B00:00",
+    "size": "615 KB",
+    "tags": [
+      "Nature",
+      "Photography",
+      "Black tones",
+      "Brown accents"
+    ],
+    "colors": [
+      "Black",
+      "Brown"
+    ]
   }
 ]
