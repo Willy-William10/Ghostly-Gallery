@@ -39433,5 +39433,34 @@
       "Red",
       "Silver"
     ]
+  },
+  {
+    "id": "711f0493-4202-498b-8139-92c27fd8a933",
+    "title": "Cool",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/cool-711f0493.png",
+    "preview": "assets/wallpapers/cool-711f0493.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:04:49.9133120\u002B00:00",
+    "size": "3 MB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Gray tones",
+      "Brown accents"
+    ],
+    "colors": [
+      "Gray",
+      "Brown",
+      "White"
+    ]
   }
 ]
