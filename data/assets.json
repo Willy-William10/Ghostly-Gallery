@@ -36551,5 +36551,34 @@
       "Teal",
       "Green"
     ]
+  },
+  {
+    "id": "adc5d9de-65a9-4c6b-a8a2-1067ec1fcfeb",
+    "title": "Gray Art Wallpaper 03",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/gray-art-wallpaper-03-adc5d9de.png",
+    "preview": "assets/wallpapers/gray-art-wallpaper-03-adc5d9de.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:48:07.6744287\u002B00:00",
+    "size": "3.1 MB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Gray tones",
+      "Teal accents"
+    ],
+    "colors": [
+      "Gray",
+      "Teal",
+      "Silver"
+    ]
   }
 ]
