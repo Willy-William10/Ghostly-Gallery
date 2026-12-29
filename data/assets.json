@@ -40899,5 +40899,34 @@
       "Green",
       "Gray"
     ]
+  },
+  {
+    "id": "85829dde-7c6d-4449-83a5-6acda51f99db",
+    "title": "Monster Coming From Flat",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Fantasy",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/monster-coming-from-flat-85829dde.jpg",
+    "preview": "assets/wallpapers/monster-coming-from-flat-85829dde.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:17:00.3200376\u002B00:00",
+    "size": "1.9 MB",
+    "tags": [
+      "Fantasy",
+      "Illustration",
+      "Black tones",
+      "Green accents"
+    ],
+    "colors": [
+      "Black",
+      "Green",
+      "Brown"
+    ]
   }
 ]
