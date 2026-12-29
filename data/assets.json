@@ -38268,5 +38268,34 @@
       "Black",
       "Gray"
     ]
+  },
+  {
+    "id": "465faf02-5fa9-45ce-bb24-8d1c5933fb0f",
+    "title": "Mono girl with a car",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/mono-girl-with-a-car-465faf02.jpg",
+    "preview": "assets/wallpapers/mono-girl-with-a-car-465faf02.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:56:59.6364470\u002B00:00",
+    "size": "67 KB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Silver tones",
+      "Black accents"
+    ],
+    "colors": [
+      "Silver",
+      "Black",
+      "Gray"
+    ]
   }
 ]
