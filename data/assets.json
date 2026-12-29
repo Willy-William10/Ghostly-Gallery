@@ -37352,5 +37352,33 @@
       "Black",
       "Green"
     ]
+  },
+  {
+    "id": "3523b9b9-cc23-4c03-b4be-7928950ed46f",
+    "title": "Marine Tunnel Cloud",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/marine-tunnel-cloud-3523b9b9.jpg",
+    "preview": "assets/wallpapers/marine-tunnel-cloud-3523b9b9.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:52:28.0715939\u002B00:00",
+    "size": "90 KB",
+    "tags": [
+      "Landscapes",
+      "Photography",
+      "Black tones",
+      "Gray accents"
+    ],
+    "colors": [
+      "Black",
+      "Gray"
+    ]
   }
 ]
