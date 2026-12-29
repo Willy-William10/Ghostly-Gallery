@@ -39883,5 +39883,33 @@
       "Green",
       "Silver"
     ]
+  },
+  {
+    "id": "262bae54-6edc-4775-8107-7c0209cad995",
+    "title": "Gray Retro Graphic 04",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Retro",
+    "aesthetic": "Retro",
+    "style": "Retro",
+    "state": "static",
+    "file": "assets/wallpapers/gray-retro-graphic-04-262bae54.jpg",
+    "preview": "assets/wallpapers/gray-retro-graphic-04-262bae54.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:08:17.8307808\u002B00:00",
+    "size": "100 KB",
+    "tags": [
+      "Retro",
+      "Gray tones",
+      "Black accents"
+    ],
+    "colors": [
+      "Gray",
+      "Black",
+      "Brown"
+    ]
   }
 ]
