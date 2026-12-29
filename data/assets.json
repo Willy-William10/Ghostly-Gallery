@@ -37525,5 +37525,33 @@
       "Black",
       "Brown"
     ]
+  },
+  {
+    "id": "f78ed2cf-c779-4986-a218-a21087db8212",
+    "title": "Palms",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/palms-f78ed2cf.jpg",
+    "preview": "assets/wallpapers/palms-f78ed2cf.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:53:11.8040974\u002B00:00",
+    "size": "244 KB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Silver tones",
+      "Gray accents"
+    ],
+    "colors": [
+      "Silver",
+      "Gray"
+    ]
   }
 ]
