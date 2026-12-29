@@ -40081,5 +40081,33 @@
       "Green",
       "Gray"
     ]
+  },
+  {
+    "id": "d1d23381-84c2-418a-a6de-ab05fcdf4596",
+    "title": "Some Wizard Lady",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Fantasy",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/some-wizard-lady-d1d23381.jpg",
+    "preview": "assets/wallpapers/some-wizard-lady-d1d23381.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:09:39.7086062\u002B00:00",
+    "size": "1.4 MB",
+    "tags": [
+      "Fantasy",
+      "Illustration",
+      "Black tones",
+      "Brown accents"
+    ],
+    "colors": [
+      "Black",
+      "Brown"
+    ]
   }
 ]
