@@ -37467,5 +37467,34 @@
       "Brown",
       "Silver"
     ]
+  },
+  {
+    "id": "54d591e7-db12-4b4d-a1be-3fd9121a4c71",
+    "title": "Mushrooms 1",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/mushrooms-1-54d591e7.jpg",
+    "preview": "assets/wallpapers/mushrooms-1-54d591e7.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:52:58.4357620\u002B00:00",
+    "size": "395 KB",
+    "tags": [
+      "Architecture",
+      "Photography",
+      "Black tones",
+      "Brown accents"
+    ],
+    "colors": [
+      "Black",
+      "Brown",
+      "Gray"
+    ]
   }
 ]
