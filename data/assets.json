@@ -37925,5 +37925,34 @@
       "Black",
       "Gray"
     ]
+  },
+  {
+    "id": "572c6741-52c1-48a6-a92b-f32d387af58c",
+    "title": "Sad Wings Of Destiny",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/sad-wings-of-destiny-572c6741.jpg",
+    "preview": "assets/wallpapers/sad-wings-of-destiny-572c6741.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:55:14.0347122\u002B00:00",
+    "size": "686 KB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Brown tones",
+      "Black accents"
+    ],
+    "colors": [
+      "Brown",
+      "Black",
+      "Orange"
+    ]
   }
 ]
