@@ -38923,5 +38923,33 @@
       "Teal",
       "Blue"
     ]
+  },
+  {
+    "id": "7f10a14a-0f6e-45f8-be98-d5466b93bd10",
+    "title": "Black Night Scene 01",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/black-night-scene-01-7f10a14a.jpg",
+    "preview": "assets/wallpapers/black-night-scene-01-7f10a14a.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:01:34.1897048\u002B00:00",
+    "size": "53 KB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Black tones",
+      "Green accents"
+    ],
+    "colors": [
+      "Black",
+      "Green"
+    ]
   }
 ]
