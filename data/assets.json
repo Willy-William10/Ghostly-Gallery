@@ -41068,5 +41068,33 @@
       "Black",
       "Brown"
     ]
+  },
+  {
+    "id": "6b6a463d-7365-44e1-8555-d95c2f21cbc6",
+    "title": "Red Forest",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Nature",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/red-forest-6b6a463d.jpg",
+    "preview": "assets/wallpapers/red-forest-6b6a463d.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:17:53.9160124\u002B00:00",
+    "size": "571 KB",
+    "tags": [
+      "Nature",
+      "Photography",
+      "Black tones",
+      "Brown accents"
+    ],
+    "colors": [
+      "Black",
+      "Brown"
+    ]
   }
 ]
