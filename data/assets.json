@@ -35391,5 +35391,33 @@
       "Black",
       "Brown"
     ]
+  },
+  {
+    "id": "8ca6c902-eb06-4a6c-ab40-0b9a413a28f0",
+    "title": "Abstract Maze",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Abstract",
+    "aesthetic": "Geometric",
+    "style": "Geometric",
+    "state": "static",
+    "file": "assets/wallpapers/abstract-maze-8ca6c902.png",
+    "preview": "assets/wallpapers/abstract-maze-8ca6c902.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T11:33:07.3679603\u002B00:00",
+    "size": "3.2 MB",
+    "tags": [
+      "Abstract",
+      "Geometric",
+      "Black tones",
+      "Gray accents"
+    ],
+    "colors": [
+      "Black",
+      "Gray"
+    ]
   }
 ]
