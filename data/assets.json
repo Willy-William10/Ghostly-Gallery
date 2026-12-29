@@ -41234,5 +41234,34 @@
     "colors": [
       "Black"
     ]
+  },
+  {
+    "id": "3d4e02b9-ec4d-4675-a0c6-139a81c0ef9d",
+    "title": "Samurai In Squares",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Fantasy",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/samurai-in-squares-3d4e02b9.jpg",
+    "preview": "assets/wallpapers/samurai-in-squares-3d4e02b9.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:18:58.8859055\u002B00:00",
+    "size": "116 KB",
+    "tags": [
+      "Fantasy",
+      "Illustration",
+      "Black tones",
+      "Gray accents"
+    ],
+    "colors": [
+      "Black",
+      "Gray",
+      "Brown"
+    ]
   }
 ]
