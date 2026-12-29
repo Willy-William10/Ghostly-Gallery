@@ -37954,5 +37954,34 @@
       "Black",
       "Orange"
     ]
+  },
+  {
+    "id": "498bc502-9a2d-48ed-92dd-eed5865e0574",
+    "title": "Silver Night Scene 01",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/silver-night-scene-01-498bc502.jpg",
+    "preview": "assets/wallpapers/silver-night-scene-01-498bc502.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:55:20.6350367\u002B00:00",
+    "size": "257 KB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Silver tones",
+      "Brown accents"
+    ],
+    "colors": [
+      "Silver",
+      "Brown",
+      "Gray"
+    ]
   }
 ]
