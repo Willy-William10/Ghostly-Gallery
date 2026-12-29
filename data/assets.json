@@ -38692,5 +38692,34 @@
       "Teal",
       "Gray"
     ]
+  },
+  {
+    "id": "b5b2af97-68bb-4b44-bac3-02fce21532f1",
+    "title": "Black Art Wallpaper 02",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/black-art-wallpaper-02-b5b2af97.png",
+    "preview": "assets/wallpapers/black-art-wallpaper-02-b5b2af97.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:59:36.0536472\u002B00:00",
+    "size": "1.7 MB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Black tones",
+      "Silver accents"
+    ],
+    "colors": [
+      "Black",
+      "Silver",
+      "Brown"
+    ]
   }
 ]
