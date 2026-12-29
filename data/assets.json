@@ -35790,5 +35790,33 @@
       "Green",
       "Gray"
     ]
+  },
+  {
+    "id": "a1f52901-d157-4223-bd8f-66ce4b6d0f65",
+    "title": "Black Night Scene 03",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/black-night-scene-03-a1f52901.jpg",
+    "preview": "assets/wallpapers/black-night-scene-03-a1f52901.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:40:44.6959454\u002B00:00",
+    "size": "1.5 MB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Black tones",
+      "Green accents"
+    ],
+    "colors": [
+      "Black",
+      "Green"
+    ]
   }
 ]
