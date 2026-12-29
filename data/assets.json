@@ -38553,5 +38553,33 @@
       "Brown",
       "Black"
     ]
+  },
+  {
+    "id": "c902c0c5-3be9-41be-bb72-f4b29c6949f1",
+    "title": "Beige Art Wallpaper 01",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/beige-art-wallpaper-01-c902c0c5.png",
+    "preview": "assets/wallpapers/beige-art-wallpaper-01-c902c0c5.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:58:38.6639594\u002B00:00",
+    "size": "2.1 MB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Beige tones",
+      "Gray accents"
+    ],
+    "colors": [
+      "Beige",
+      "Gray"
+    ]
   }
 ]
