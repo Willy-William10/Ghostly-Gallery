@@ -38524,5 +38524,34 @@
       "Brown",
       "Gray"
     ]
+  },
+  {
+    "id": "b5da6f97-9c79-4c7b-b3dd-6684f3b297a9",
+    "title": "A Video Game Screen With Trees And Bushes",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Gaming",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/a-video-game-screen-with-trees-and-bushes-b5da6f97.jpg",
+    "preview": "assets/wallpapers/a-video-game-screen-with-trees-and-bushes-b5da6f97.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:58:25.6619195\u002B00:00",
+    "size": "259 KB",
+    "tags": [
+      "Gaming",
+      "Illustration",
+      "Green tones",
+      "Brown accents"
+    ],
+    "colors": [
+      "Green",
+      "Brown",
+      "Black"
+    ]
   }
 ]
