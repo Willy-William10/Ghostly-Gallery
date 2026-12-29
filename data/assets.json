@@ -36750,5 +36750,34 @@
       "Black",
       "Teal"
     ]
+  },
+  {
+    "id": "a790695a-64f2-4f0a-9a1e-13c4d7fec242",
+    "title": "Green Landscape Wallpaper 01",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/green-landscape-wallpaper-01-a790695a.jpg",
+    "preview": "assets/wallpapers/green-landscape-wallpaper-01-a790695a.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:49:10.5783122\u002B00:00",
+    "size": "590 KB",
+    "tags": [
+      "Landscapes",
+      "Photography",
+      "Green tones",
+      "Black accents"
+    ],
+    "colors": [
+      "Green",
+      "Black",
+      "Gray"
+    ]
   }
 ]
