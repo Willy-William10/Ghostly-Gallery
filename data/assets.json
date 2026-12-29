@@ -35505,5 +35505,33 @@
       "Brown",
       "Gray"
     ]
+  },
+  {
+    "id": "aab81a51-3e86-4c56-a8fe-1f53f09e1ecb",
+    "title": "Beige Art Wallpaper 02",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/beige-art-wallpaper-02-aab81a51.png",
+    "preview": "assets/wallpapers/beige-art-wallpaper-02-aab81a51.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:38:24.8690633\u002B00:00",
+    "size": "65 KB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Beige tones",
+      "Gray accents"
+    ],
+    "colors": [
+      "Beige",
+      "Gray"
+    ]
   }
 ]
