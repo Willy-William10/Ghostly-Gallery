@@ -40642,5 +40642,34 @@
       "Black",
       "Brown"
     ]
+  },
+  {
+    "id": "f7ebaaab-183c-4606-b704-a5b8da754610",
+    "title": "Excalibur Lake",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Nature",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/excalibur-lake-f7ebaaab.jpg",
+    "preview": "assets/wallpapers/excalibur-lake-f7ebaaab.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:15:15.0652515\u002B00:00",
+    "size": "694 KB",
+    "tags": [
+      "Nature",
+      "Photography",
+      "Brown tones",
+      "Gray accents"
+    ],
+    "colors": [
+      "Brown",
+      "Gray",
+      "Black"
+    ]
   }
 ]
