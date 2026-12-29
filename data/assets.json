@@ -37065,5 +37065,34 @@
       "Black",
       "Brown"
     ]
+  },
+  {
+    "id": "a7d48ee7-b874-4dc2-85b4-7d51fab22249",
+    "title": "Hut",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/hut-a7d48ee7.jpg",
+    "preview": "assets/wallpapers/hut-a7d48ee7.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:51:04.7928854\u002B00:00",
+    "size": "1.7 MB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Black tones",
+      "Silver accents"
+    ],
+    "colors": [
+      "Black",
+      "Silver",
+      "Brown"
+    ]
   }
 ]
