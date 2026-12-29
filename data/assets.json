@@ -37037,5 +37037,33 @@
       "Black",
       "Brown"
     ]
+  },
+  {
+    "id": "3ffa6e13-b156-4c91-b41f-5eebc018e877",
+    "title": "Houses",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/houses-3ffa6e13.jpg",
+    "preview": "assets/wallpapers/houses-3ffa6e13.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:50:56.9026399\u002B00:00",
+    "size": "459 KB",
+    "tags": [
+      "Architecture",
+      "Photography",
+      "Black tones",
+      "Brown accents"
+    ],
+    "colors": [
+      "Black",
+      "Brown"
+    ]
   }
 ]
