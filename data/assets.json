@@ -37238,5 +37238,34 @@
       "Green",
       "Brown"
     ]
+  },
+  {
+    "id": "2c9a56e8-0c0f-4756-898d-04c67fa4d8ba",
+    "title": "Lake",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Nature",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/lake-2c9a56e8.jpg",
+    "preview": "assets/wallpapers/lake-2c9a56e8.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:51:59.4721639\u002B00:00",
+    "size": "5.6 MB",
+    "tags": [
+      "Nature",
+      "Photography",
+      "Black tones",
+      "Brown accents"
+    ],
+    "colors": [
+      "Black",
+      "Brown",
+      "Silver"
+    ]
   }
 ]
