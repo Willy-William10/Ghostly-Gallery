@@ -35562,5 +35562,34 @@
       "Black",
       "Gray"
     ]
+  },
+  {
+    "id": "4594782f-a172-45d0-81ce-7a8c1a11a8b3",
+    "title": "Beige Cityscape 01",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/beige-cityscape-01-4594782f.jpg",
+    "preview": "assets/wallpapers/beige-cityscape-01-4594782f.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:39:03.2861663\u002B00:00",
+    "size": "467 KB",
+    "tags": [
+      "Architecture",
+      "Photography",
+      "Beige tones",
+      "Black accents"
+    ],
+    "colors": [
+      "Beige",
+      "Black",
+      "Gray"
+    ]
   }
 ]
