@@ -36181,5 +36181,34 @@
       "Black",
       "Brown"
     ]
+  },
+  {
+    "id": "c472f579-c602-44fd-aa6a-2cfe436d9102",
+    "title": "Cat",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/cat-c472f579.jpg",
+    "preview": "assets/wallpapers/cat-c472f579.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:45:04.7948862\u002B00:00",
+    "size": "1.6 MB",
+    "tags": [
+      "Animals",
+      "Illustration",
+      "Gray tones",
+      "Green accents"
+    ],
+    "colors": [
+      "Gray",
+      "Green",
+      "Beige"
+    ]
   }
 ]
