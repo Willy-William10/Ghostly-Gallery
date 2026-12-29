@@ -39231,5 +39231,34 @@
       "Black",
       "Olive"
     ]
+  },
+  {
+    "id": "a2996834-165a-48f0-8474-365b03446a51",
+    "title": "Brown Art Wallpaper 03",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/brown-art-wallpaper-03-a2996834.jpg",
+    "preview": "assets/wallpapers/brown-art-wallpaper-03-a2996834.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:03:35.9432160\u002B00:00",
+    "size": "93 KB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Brown tones",
+      "Gray accents"
+    ],
+    "colors": [
+      "Brown",
+      "Gray",
+      "Beige"
+    ]
   }
 ]
