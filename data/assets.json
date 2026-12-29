@@ -39145,5 +39145,34 @@
       "Blue",
       "Purple"
     ]
+  },
+  {
+    "id": "cdead80a-fa88-4229-abe7-85d0832c7b8e",
+    "title": "Blue Sky",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/blue-sky-cdead80a.jpg",
+    "preview": "assets/wallpapers/blue-sky-cdead80a.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:02:48.0847777\u002B00:00",
+    "size": "191 KB",
+    "tags": [
+      "Landscapes",
+      "Photography",
+      "Teal tones",
+      "Blue accents"
+    ],
+    "colors": [
+      "Teal",
+      "Blue",
+      "Black"
+    ]
   }
 ]
