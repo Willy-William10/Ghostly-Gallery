@@ -40842,5 +40842,33 @@
       "Brown",
       "Gray"
     ]
+  },
+  {
+    "id": "a25f80e3-1c2d-4688-adb7-d7efd198d10d",
+    "title": "Knight With Giant Wolf",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Fantasy",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/knight-with-giant-wolf-a25f80e3.png",
+    "preview": "assets/wallpapers/knight-with-giant-wolf-a25f80e3.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:16:39.3216196\u002B00:00",
+    "size": "2.5 MB",
+    "tags": [
+      "Fantasy",
+      "Illustration",
+      "Beige tones",
+      "Brown accents"
+    ],
+    "colors": [
+      "Beige",
+      "Brown"
+    ]
   }
 ]
