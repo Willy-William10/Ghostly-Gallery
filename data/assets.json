@@ -38127,5 +38127,34 @@
       "Black",
       "Gray"
     ]
+  },
+  {
+    "id": "9db28b80-e9bf-4962-b849-8d2bc6e22130",
+    "title": "Town",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/town-9db28b80.jpg",
+    "preview": "assets/wallpapers/town-9db28b80.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:56:13.7342556\u002B00:00",
+    "size": "216 KB",
+    "tags": [
+      "Architecture",
+      "Photography",
+      "Black tones",
+      "Brown accents"
+    ],
+    "colors": [
+      "Black",
+      "Brown",
+      "Gray"
+    ]
   }
 ]
