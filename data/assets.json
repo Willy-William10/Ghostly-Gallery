@@ -38183,5 +38183,34 @@
       "Gray",
       "Black"
     ]
+  },
+  {
+    "id": "66d55bac-4a72-4761-a706-b7987fb3e6e0",
+    "title": "Wood",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/wood-66d55bac.jpg",
+    "preview": "assets/wallpapers/wood-66d55bac.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:56:35.5421188\u002B00:00",
+    "size": "2.3 MB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Gray tones",
+      "Brown accents"
+    ],
+    "colors": [
+      "Gray",
+      "Brown",
+      "Beige"
+    ]
   }
 ]
