@@ -35363,5 +35363,33 @@
       "Blue",
       "Cyan"
     ]
+  },
+  {
+    "id": "29c052ca-d18f-4eae-b62d-befa94a7034d",
+    "title": "Abstract Gradient Orange",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Abstract",
+    "aesthetic": "Geometric",
+    "style": "Geometric",
+    "state": "static",
+    "file": "assets/wallpapers/abstract-gradient-orange-29c052ca.jpg",
+    "preview": "assets/wallpapers/abstract-gradient-orange-29c052ca.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T11:32:47.1427762\u002B00:00",
+    "size": "1.5 MB",
+    "tags": [
+      "Abstract",
+      "Geometric",
+      "Black tones",
+      "Brown accents"
+    ],
+    "colors": [
+      "Black",
+      "Brown"
+    ]
   }
 ]
