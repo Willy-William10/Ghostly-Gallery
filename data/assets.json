@@ -37380,5 +37380,34 @@
       "Black",
       "Gray"
     ]
+  },
+  {
+    "id": "d4553397-a92d-4169-924e-f548de4e2987",
+    "title": "Mate 2",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/mate-2-d4553397.jpg",
+    "preview": "assets/wallpapers/mate-2-d4553397.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:52:34.3975502\u002B00:00",
+    "size": "535 KB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Brown tones",
+      "Black accents"
+    ],
+    "colors": [
+      "Brown",
+      "Black",
+      "Gray"
+    ]
   }
 ]
