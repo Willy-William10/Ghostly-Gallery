@@ -39519,5 +39519,33 @@
       "Black",
       "Brown"
     ]
+  },
+  {
+    "id": "6c2eeb66-30fe-4199-be27-6794c7a16056",
+    "title": "Flowers 2",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Nature",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/flowers-2-6c2eeb66.jpg",
+    "preview": "assets/wallpapers/flowers-2-6c2eeb66.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:05:18.5775838\u002B00:00",
+    "size": "3.8 MB",
+    "tags": [
+      "Nature",
+      "Photography",
+      "Black tones",
+      "Brown accents"
+    ],
+    "colors": [
+      "Black",
+      "Brown"
+    ]
   }
 ]
