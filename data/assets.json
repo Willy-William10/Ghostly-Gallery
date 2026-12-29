@@ -40445,5 +40445,32 @@
       "Brown",
       "Olive"
     ]
+  },
+  {
+    "id": "67fcda60-759c-4152-a995-092b9e63fecf",
+    "title": "Black White Girl",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/black-white-girl-67fcda60.png",
+    "preview": "assets/wallpapers/black-white-girl-67fcda60.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:13:46.8643603\u002B00:00",
+    "size": "458 KB",
+    "tags": [
+      "Anime",
+      "Black tones",
+      "Brown accents"
+    ],
+    "colors": [
+      "Black",
+      "Brown"
+    ]
   }
 ]
