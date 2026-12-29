@@ -36522,5 +36522,34 @@
       "Beige",
       "Pink"
     ]
+  },
+  {
+    "id": "0ec27435-629b-4531-9525-ad7829852e85",
+    "title": "Gray Art Wallpaper 03",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/gray-art-wallpaper-03-0ec27435.jpg",
+    "preview": "assets/wallpapers/gray-art-wallpaper-03-0ec27435.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:47:55.5610840\u002B00:00",
+    "size": "289 KB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Gray tones",
+      "Teal accents"
+    ],
+    "colors": [
+      "Gray",
+      "Teal",
+      "Green"
+    ]
   }
 ]
