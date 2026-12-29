@@ -37295,5 +37295,34 @@
       "Black",
       "Green"
     ]
+  },
+  {
+    "id": "211e9017-7b59-4312-bd57-ac46ac99559f",
+    "title": "Low Poly Beautiful Village",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/low-poly-beautiful-village-211e9017.jpg",
+    "preview": "assets/wallpapers/low-poly-beautiful-village-211e9017.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:52:15.5819711\u002B00:00",
+    "size": "1.2 MB",
+    "tags": [
+      "Architecture",
+      "Photography",
+      "Brown tones",
+      "Gray accents"
+    ],
+    "colors": [
+      "Brown",
+      "Gray",
+      "Silver"
+    ]
   }
 ]
