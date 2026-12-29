@@ -37123,5 +37123,34 @@
       "Silver",
       "Brown"
     ]
+  },
+  {
+    "id": "9479af08-3a3f-4cd2-b55b-07ffab8f591c",
+    "title": "Japan Image (11)",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/japan-image-11-9479af08.jpg",
+    "preview": "assets/wallpapers/japan-image-11-9479af08.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:51:19.3265116\u002B00:00",
+    "size": "239 KB",
+    "tags": [
+      "Art",
+      "Photography",
+      "Purple tones",
+      "Black accents"
+    ],
+    "colors": [
+      "Purple",
+      "Black",
+      "Brown"
+    ]
   }
 ]
