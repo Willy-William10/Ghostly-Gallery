@@ -36323,5 +36323,33 @@
       "Silver",
       "Brown"
     ]
+  },
+  {
+    "id": "ae5fb95c-f7e4-4b19-b051-851ccada6944",
+    "title": "Forest Foggy Misty Cloudy",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Nature",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/forest-foggy-misty-cloudy-ae5fb95c.png",
+    "preview": "assets/wallpapers/forest-foggy-misty-cloudy-ae5fb95c.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:46:14.1344422\u002B00:00",
+    "size": "1.8 MB",
+    "tags": [
+      "Nature",
+      "Illustration",
+      "Brown tones",
+      "Gray accents"
+    ],
+    "colors": [
+      "Brown",
+      "Gray"
+    ]
   }
 ]
