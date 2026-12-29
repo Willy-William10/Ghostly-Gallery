@@ -39202,5 +39202,34 @@
       "Black",
       "Brown"
     ]
+  },
+  {
+    "id": "670d8550-5df9-49f3-a744-7f1f78160921",
+    "title": "Bridge",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/bridge-670d8550.jpg",
+    "preview": "assets/wallpapers/bridge-670d8550.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:03:29.3191072\u002B00:00",
+    "size": "859 KB",
+    "tags": [
+      "Architecture",
+      "Photography",
+      "Brown tones",
+      "Black accents"
+    ],
+    "colors": [
+      "Brown",
+      "Black",
+      "Olive"
+    ]
   }
 ]
