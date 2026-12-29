@@ -39997,5 +39997,32 @@
       "Green",
       "Gray"
     ]
+  },
+  {
+    "id": "228e79aa-1921-40f9-967d-23f1f7d9462b",
+    "title": "Silver Anime Scene 02",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/silver-anime-scene-02-228e79aa.jpg",
+    "preview": "assets/wallpapers/silver-anime-scene-02-228e79aa.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:09:13.0287879\u002B00:00",
+    "size": "6.3 MB",
+    "tags": [
+      "Anime",
+      "Silver tones",
+      "Gray accents"
+    ],
+    "colors": [
+      "Silver",
+      "Gray"
+    ]
   }
 ]
