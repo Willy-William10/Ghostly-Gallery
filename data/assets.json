@@ -39118,5 +39118,32 @@
       "Gray",
       "Green"
     ]
+  },
+  {
+    "id": "028fbca2-49b2-47c8-9de3-7283f2d5de77",
+    "title": "Blue Anime Scene 03",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/blue-anime-scene-03-028fbca2.jpg",
+    "preview": "assets/wallpapers/blue-anime-scene-03-028fbca2.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:02:40.9092328\u002B00:00",
+    "size": "6 MB",
+    "tags": [
+      "Anime",
+      "Blue tones",
+      "Purple accents"
+    ],
+    "colors": [
+      "Blue",
+      "Purple"
+    ]
   }
 ]
