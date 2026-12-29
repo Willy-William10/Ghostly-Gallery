@@ -41182,5 +41182,31 @@
       "Black",
       "Beige"
     ]
+  },
+  {
+    "id": "4adea755-e478-48f2-938c-bad0ab6ecc30",
+    "title": "Rocket Red Sky",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Space",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/rocket-red-sky-4adea755.jpg",
+    "preview": "assets/wallpapers/rocket-red-sky-4adea755.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:18:43.8005836\u002B00:00",
+    "size": "194 KB",
+    "tags": [
+      "Space",
+      "Illustration",
+      "Black tones"
+    ],
+    "colors": [
+      "Black"
+    ]
   }
 ]
