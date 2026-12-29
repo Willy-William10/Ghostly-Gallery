@@ -40360,5 +40360,33 @@
       "Black",
       "Gray"
     ]
+  },
+  {
+    "id": "756ac7fc-ee71-42dc-a428-353ef155354d",
+    "title": "A Rocket In The Sky",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Space",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/a-rocket-in-the-sky-756ac7fc.jpg",
+    "preview": "assets/wallpapers/a-rocket-in-the-sky-756ac7fc.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:13:23.2696184\u002B00:00",
+    "size": "115 KB",
+    "tags": [
+      "Space",
+      "Illustration",
+      "Black tones",
+      "Green accents"
+    ],
+    "colors": [
+      "Black",
+      "Green"
+    ]
   }
 ]
