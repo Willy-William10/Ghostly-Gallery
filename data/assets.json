@@ -38951,5 +38951,34 @@
       "Black",
       "Green"
     ]
+  },
+  {
+    "id": "4d27637a-2326-475a-b2eb-545480a5ac2f",
+    "title": "Black Night Scene 02",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/black-night-scene-02-4d27637a.jpg",
+    "preview": "assets/wallpapers/black-night-scene-02-4d27637a.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:01:39.8556734\u002B00:00",
+    "size": "250 KB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Black tones",
+      "Brown accents"
+    ],
+    "colors": [
+      "Black",
+      "Brown",
+      "Gray"
+    ]
   }
 ]
