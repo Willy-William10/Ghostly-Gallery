@@ -40388,5 +40388,33 @@
       "Black",
       "Green"
     ]
+  },
+  {
+    "id": "b86f5dab-2cce-454e-b72d-238437d2efa3",
+    "title": "Art Artwork",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/art-artwork-b86f5dab.jpg",
+    "preview": "assets/wallpapers/art-artwork-b86f5dab.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:13:31.4782790\u002B00:00",
+    "size": "283 KB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "White tones",
+      "Gray accents"
+    ],
+    "colors": [
+      "White",
+      "Gray"
+    ]
   }
 ]
