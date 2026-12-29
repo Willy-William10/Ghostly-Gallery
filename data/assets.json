@@ -36693,5 +36693,33 @@
       "Gray",
       "Silver"
     ]
+  },
+  {
+    "id": "49d4baa5-5ab0-43fc-baf6-c708af83bcfa",
+    "title": "Green Art Wallpaper 05",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/green-art-wallpaper-05-49d4baa5.jpg",
+    "preview": "assets/wallpapers/green-art-wallpaper-05-49d4baa5.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:48:57.4544925\u002B00:00",
+    "size": "1.5 MB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Green tones",
+      "Gray accents"
+    ],
+    "colors": [
+      "Green",
+      "Gray"
+    ]
   }
 ]
