@@ -35761,5 +35761,34 @@
       "White",
       "Silver"
     ]
+  },
+  {
+    "id": "6fd2bf5f-eb3d-42b8-a1a3-cbcdfaa2e5ca",
+    "title": "Black Night Scene 02",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/black-night-scene-02-6fd2bf5f.jpg",
+    "preview": "assets/wallpapers/black-night-scene-02-6fd2bf5f.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:40:37.1963147\u002B00:00",
+    "size": "487 KB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Black tones",
+      "Green accents"
+    ],
+    "colors": [
+      "Black",
+      "Green",
+      "Gray"
+    ]
   }
 ]
