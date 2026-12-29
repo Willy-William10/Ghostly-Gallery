@@ -36210,5 +36210,34 @@
       "Green",
       "Beige"
     ]
+  },
+  {
+    "id": "1205948c-945c-40aa-9897-a659c654e722",
+    "title": "Chillhop Cosy Retreat",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/chillhop-cosy-retreat-1205948c.jpg",
+    "preview": "assets/wallpapers/chillhop-cosy-retreat-1205948c.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:45:12.4051109\u002B00:00",
+    "size": "995 KB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Silver tones",
+      "Gray accents"
+    ],
+    "colors": [
+      "Silver",
+      "Gray",
+      "Black"
+    ]
   }
 ]
