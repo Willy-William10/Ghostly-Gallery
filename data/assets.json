@@ -37611,5 +37611,33 @@
       "Silver",
       "Gray"
     ]
+  },
+  {
+    "id": "f2c2ec3c-bad4-4334-ba84-aee05b136e56",
+    "title": "Pixelated Dark Souls Bonfire",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Pixel Art",
+    "style": "Pixel Art",
+    "state": "static",
+    "file": "assets/wallpapers/pixelated-dark-souls-bonfire-f2c2ec3c.jpg",
+    "preview": "assets/wallpapers/pixelated-dark-souls-bonfire-f2c2ec3c.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:53:32.1578966\u002B00:00",
+    "size": "312 KB",
+    "tags": [
+      "Art",
+      "Pixel Art",
+      "Gray tones",
+      "Green accents"
+    ],
+    "colors": [
+      "Gray",
+      "Green"
+    ]
   }
 ]
