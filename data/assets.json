@@ -39260,5 +39260,33 @@
       "Gray",
       "Beige"
     ]
+  },
+  {
+    "id": "ac736418-4c4e-4b2a-a654-c064af7b9b85",
+    "title": "Brown Art Wallpaper 04",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/brown-art-wallpaper-04-ac736418.png",
+    "preview": "assets/wallpapers/brown-art-wallpaper-04-ac736418.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:03:42.0339224\u002B00:00",
+    "size": "125 KB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Brown tones",
+      "Black accents"
+    ],
+    "colors": [
+      "Brown",
+      "Black"
+    ]
   }
 ]
