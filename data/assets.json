@@ -40586,5 +40586,33 @@
       "Black",
       "Brown"
     ]
+  },
+  {
+    "id": "18f0b381-459a-4317-baf7-95ca9fd06fa9",
+    "title": "Comfy Room",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/comfy-room-18f0b381.jpg",
+    "preview": "assets/wallpapers/comfy-room-18f0b381.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:14:44.6811588\u002B00:00",
+    "size": "2.6 MB",
+    "tags": [
+      "Architecture",
+      "Photography",
+      "Black tones",
+      "Brown accents"
+    ],
+    "colors": [
+      "Black",
+      "Brown"
+    ]
   }
 ]
