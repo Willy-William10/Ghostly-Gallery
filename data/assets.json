@@ -36923,5 +36923,33 @@
       "Brown",
       "Gray"
     ]
+  },
+  {
+    "id": "d1aeba6f-862c-4939-8c77-695309199ea5",
+    "title": "Green Retro Graphic 02",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Retro",
+    "aesthetic": "Retro",
+    "style": "Retro",
+    "state": "static",
+    "file": "assets/wallpapers/green-retro-graphic-02-d1aeba6f.png",
+    "preview": "assets/wallpapers/green-retro-graphic-02-d1aeba6f.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:50:27.9320012\u002B00:00",
+    "size": "1.7 MB",
+    "tags": [
+      "Retro",
+      "Green tones",
+      "Gray accents"
+    ],
+    "colors": [
+      "Green",
+      "Gray",
+      "Brown"
+    ]
   }
 ]
