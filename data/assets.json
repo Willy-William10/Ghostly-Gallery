@@ -40727,5 +40727,33 @@
       "Black",
       "Brown"
     ]
+  },
+  {
+    "id": "fddfe43f-6abf-4657-adeb-9f2727acb98c",
+    "title": "Ffvii Aeriths Church Joanne Tran Painting",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/ffvii-aeriths-church-joanne-tran-painting-fddfe43f.jpg",
+    "preview": "assets/wallpapers/ffvii-aeriths-church-joanne-tran-painting-fddfe43f.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:15:35.6434605\u002B00:00",
+    "size": "145 KB",
+    "tags": [
+      "Anime",
+      "Brown tones",
+      "Black accents"
+    ],
+    "colors": [
+      "Brown",
+      "Black",
+      "Gray"
+    ]
   }
 ]
