@@ -38836,5 +38836,34 @@
       "Black",
       "Gray"
     ]
+  },
+  {
+    "id": "fb4aaab1-ee9e-488f-bb91-5e06e62e1f07",
+    "title": "Black Art Wallpaper 10",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/black-art-wallpaper-10-fb4aaab1.png",
+    "preview": "assets/wallpapers/black-art-wallpaper-10-fb4aaab1.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:00:36.3916820\u002B00:00",
+    "size": "1.7 MB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Black tones",
+      "Silver accents"
+    ],
+    "colors": [
+      "Black",
+      "Silver",
+      "Teal"
+    ]
   }
 ]
