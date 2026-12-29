@@ -36040,5 +36040,33 @@
       "Pink",
       "Gray"
     ]
+  },
+  {
+    "id": "870876bd-8e04-4bed-be53-5471496f2b39",
+    "title": "Brown Anime Scene 06",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/brown-anime-scene-06-870876bd.jpg",
+    "preview": "assets/wallpapers/brown-anime-scene-06-870876bd.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:43:53.3964297\u002B00:00",
+    "size": "294 KB",
+    "tags": [
+      "Anime",
+      "Brown tones",
+      "Gray accents"
+    ],
+    "colors": [
+      "Brown",
+      "Gray",
+      "Silver"
+    ]
   }
 ]
