@@ -39800,5 +39800,34 @@
       "Green",
       "Silver"
     ]
+  },
+  {
+    "id": "7efcc248-2e41-44d9-a413-7124e383cb81",
+    "title": "Gray Art Wallpaper 03",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/gray-art-wallpaper-03-7efcc248.png",
+    "preview": "assets/wallpapers/gray-art-wallpaper-03-7efcc248.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:07:55.1844639\u002B00:00",
+    "size": "931 KB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Gray tones",
+      "Green accents"
+    ],
+    "colors": [
+      "Gray",
+      "Green",
+      "Beige"
+    ]
   }
 ]
