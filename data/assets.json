@@ -39547,5 +39547,33 @@
       "Black",
       "Brown"
     ]
+  },
+  {
+    "id": "337b2bcf-81ab-4083-96b0-f6f22c83367b",
+    "title": "Forest Moss",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Nature",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/forest-moss-337b2bcf.png",
+    "preview": "assets/wallpapers/forest-moss-337b2bcf.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:05:33.2422767\u002B00:00",
+    "size": "1.6 MB",
+    "tags": [
+      "Nature",
+      "Illustration",
+      "Brown tones",
+      "Black accents"
+    ],
+    "colors": [
+      "Brown",
+      "Black"
+    ]
   }
 ]
