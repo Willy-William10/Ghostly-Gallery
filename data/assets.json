@@ -40220,5 +40220,34 @@
     "colors": [
       "Teal"
     ]
+  },
+  {
+    "id": "874ad2ff-4ff8-4ec4-a1b8-87fce9d3e8b4",
+    "title": "Teal Night Scene 04",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/teal-night-scene-04-874ad2ff.jpg",
+    "preview": "assets/wallpapers/teal-night-scene-04-874ad2ff.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:11:01.2256316\u002B00:00",
+    "size": "400 KB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Teal tones",
+      "Silver accents"
+    ],
+    "colors": [
+      "Teal",
+      "Silver",
+      "Black"
+    ]
   }
 ]
