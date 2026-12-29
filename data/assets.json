@@ -41124,5 +41124,34 @@
       "Brown",
       "Olive"
     ]
+  },
+  {
+    "id": "1185b104-56ae-487c-9155-4f5b6dccda6a",
+    "title": "Red Warrior Grass Field",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/red-warrior-grass-field-1185b104.jpg",
+    "preview": "assets/wallpapers/red-warrior-grass-field-1185b104.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:18:30.2482624\u002B00:00",
+    "size": "1 MB",
+    "tags": [
+      "Landscapes",
+      "Photography",
+      "Black tones",
+      "Green accents"
+    ],
+    "colors": [
+      "Black",
+      "Green",
+      "Gray"
+    ]
   }
 ]
