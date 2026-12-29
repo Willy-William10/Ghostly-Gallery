@@ -37983,5 +37983,33 @@
       "Brown",
       "Gray"
     ]
+  },
+  {
+    "id": "d1d6c1ef-03c6-49ae-8a9c-e8482d3ba785",
+    "title": "Silver Retro Graphic 12",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Retro",
+    "aesthetic": "Retro",
+    "style": "Retro",
+    "state": "static",
+    "file": "assets/wallpapers/silver-retro-graphic-12-d1d6c1ef.png",
+    "preview": "assets/wallpapers/silver-retro-graphic-12-d1d6c1ef.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:55:27.9840473\u002B00:00",
+    "size": "525 KB",
+    "tags": [
+      "Retro",
+      "Silver tones",
+      "Brown accents"
+    ],
+    "colors": [
+      "Silver",
+      "Brown",
+      "White"
+    ]
   }
 ]
