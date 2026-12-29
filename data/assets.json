@@ -40529,5 +40529,34 @@
       "Black",
       "Green"
     ]
+  },
+  {
+    "id": "a59d7c21-63b5-4a90-a88f-db817af828de",
+    "title": "Cat Dominos Painting",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/cat-dominos-painting-a59d7c21.jpg",
+    "preview": "assets/wallpapers/cat-dominos-painting-a59d7c21.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:14:21.0317911\u002B00:00",
+    "size": "3.9 MB",
+    "tags": [
+      "Animals",
+      "Illustration",
+      "Brown tones",
+      "Black accents"
+    ],
+    "colors": [
+      "Brown",
+      "Black",
+      "Gray"
+    ]
   }
 ]
