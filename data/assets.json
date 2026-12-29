@@ -40109,5 +40109,34 @@
       "Black",
       "Brown"
     ]
+  },
+  {
+    "id": "3ab92d16-93cc-475b-bcf4-001f05db6765",
+    "title": "Space \u0026 Planets Image (5)",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Space",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/space-planets-image-5-3ab92d16.png",
+    "preview": "assets/wallpapers/space-planets-image-5-3ab92d16.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:10:18.9348201\u002B00:00",
+    "size": "12.4 MB",
+    "tags": [
+      "Space",
+      "Illustration",
+      "Black tones",
+      "Green accents"
+    ],
+    "colors": [
+      "Black",
+      "Green",
+      "Purple"
+    ]
   }
 ]
