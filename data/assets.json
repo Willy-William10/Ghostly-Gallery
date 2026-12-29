@@ -40813,5 +40813,34 @@
       "Black",
       "Olive"
     ]
+  },
+  {
+    "id": "7c7daead-795e-4c5b-99e6-cb12755104a6",
+    "title": "Japan Very Nice View",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/japan-very-nice-view-7c7daead.png",
+    "preview": "assets/wallpapers/japan-very-nice-view-7c7daead.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:16:29.2862944\u002B00:00",
+    "size": "12.4 MB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Black tones",
+      "Brown accents"
+    ],
+    "colors": [
+      "Black",
+      "Brown",
+      "Gray"
+    ]
   }
 ]
