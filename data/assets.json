@@ -37409,5 +37409,34 @@
       "Black",
       "Gray"
     ]
+  },
+  {
+    "id": "a933ec0f-a219-4940-aa25-907ecdf9fa83",
+    "title": "Mate 3",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/mate-3-a933ec0f.jpg",
+    "preview": "assets/wallpapers/mate-3-a933ec0f.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:52:42.2739724\u002B00:00",
+    "size": "1.1 MB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "White tones",
+      "Black accents"
+    ],
+    "colors": [
+      "White",
+      "Black",
+      "Gray"
+    ]
   }
 ]
