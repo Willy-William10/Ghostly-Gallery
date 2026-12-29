@@ -38069,5 +38069,34 @@
       "Green",
       "Gray"
     ]
+  },
+  {
+    "id": "331cb065-3598-49db-b2d9-16517cf30e26",
+    "title": "The Last Music",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Music",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/the-last-music-331cb065.jpg",
+    "preview": "assets/wallpapers/the-last-music-331cb065.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:56:00.3230631\u002B00:00",
+    "size": "244 KB",
+    "tags": [
+      "Music",
+      "Illustration",
+      "Green tones",
+      "Gray accents"
+    ],
+    "colors": [
+      "Green",
+      "Gray",
+      "Brown"
+    ]
   }
 ]
