@@ -37896,5 +37896,34 @@
       "Gray",
       "Brown"
     ]
+  },
+  {
+    "id": "0a94ac7e-dfcf-42dc-bf04-14f5a9a9dff7",
+    "title": "Retro Gruv Computer",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Technology",
+    "aesthetic": "Retro",
+    "style": "Retro",
+    "state": "static",
+    "file": "assets/wallpapers/retro-gruv-computer-0a94ac7e.jpg",
+    "preview": "assets/wallpapers/retro-gruv-computer-0a94ac7e.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:55:06.8629811\u002B00:00",
+    "size": "914 KB",
+    "tags": [
+      "Technology",
+      "Retro",
+      "Brown tones",
+      "Black accents"
+    ],
+    "colors": [
+      "Brown",
+      "Black",
+      "Gray"
+    ]
   }
 ]
