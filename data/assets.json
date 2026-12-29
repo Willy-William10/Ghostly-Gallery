@@ -39630,5 +39630,33 @@
       "Black",
       "Brown"
     ]
+  },
+  {
+    "id": "d5a92721-74d0-4ed0-933c-64c5439ae7aa",
+    "title": "Girl 3",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/girl-3-d5a92721.jpg",
+    "preview": "assets/wallpapers/girl-3-d5a92721.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:06:19.3739902\u002B00:00",
+    "size": "4.6 MB",
+    "tags": [
+      "Anime",
+      "Teal tones",
+      "Black accents"
+    ],
+    "colors": [
+      "Teal",
+      "Black",
+      "Green"
+    ]
   }
 ]
