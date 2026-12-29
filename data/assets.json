@@ -35732,5 +35732,34 @@
       "Black",
       "Green"
     ]
+  },
+  {
+    "id": "f52c5cbf-6ec0-4c2b-8234-5287098523f7",
+    "title": "Black Art Wallpaper 04",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/black-art-wallpaper-04-f52c5cbf.png",
+    "preview": "assets/wallpapers/black-art-wallpaper-04-f52c5cbf.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:40:29.0062215\u002B00:00",
+    "size": "4.6 MB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Black tones",
+      "White accents"
+    ],
+    "colors": [
+      "Black",
+      "White",
+      "Silver"
+    ]
   }
 ]
