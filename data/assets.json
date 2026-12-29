@@ -36608,5 +36608,33 @@
       "Brown",
       "Silver"
     ]
+  },
+  {
+    "id": "6652d886-dc85-4315-bc16-84a35a96426f",
+    "title": "Gray Retro Graphic 15",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Retro",
+    "aesthetic": "Retro",
+    "style": "Retro",
+    "state": "static",
+    "file": "assets/wallpapers/gray-retro-graphic-15-6652d886.png",
+    "preview": "assets/wallpapers/gray-retro-graphic-15-6652d886.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T12:48:32.0157349\u002B00:00",
+    "size": "2.6 MB",
+    "tags": [
+      "Retro",
+      "Gray tones",
+      "Brown accents"
+    ],
+    "colors": [
+      "Gray",
+      "Brown",
+      "Black"
+    ]
   }
 ]
