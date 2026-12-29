@@ -40501,5 +40501,33 @@
       "Silver",
       "Green"
     ]
+  },
+  {
+    "id": "d1472aed-8228-40a6-8e1d-d2a25070e722",
+    "title": "Captain Price",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Superheroes",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/captain-price-d1472aed.jpg",
+    "preview": "assets/wallpapers/captain-price-d1472aed.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-29T13:14:06.5872672\u002B00:00",
+    "size": "338 KB",
+    "tags": [
+      "Superheroes",
+      "Illustration",
+      "Black tones",
+      "Green accents"
+    ],
+    "colors": [
+      "Black",
+      "Green"
+    ]
   }
 ]
