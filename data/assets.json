@@ -341,5 +341,34 @@
       "Black",
       "Brown"
     ]
+  },
+  {
+    "id": "05cefe73-9e6c-4bb1-9a79-303da5d28274",
+    "title": "Japan Image (10)",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/japan-image-10-05cefe73.jpg",
+    "preview": "assets/wallpapers/japan-image-10-05cefe73.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-30T14:49:40.8996468\u002B00:00",
+    "size": "575 KB",
+    "tags": [
+      "Art",
+      "Photography",
+      "Black tones",
+      "Silver accents"
+    ],
+    "colors": [
+      "Black",
+      "Silver",
+      "Gray"
+    ]
   }
 ]
