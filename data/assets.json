@@ -312,5 +312,34 @@
       "Black",
       "Teal"
     ]
+  },
+  {
+    "id": "7a32e3cb-a9ce-4f7f-b6ba-53c4f1e0b255",
+    "title": "Japan Image (8)",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/japan-image-8-7a32e3cb.jpg",
+    "preview": "assets/wallpapers/japan-image-8-7a32e3cb.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-30T14:49:36.2300098\u002B00:00",
+    "size": "669 KB",
+    "tags": [
+      "Art",
+      "Photography",
+      "Gray tones",
+      "Black accents"
+    ],
+    "colors": [
+      "Gray",
+      "Black",
+      "Brown"
+    ]
   }
 ]
