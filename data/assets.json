@@ -196,5 +196,34 @@
       "Silver",
       "Brown"
     ]
+  },
+  {
+    "id": "ba46fda9-8ab7-444a-9106-a28334d3ae2e",
+    "title": "Wheat Field Wome Walking",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/wheat-field-wome-walking-ba46fda9.jpg",
+    "preview": "assets/wallpapers/wheat-field-wome-walking-ba46fda9.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-30T14:48:34.2108640\u002B00:00",
+    "size": "153 KB",
+    "tags": [
+      "Landscapes",
+      "Photography",
+      "Brown tones",
+      "Black accents"
+    ],
+    "colors": [
+      "Brown",
+      "Black",
+      "Gray"
+    ]
   }
 ]
