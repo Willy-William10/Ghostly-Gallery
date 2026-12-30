@@ -682,5 +682,31 @@
       "Black",
       "Brown"
     ]
+  },
+  {
+    "id": "d5953920-7d88-471a-8b74-8749516ba435",
+    "title": "Red Trees Pixel Art",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Nature",
+    "aesthetic": "Pixel Art",
+    "style": "Pixel Art",
+    "state": "static",
+    "file": "assets/wallpapers/red-trees-pixel-art-d5953920.png",
+    "preview": "assets/wallpapers/red-trees-pixel-art-d5953920.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-30T14:50:58.7227252\u002B00:00",
+    "size": "53 KB",
+    "tags": [
+      "Nature",
+      "Pixel Art",
+      "Black tones"
+    ],
+    "colors": [
+      "Black"
+    ]
   }
 ]
