@@ -625,5 +625,34 @@
       "Black",
       "Green"
     ]
+  },
+  {
+    "id": "fd4ed9b2-7a99-45ac-9e32-7aeb220c1744",
+    "title": "Pexel Something",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/pexel-something-fd4ed9b2.jpg",
+    "preview": "assets/wallpapers/pexel-something-fd4ed9b2.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-30T14:50:50.6444093\u002B00:00",
+    "size": "481 KB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Black tones",
+      "Gray accents"
+    ],
+    "colors": [
+      "Black",
+      "Gray",
+      "Brown"
+    ]
   }
 ]
