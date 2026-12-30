@@ -370,5 +370,34 @@
       "Silver",
       "Gray"
     ]
+  },
+  {
+    "id": "a7b544f2-106a-48a0-a645-54371bc78b15",
+    "title": "Japan Image (12)",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/japan-image-12-a7b544f2.jpg",
+    "preview": "assets/wallpapers/japan-image-12-a7b544f2.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-30T14:49:45.9845586\u002B00:00",
+    "size": "761 KB",
+    "tags": [
+      "Art",
+      "Photography",
+      "Green tones",
+      "Black accents"
+    ],
+    "colors": [
+      "Green",
+      "Black",
+      "Gray"
+    ]
   }
 ]
