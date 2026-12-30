@@ -539,5 +539,34 @@
       "Brown",
       "Gray"
     ]
+  },
+  {
+    "id": "2a9cd68c-f25e-4294-bbd1-df1fdf2c9692",
+    "title": "Nemuizzzxn Hello",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/nemuizzzxn-hello-2a9cd68c.jpg",
+    "preview": "assets/wallpapers/nemuizzzxn-hello-2a9cd68c.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-30T14:50:36.7830456\u002B00:00",
+    "size": "962 KB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Brown tones",
+      "Black accents"
+    ],
+    "colors": [
+      "Brown",
+      "Black",
+      "Gray"
+    ]
   }
 ]
