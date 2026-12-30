@@ -83,5 +83,33 @@
       "Black",
       "Gray"
     ]
+  },
+  {
+    "id": "eff85b7f-89c3-4bec-82b6-5739567a23eb",
+    "title": "Temple Of Loss Victoria Zhadko",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/temple-of-loss-victoria-zhadko-eff85b7f.jpg",
+    "preview": "assets/wallpapers/temple-of-loss-victoria-zhadko-eff85b7f.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-30T14:48:16.3262830\u002B00:00",
+    "size": "624 KB",
+    "tags": [
+      "Architecture",
+      "Photography",
+      "Black tones",
+      "Brown accents"
+    ],
+    "colors": [
+      "Black",
+      "Brown"
+    ]
   }
 ]
