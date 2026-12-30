@@ -654,5 +654,33 @@
       "Gray",
       "Brown"
     ]
+  },
+  {
+    "id": "9918be39-bb57-435a-a862-a1b5645c0bf3",
+    "title": "Pink Abstract",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Abstract",
+    "aesthetic": "Geometric",
+    "style": "Geometric",
+    "state": "static",
+    "file": "assets/wallpapers/pink-abstract-9918be39.jpg",
+    "preview": "assets/wallpapers/pink-abstract-9918be39.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-30T14:50:55.2062576\u002B00:00",
+    "size": "748 KB",
+    "tags": [
+      "Abstract",
+      "Geometric",
+      "Black tones",
+      "Brown accents"
+    ],
+    "colors": [
+      "Black",
+      "Brown"
+    ]
   }
 ]
