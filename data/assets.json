@@ -254,5 +254,34 @@
       "Brown",
       "Gray"
     ]
+  },
+  {
+    "id": "572ebb55-1c2c-482b-840b-1b57ef23a53d",
+    "title": "Green Landscape Wallpaper 01",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Landscapes",
+    "aesthetic": "Retro",
+    "style": "Retro",
+    "state": "static",
+    "file": "assets/wallpapers/green-landscape-wallpaper-01-572ebb55.png",
+    "preview": "assets/wallpapers/green-landscape-wallpaper-01-572ebb55.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-30T14:48:56.3712549\u002B00:00",
+    "size": "683 KB",
+    "tags": [
+      "Landscapes",
+      "Retro",
+      "Green tones",
+      "Gray accents"
+    ],
+    "colors": [
+      "Green",
+      "Gray",
+      "Brown"
+    ]
   }
 ]
