@@ -27,5 +27,33 @@
       "Gray",
       "Silver"
     ]
+  },
+  {
+    "id": "3bccec60-ef0d-4ce9-b3e5-5abd765a411e",
+    "title": "Solar System Colored Sketch",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Space",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/solar-system-colored-sketch-3bccec60.jpg",
+    "preview": "assets/wallpapers/solar-system-colored-sketch-3bccec60.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-30T14:47:42.6779665\u002B00:00",
+    "size": "761 KB",
+    "tags": [
+      "Space",
+      "Illustration",
+      "Black tones",
+      "Brown accents"
+    ],
+    "colors": [
+      "Black",
+      "Brown"
+    ]
   }
 ]
