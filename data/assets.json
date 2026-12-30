@@ -55,5 +55,33 @@
       "Black",
       "Brown"
     ]
+  },
+  {
+    "id": "775ab16b-dc03-4b6b-9b2d-521a0962e206",
+    "title": "Stone Statue With Gold",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/stone-statue-with-gold-775ab16b.jpg",
+    "preview": "assets/wallpapers/stone-statue-with-gold-775ab16b.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-30T14:47:55.0268321\u002B00:00",
+    "size": "495 KB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Black tones",
+      "Gray accents"
+    ],
+    "colors": [
+      "Black",
+      "Gray"
+    ]
   }
 ]
