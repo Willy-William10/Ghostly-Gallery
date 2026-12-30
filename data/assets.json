@@ -766,5 +766,34 @@
       "Gray",
       "Silver"
     ]
+  },
+  {
+    "id": "53de9130-bff0-4cbb-894d-eca2590ad54c",
+    "title": "Satellite",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Space",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/satellite-53de9130.jpg",
+    "preview": "assets/wallpapers/satellite-53de9130.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-30T14:51:28.8690881\u002B00:00",
+    "size": "640 KB",
+    "tags": [
+      "Space",
+      "Illustration",
+      "Brown tones",
+      "Black accents"
+    ],
+    "colors": [
+      "Brown",
+      "Black",
+      "Gray"
+    ]
   }
 ]
