@@ -457,5 +457,33 @@
       "Gray",
       "Black"
     ]
+  },
+  {
+    "id": "6dbf49ed-c1b7-4c80-8f24-a800abd14ba5",
+    "title": "Katanas",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/katanas-6dbf49ed.jpg",
+    "preview": "assets/wallpapers/katanas-6dbf49ed.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-30T14:50:01.9519240\u002B00:00",
+    "size": "921 KB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Black tones",
+      "Silver accents"
+    ],
+    "colors": [
+      "Black",
+      "Silver"
+    ]
   }
 ]
