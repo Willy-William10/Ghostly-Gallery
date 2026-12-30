@@ -283,5 +283,34 @@
       "Gray",
       "Brown"
     ]
+  },
+  {
+    "id": "84a465cc-5023-45b1-97f2-4808d0c73bd2",
+    "title": "Green Night Scene 05",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/green-night-scene-05-84a465cc.jpg",
+    "preview": "assets/wallpapers/green-night-scene-05-84a465cc.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-30T14:49:17.0466265\u002B00:00",
+    "size": "82 KB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Green tones",
+      "Black accents"
+    ],
+    "colors": [
+      "Green",
+      "Black",
+      "Teal"
+    ]
   }
 ]
