@@ -111,5 +111,34 @@
       "Black",
       "Brown"
     ]
+  },
+  {
+    "id": "d46ffb07-583e-499e-b577-f577eb17e2cf",
+    "title": "The Bridge Illustration",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Architecture",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/the-bridge-illustration-d46ffb07.jpg",
+    "preview": "assets/wallpapers/the-bridge-illustration-d46ffb07.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-30T14:48:19.3856660\u002B00:00",
+    "size": "40 KB",
+    "tags": [
+      "Architecture",
+      "Photography",
+      "Black tones",
+      "White accents"
+    ],
+    "colors": [
+      "Black",
+      "White",
+      "Gray"
+    ]
   }
 ]
