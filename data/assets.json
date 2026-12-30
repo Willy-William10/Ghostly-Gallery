@@ -168,5 +168,33 @@
       "Beige",
       "Gray"
     ]
+  },
+  {
+    "id": "6255ae4a-1dd7-4870-a464-75ff80de33d4",
+    "title": "Vagabond Black And White",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/vagabond-black-and-white-6255ae4a.jpg",
+    "preview": "assets/wallpapers/vagabond-black-and-white-6255ae4a.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-30T14:48:26.8531749\u002B00:00",
+    "size": "61 KB",
+    "tags": [
+      "Anime",
+      "White tones",
+      "Silver accents"
+    ],
+    "colors": [
+      "White",
+      "Silver",
+      "Brown"
+    ]
   }
 ]
