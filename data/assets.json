@@ -568,5 +568,34 @@
       "Black",
       "Gray"
     ]
+  },
+  {
+    "id": "33f34d32-dcad-4ad7-b320-ca3bff40c99c",
+    "title": "Penguine",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Animals",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/penguine-33f34d32.jpg",
+    "preview": "assets/wallpapers/penguine-33f34d32.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-30T14:50:40.8459298\u002B00:00",
+    "size": "930 KB",
+    "tags": [
+      "Animals",
+      "Illustration",
+      "Silver tones",
+      "Gray accents"
+    ],
+    "colors": [
+      "Silver",
+      "Gray",
+      "Black"
+    ]
   }
 ]
