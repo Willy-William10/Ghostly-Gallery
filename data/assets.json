@@ -737,5 +737,34 @@
       "Black",
       "Silver"
     ]
+  },
+  {
+    "id": "12319e7c-8141-4b3c-909b-637c297a0b15",
+    "title": "Robot",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/robot-12319e7c.jpg",
+    "preview": "assets/wallpapers/robot-12319e7c.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-30T14:51:18.8755916\u002B00:00",
+    "size": "633 KB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Brown tones",
+      "Gray accents"
+    ],
+    "colors": [
+      "Brown",
+      "Gray",
+      "Silver"
+    ]
   }
 ]
