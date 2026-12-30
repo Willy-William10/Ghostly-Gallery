@@ -708,5 +708,34 @@
     "colors": [
       "Black"
     ]
+  },
+  {
+    "id": "06a371c8-d3c2-4ab7-ba67-2f5b06bff085",
+    "title": "R Magic Pink No 4",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Fantasy",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/r-magic-pink-no-4-06a371c8.jpg",
+    "preview": "assets/wallpapers/r-magic-pink-no-4-06a371c8.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-30T14:51:02.4600491\u002B00:00",
+    "size": "246 KB",
+    "tags": [
+      "Fantasy",
+      "Illustration",
+      "Gray tones",
+      "Black accents"
+    ],
+    "colors": [
+      "Gray",
+      "Black",
+      "Silver"
+    ]
   }
 ]
