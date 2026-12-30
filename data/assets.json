@@ -597,5 +597,33 @@
       "Gray",
       "Black"
     ]
+  },
+  {
+    "id": "856f342b-f936-4d9e-aaf0-ae05e4ed1632",
+    "title": "Persona3 2",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Anime",
+    "aesthetic": "Anime",
+    "style": "Anime",
+    "state": "static",
+    "file": "assets/wallpapers/persona3-2-856f342b.jpg",
+    "preview": "assets/wallpapers/persona3-2-856f342b.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-30T14:50:46.0073518\u002B00:00",
+    "size": "407 KB",
+    "tags": [
+      "Anime",
+      "Cyan tones",
+      "Black accents"
+    ],
+    "colors": [
+      "Cyan",
+      "Black",
+      "Green"
+    ]
   }
 ]
