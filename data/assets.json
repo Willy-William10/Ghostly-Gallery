@@ -428,5 +428,34 @@
       "Black",
       "Brown"
     ]
+  },
+  {
+    "id": "1521f0ce-2ac0-43e8-9824-e2ccc25e5e05",
+    "title": "Japan Image (27)",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Photography",
+    "style": "Photography",
+    "state": "static",
+    "file": "assets/wallpapers/japan-image-27-1521f0ce.jpg",
+    "preview": "assets/wallpapers/japan-image-27-1521f0ce.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-30T14:49:56.0914625\u002B00:00",
+    "size": "576 KB",
+    "tags": [
+      "Art",
+      "Photography",
+      "Green tones",
+      "Gray accents"
+    ],
+    "colors": [
+      "Green",
+      "Gray",
+      "Black"
+    ]
   }
 ]
