@@ -511,5 +511,33 @@
     "colors": [
       "Brown"
     ]
+  },
+  {
+    "id": "1f28f831-97ed-45ec-af39-fcca5ff0c773",
+    "title": "Lost",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/lost-1f28f831.png",
+    "preview": "assets/wallpapers/lost-1f28f831.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-30T14:50:18.5745938\u002B00:00",
+    "size": "540 KB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Brown tones",
+      "Gray accents"
+    ],
+    "colors": [
+      "Brown",
+      "Gray"
+    ]
   }
 ]
