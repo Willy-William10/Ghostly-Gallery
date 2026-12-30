@@ -140,5 +140,33 @@
       "White",
       "Gray"
     ]
+  },
+  {
+    "id": "96ac26c2-8429-40a0-b49c-c1db742588bb",
+    "title": "The Knights",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Fantasy",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/the-knights-96ac26c2.png",
+    "preview": "assets/wallpapers/the-knights-96ac26c2.png",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-30T14:48:24.3278525\u002B00:00",
+    "size": "622 KB",
+    "tags": [
+      "Fantasy",
+      "Illustration",
+      "Beige tones",
+      "Gray accents"
+    ],
+    "colors": [
+      "Beige",
+      "Gray"
+    ]
   }
 ]
