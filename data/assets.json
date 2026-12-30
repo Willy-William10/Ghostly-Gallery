@@ -485,5 +485,31 @@
       "Black",
       "Silver"
     ]
+  },
+  {
+    "id": "afc6f199-0b90-4e5e-8ec6-9eab14bac4f1",
+    "title": "Lights",
+    "category": "wallpapers",
+    "type": "wallpapers",
+    "theme": "Art",
+    "aesthetic": "Illustration",
+    "style": "Illustration",
+    "state": "static",
+    "file": "assets/wallpapers/lights-afc6f199.jpg",
+    "preview": "assets/wallpapers/lights-afc6f199.jpg",
+    "collection": "",
+    "collectionId": "",
+    "package": "",
+    "packageId": "",
+    "createdAt": "2026-12-30T14:50:14.2835022\u002B00:00",
+    "size": "355 KB",
+    "tags": [
+      "Art",
+      "Illustration",
+      "Brown tones"
+    ],
+    "colors": [
+      "Brown"
+    ]
   }
 ]
