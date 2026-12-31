@@ -1,0 +1,45 @@
+name: Save Feedback to Folder
+
+on:
+  repository_dispatch:
+    types: [new-feedback]
+
+permissions:
+  contents: write
+
+jobs:
+  write-feedback:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Create Markdown feedback file
+        env:
+          FB_NAME: ${{ github.event.client_payload.name }}
+          FB_MESSAGE: ${{ github.event.client_payload.message }}
+          FB_DATE: ${{ github.event.client_payload.date }}
+        run: |
+          mkdir -p feedback
+
+          SAFE_DATE=$(echo "$FB_DATE" | tr ':' '-' | tr '.' '-')
+          SAFE_NAME=$(echo "$FB_NAME" | tr '[:upper:]' '[:lower:]' | sed 's/[^a-z0-9]/-/g' | sed 's/--*/-/g' | sed 's/^-//;s/-$//')
+          FILE_PATH="feedback/${SAFE_DATE}-${SAFE_NAME:-anonymous}.md"
+
+          {
+            echo "# Feedback from $FB_NAME"
+            echo ""
+            echo "**Date:** $FB_DATE"
+            echo ""
+            echo "---"
+            echo ""
+            printf '%s\n' "$FB_MESSAGE"
+          } > "$FILE_PATH"
+
+      - name: Commit and push feedback file
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add feedback/
+          git commit -m "Add feedback from ${GITHUB_ACTOR:-visitor}"
+          git push
